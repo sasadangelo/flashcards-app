@@ -6,7 +6,7 @@ WordBuddy is an English vocabulary learning app focused on **1500 frequent and u
 - Uses **images and sounds** to stimulate memory and aid recall.
 - Implements **Spaced Repetition System (SRS)** — a scientifically proven method to help transfer vocabulary from short-term to long-term memory by reviewing words at optimal intervals.
 
-You can install the app on your phone [using this link.](https://expo.dev/accounts/sasadangelo/projects/word-buddy/builds/63441488-1ded-4af4-9057-9f789d31e02b) or using the following QR Code:
+You can install the app on your Android phone by downloading the APK of the [latest release](https://github.com/sasadangelo/flashcards-app/releases/latest), or using the following QR Code:
 
 ![Word Buddy QR Code](docs/img/WordBuddy-QR-Code.png)
 
@@ -90,6 +90,12 @@ https://expo.dev/accounts/<your-account>/projects/word-buddy/builds/<build-id>
 
 5. Download the APK:
 Once the build completes, open the URL provided by EAS and download the APK. You can then install it on your Android device.
+
+6. Attach the APK to the GitHub release, so the link in this README keeps working (EAS download links expire):
+
+```bash
+gh release upload <version> WordBuddy-<version>.apk
+```
 
 **Notes**:
 
