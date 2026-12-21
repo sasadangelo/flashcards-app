@@ -1,6 +1,7 @@
 // app/contexts/DeckContext.tsx
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { Deck } from '../../models/Deck';
+import { migrateRenamedCards } from '../../utils/CardMigrations';
 
 import deckData5 from '../data/decks/fifth-350-essential/deck.json';
 import deckData6 from '../data/decks/sixth-500-essential/deck.json';
@@ -15,16 +16,21 @@ export const DeckProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const [decks, setDecks] = useState<Deck[]>([]);
 
     useEffect(() => {
-        const loadedDecks = [
-            new Deck(deckData1),
-            new Deck(deckData2),
-            new Deck(deckData3),
-            new Deck(deckData4),
-            new Deck(deckData5),
-            new Deck(deckData6),
-        ];
-        setDecks(loadedDecks);
-        console.log('Decks loaded:', loadedDecks.map(d => d.name));
+        const load = async () => {
+            // Move SRS progress of renamed cards before any card reads it
+            await migrateRenamedCards();
+            const loadedDecks = [
+                new Deck(deckData1),
+                new Deck(deckData2),
+                new Deck(deckData3),
+                new Deck(deckData4),
+                new Deck(deckData5),
+                new Deck(deckData6),
+            ];
+            setDecks(loadedDecks);
+            console.log('Decks loaded:', loadedDecks.map(d => d.name));
+        };
+        load();
     }, []);
 
     return <DeckContext.Provider value={decks}>{children}</DeckContext.Provider>;

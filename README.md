@@ -1,6 +1,6 @@
 # WordBuddy – English Vocabulary Builder App
 
-WordBuddy is an English vocabulary learning app focused on the **650 most frequent and useful English words**. It helps learners build a solid vocabulary foundation through images, sounds, and repeated practice.
+WordBuddy is an English vocabulary learning app focused on **1500 frequent and useful English words**. It helps learners build a solid vocabulary foundation through images, sounds, and repeated practice.
 
 - **Not a translation app:** WordBuddy prioritizes **correct pronunciation** and auditory memory over direct translation.
 - Uses **images and sounds** to stimulate memory and aid recall.
@@ -12,7 +12,7 @@ You can install the app on your phone [using this link.](https://expo.dev/accoun
 
 ## Key Features
 
-- Learn and practice the 650 most common English words
+- Learn and practice 1500 common English words, grouped in 6 decks from easiest to hardest
 - Enhance your listening and pronunciation skills
 - Visual and auditory association to improve retention
 - Smart repetition scheduling via SRS to maximize memory consolidation
@@ -21,9 +21,9 @@ You can install the app on your phone [using this link.](https://expo.dev/accoun
 
 ### Prerequisites
 
-- Node.js (v16 or higher)
+- Node.js 20 or 22 LTS (Expo SDK 53 is not tested on newer versions)
 - npm or yarn
-- Expo CLI (optional, you can use `npx`)
+- EAS CLI, only to build the APK (`npm install -g eas-cli`); Expo CLI is used with `npx expo` and does not need a global install
 
 [Check out here how](docs/Pre-Requisites.md) to install them.
 
@@ -56,6 +56,7 @@ npx expo start
 2. Scan the QR code displayed in the terminal or browser to open WordBuddy on your device.
 
 **Notes**:
+- Expo Go from the stores runs only the latest Expo SDK. This project uses SDK 53, so Expo Go may refuse to open it: in that case install the APK (see below).
 - Your phone and computer must be on the same local network to connect.
 - This mode is intended for development and testing, with live reload enabled.
 - For production or standalone app installs, use EAS Build to generate APK/AAB files.
@@ -70,13 +71,9 @@ To generate an official Android APK that can be installed on any device:
 eas login
 ```
 
-2. Configure EAS Build (only if you haven't yet) to generate the `eas.jons` file:
+2. Set the new version in `app.config.js` (`version: "0.0.4"`). The Android `versionCode` is increased automatically by EAS.
 
-```bash
-eas build:configure
-```
-
-**Note**: this must be done only the first time you build the APK.
+**Note**: `eas.json` is already in the repository, so `eas build:configure` is not needed.
 
 3. Build the APK using the production profile from eas.json:
 
@@ -97,3 +94,13 @@ Once the build completes, open the URL provided by EAS and download the APK. You
 **Notes**:
 
 Make sure your device allows installation from unknown sources.
+
+### Update the app without losing progress
+
+The words you learned are saved on the phone. To keep them when you install a new version:
+
+- Install the new APK **over the old one**: do not uninstall the app first, uninstalling deletes all progress.
+- Always build with the `production` profile of the `word-buddy` EAS project. The package name (`org.code4projects.wordbuddy` in `app.config.js`) and the signing key kept by EAS must stay the same, otherwise Android installs it as a different app or refuses the update.
+- Progress is saved by card name: if you rename a card, add the old and new name to `RENAMED_CARDS` in `utils/CardMigrations.ts`.
+
+**Note**: `app.config.js` defines the app configuration, the settings in `app.json` are not used.
