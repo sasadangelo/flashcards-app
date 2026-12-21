@@ -69,7 +69,6 @@ def generate_image(
         if resp.status_code != 200:
             print(f"Error for '{word}': Status {resp.status_code}")
             print(f"Response: {resp.text[:200]}")
-            print(f"Headers sent: {headers}")
 
         resp.raise_for_status()
 
