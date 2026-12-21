@@ -110,7 +110,7 @@ def check_deck(folder: str):
         if word not in image_keys:
             missing_in_image_map.append(word)
         else:
-            image_file = os.path.join(folder, "images", f"{word}.png")
+            image_file = os.path.join(folder, "images", f"{word}.webp")
             if not os.path.exists(image_file):
                 missing_image_files.append(word)
 

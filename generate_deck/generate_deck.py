@@ -73,9 +73,9 @@ def generate_image(
         resp.raise_for_status()
 
         img = Image.open(BytesIO(resp.content))
-        filename = f"{word.replace(' ', '_')}.png"
+        filename = f"{word.replace(' ', '_')}.webp"
         path = os.path.join(save_dir, filename)
-        img.save(path)
+        img.convert("RGB").save(path, "WEBP", quality=85, method=6)
         print(f"Saved image: {path}")
 
     except requests.exceptions.HTTPError as e:
@@ -101,7 +101,7 @@ def generate_images_from_deck(
 
     for card in cards:
         word = card["name"]
-        filename = f"{word.replace(' ', '_')}.png"
+        filename = f"{word.replace(' ', '_')}.webp"
         path = os.path.join(images_folder, filename)
 
         if os.path.exists(path):
@@ -216,7 +216,7 @@ def main():
     create_directories(base_path)
     create_deck_json(words, base_path, deck_slug, deck_name)
     create_map_ts_file(words, base_path, "audiosMap.ts", "mp3")
-    create_map_ts_file(words, base_path, "imagesMap.ts", "png")
+    create_map_ts_file(words, base_path, "imagesMap.ts", "webp")
 
     deck_json_path = os.path.join(base_path, "deck.json")
     audio_folder = os.path.join(base_path, "audio")
