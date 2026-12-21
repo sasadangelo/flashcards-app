@@ -71,6 +71,7 @@ export const audiosMap: { [key: string]: any } = {
   "prince": require('./audio/prince.mp3'),
   "princess": require('./audio/princess.mp3'),
   "pyjamas": require('./audio/pyjamas.mp3'),
+  "pyjamas_pajamas": require('./audio/pyjamas_pajamas.mp3'),
   "queen": require('./audio/queen.mp3'),
   "restaurant": require('./audio/restaurant.mp3'),
   "roof": require('./audio/roof.mp3'),

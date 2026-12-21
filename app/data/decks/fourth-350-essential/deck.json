@@ -129,7 +129,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "bɐːθ"
+      "ipa": "bɐːθ",
+      "synonyms": [
+        "Bathtub"
+      ]
     },
     {
       "name": "beat",
@@ -754,9 +757,7 @@
       "categories": [
         "Beverages"
       ],
-      "ipa": "dɹɪŋk",
-      "simple_past": "",
-      "past_participle": ""
+      "ipa": "dɹɪŋk"
     },
     {
       "name": "drive",
@@ -798,7 +799,10 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "ɜːθ"
+      "ipa": "ɜːθ",
+      "synonyms": [
+        "World"
+      ]
     },
     {
       "name": "east",
@@ -1347,7 +1351,10 @@
       "categories": [
         "Society"
       ],
-      "ipa": "ˈhɒlɪdeɪ"
+      "ipa": "ˈhɒlɪdeɪ",
+      "synonyms": [
+        "Vacation"
+      ]
     },
     {
       "name": "hot",
@@ -1823,7 +1830,10 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈməʊ.tə.baɪk"
+      "ipa": "ˈməʊ.tə.baɪk",
+      "synonyms": [
+        "Motorcycle"
+      ]
     },
     {
       "name": "mushroom",
@@ -2462,7 +2472,10 @@
       "categories": [
         "Location"
       ],
-      "ipa": "ʃɒp"
+      "ipa": "ʃɒp",
+      "synonyms": [
+        "Store"
+      ]
     },
     {
       "name": "short_height",
@@ -2813,7 +2826,10 @@
       "categories": [
         "Location"
       ],
-      "ipa": "juːnɪˈvɜːsətiː"
+      "ipa": "juːnɪˈvɜːsətiː",
+      "synonyms": [
+        "College"
+      ]
     },
     {
       "name": "waiter",
