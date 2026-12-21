@@ -14,7 +14,7 @@ const LEVELS = [
     { level: "B1", min: 1500, max: 2499, steps: [{ min: 1500, max: 1799 }, { min: 1800, max: 1999 }, { min: 2000, max: 2199 }, { min: 2200, max: 2399 }, { min: 2400, max: 2499 }] },
     { level: "B2", min: 2500, max: 3999, steps: [{ min: 2500, max: 2799 }, { min: 2800, max: 3099 }, { min: 3100, max: 3399 }, { min: 3400, max: 3699 }, { min: 3700, max: 3999 }] },
     { level: "C1", min: 4000, max: 5999, steps: [{ min: 4000, max: 4399 }, { min: 4400, max: 4799 }, { min: 4800, max: 5199 }, { min: 5200, max: 5599 }, { min: 5600, max: 5999 }] },
-    { level: "C2", min: 500, max: 7999, steps: [{ min: 6000, max: 6399 }, { min: 6400, max: 6799 }, { min: 6800, max: 7199 }, { min: 7200, max: 7599 }, { min: 7600, max: 7999 }] },
+    { level: "C2", min: 6000, max: 7999, steps: [{ min: 6000, max: 6399 }, { min: 6400, max: 6799 }, { min: 6800, max: 7199 }, { min: 7200, max: 7599 }, { min: 7600, max: 7999 }] },
 ];
 
 export class Stats {
@@ -48,13 +48,13 @@ export class Stats {
         for (const card of cards) {
             const { nextReview } = await card.getReviewData();
 
-            // Se la carta è stata studiata almeno una volta
-            studied++;
-
             if (!nextReview) {
-                // Carta nuova -> conta solo come studied
+                // Carta mai studiata -> non conta
                 continue;
             }
+
+            // La carta è stata studiata almeno una volta
+            studied++;
 
             const diffDays = Math.ceil(
                 (nextReview.getTime() - today.getTime()) / (1000 * 60 * 60 * 24)

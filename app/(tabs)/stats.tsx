@@ -1,6 +1,7 @@
 // app/(tabs)/stats.tsx
 
-import React, { useEffect, useState } from 'react';
+import { useFocusEffect } from '@react-navigation/native';
+import React, { useCallback, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import CEFRGauge from '../../components/CEFRGauge';
 import { Stats } from '../../models/Stats';
@@ -14,7 +15,8 @@ export default function StatsScreen() {
     const [longCount, setLongCount] = useState(0);
     const [cefr, setCefr] = useState<{ level: string; progress: number }>({ level: 'pre-A1.1', progress: 0 });
 
-    useEffect(() => {
+    // Ricalcola ogni volta che si apre la pagina: i progressi cambiano studiando o con il reset
+    useFocusEffect(useCallback(() => {
         const loadStats = async () => {
             if (!decks.length) {
                 console.log('No decks available yet.');
@@ -34,7 +36,7 @@ export default function StatsScreen() {
         };
 
         loadStats();
-    }, [decks]);
+    }, [decks]));
 
     return (
         <ScrollView contentContainerStyle={styles.container}>
