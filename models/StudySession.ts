@@ -99,6 +99,44 @@ export class StudySession {
         }
     }
 
+    // "Salta" o "Conosco": la carta esce dalla coda senza contare nel limite giornaliero.
+    // Al suo posto entra un'altra carta dello stesso deck, se c'è.
+    // Restituisce true se è entrata una carta sostitutiva.
+    async skipOrKnow(action: 'skip' | 'know'): Promise<boolean> {
+        const card = this.currentCard;
+        if (!card) {
+            logger.warn(`Tried to ${action} with no current card`);
+            return false;
+        }
+
+        if (action === 'skip') {
+            await this.srs.skip(card);
+        } else {
+            await this.srs.markKnown(card);
+        }
+        logger.debug(`Card "${card.name}" ${action === 'skip' ? 'skipped' : 'marked as known'}`);
+
+        this.cardsToStudy.splice(this.currentIndex, 1);
+        const replaced = await this.addReplacementCard();
+
+        if (this.currentIndex >= this.cardsToStudy.length) {
+            this.currentIndex = 0;
+        }
+        return replaced;
+    }
+
+    private async addReplacementCard(): Promise<boolean> {
+        const candidates = this.mode === 'new'
+            ? await this.deck.getNewCards(Number.MAX_VALUE)
+            : await this.deck.getReviewCards(Number.MAX_VALUE);
+        const queued = new Set(this.cardsToStudy.map(c => c.name));
+        const replacement = candidates.find(c => !queued.has(c.name));
+        if (!replacement) return false;
+        this.cardsToStudy.push(replacement);
+        logger.debug(`Added replacement card "${replacement.name}"`);
+        return true;
+    }
+
     next() {
         if (this.currentIndex < this.cardsToStudy.length - 1) {
             this.currentIndex++;

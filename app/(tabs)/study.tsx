@@ -50,6 +50,8 @@ export default function StudyScreen() {
     const [newStudiedCount, setNewStudiedCount] = useState(0);
     const [reviewStudiedCount, setReviewStudiedCount] = useState(0);
     const [autoAudio, setAutoAudio] = useState(true);
+    // Forza il ridisegno quando cambia la carta corrente senza girarla (Salta / Conosco)
+    const [, setQueueVersion] = useState(0);
 
     useFocusEffect(
         React.useCallback(() => {
@@ -407,6 +409,17 @@ export default function StudyScreen() {
             />
 
             {
+                !showBack && (
+                    <View style={styles.frontButtons}>
+                        <Button title="Salta" onPress={() => handleSkipOrKnow('skip')} color="#7f8c8d" />
+                        {cardType === 'new' && (
+                            <Button title="Conosco" onPress={() => handleSkipOrKnow('know')} color="#2980b9" />
+                        )}
+                    </View>
+                )
+            }
+
+            {
                 showBack && (
                     <View style={styles.buttons}>
                         <Button title="Ripeti" onPress={() => handleAnswer('again')} color="#e74c3c" />
@@ -418,6 +431,21 @@ export default function StudyScreen() {
             }
         </View >
     );
+
+    // "Salta" e "Conosco" non contano tra le carte studiate oggi
+    async function handleSkipOrKnow(action: 'skip' | 'know') {
+        if (!session) return;
+
+        const replaced = await session.skipOrKnow(action);
+        setShowBack(false);
+        setQueueVersion((v) => v + 1);
+        if (!replaced) {
+            setTotalCards((prev) => Math.max(0, prev - 1));
+        }
+        if (session.isDone) {
+            setCurrentSession(null);
+        }
+    }
 
     async function handleAnswer(difficulty: Difficulty) {
         if (!session) return;
@@ -469,6 +497,12 @@ const styles = StyleSheet.create({
     buttons: {
         flexDirection: 'row',
         justifyContent: 'space-between',
+        marginTop: 10,
+        width: '90%',
+    },
+    frontButtons: {
+        flexDirection: 'row',
+        justifyContent: 'space-evenly',
         marginTop: 10,
         width: '90%',
     },

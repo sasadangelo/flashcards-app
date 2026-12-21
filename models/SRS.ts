@@ -37,6 +37,23 @@ function applyRandomness(interval: number, difficulty: Difficulty): number {
     return Math.max(1, Math.round(interval * (1 + variation)));
 }
 
+// Data (a mezzanotte) tra `interval` giorni, nel formato salvato in AsyncStorage
+function nextReviewDateString(interval: number): string {
+    const nextDate = Clock.today();
+    nextDate.setDate(nextDate.getDate() + interval);
+    const year = nextDate.getFullYear();
+    const month = (nextDate.getMonth() + 1).toString().padStart(2, '0');
+    const day = nextDate.getDate().toString().padStart(2, '0');
+    return `${year}-${month}-${day}T00:00:00`;
+}
+
+// Carta saltata: non torna mai, né come nuova né come ripasso
+const SKIPPED_REVIEW_DATE = '9999-12-31T00:00:00';
+// Carta "Conosco": primo ripasso tra 45 e 90 giorni
+const KNOWN_MIN_DAYS = 45;
+const KNOWN_MAX_DAYS = 90;
+const CARD_FIELDS = ['reps', 'interval', 'ease', 'nextReview', 'difficulty', 'status'];
+
 export class SRS {
     // Ottieni la base della chiave per una card
     getKeyBase(card: Card): string {
@@ -82,21 +99,7 @@ export class SRS {
 
         // Calcola la data del prossimo review
         const today = Clock.today();
-        const nextDate = Clock.today();
-        nextDate.setDate(nextDate.getDate() + newInterval);
-
-        // Ottieni anno, mese, giorno
-        const year = nextDate.getFullYear();
-        const month = (nextDate.getMonth() + 1).toString().padStart(2, '0');
-        const day = nextDate.getDate().toString().padStart(2, '0');
-
-        // Ora fissa a mezzanotte (00:00:00)
-        const hours = '00';
-        const minutes = '00';
-        const seconds = '00';
-
-        // Costruisci la stringa completa con ora
-        const nextDateStr = `${year}-${month}-${day}T${hours}:${minutes}:${seconds}`;
+        const nextDateStr = nextReviewDateString(newInterval);
 
         logger.debug('[SRS:handleAnswer] SRS today: ', today)
         logger.debug('[SRS:handleAnswer] SRS new interval: ', newInterval)
@@ -114,5 +117,49 @@ export class SRS {
         logger.debug(
             `[SRS:handleAnswer] ${card.name} → reps: ${newReps}, ease: ${newEase}, next: ${nextDateStr}`
         );
+    }
+
+    // "Salta": la carta è conosciuta benissimo e non va più ripetuta
+    async skip(card: Card) {
+        const keyBase = this.getKeyBase(card);
+        await AsyncStorage.multiSet([
+            [`${keyBase}_nextReview`, SKIPPED_REVIEW_DATE],
+            [`${keyBase}_status`, 'skipped'],
+        ]);
+        logger.debug(`[SRS:skip] ${card.name} skipped`);
+    }
+
+    // "Conosco": la carta va direttamente in memoria a lungo termine
+    async markKnown(card: Card) {
+        const keyBase = this.getKeyBase(card);
+        const interval = KNOWN_MIN_DAYS + Math.floor(Math.random() * (KNOWN_MAX_DAYS - KNOWN_MIN_DAYS + 1));
+        const nextDateStr = nextReviewDateString(interval);
+        await AsyncStorage.multiSet([
+            [`${keyBase}_reps`, '3'],
+            [`${keyBase}_interval`, interval.toString()],
+            [`${keyBase}_ease`, '2.5000'],
+            [`${keyBase}_nextReview`, nextDateStr],
+            [`${keyBase}_difficulty`, 'easy'],
+            [`${keyBase}_status`, 'known'],
+        ]);
+        logger.debug(`[SRS:markKnown] ${card.name} → interval: ${interval}, next: ${nextDateStr}`);
+    }
+
+    // Nomi delle carte saltate, in ordine alfabetico
+    static async getSkippedCardNames(): Promise<string[]> {
+        const keys = (await AsyncStorage.getAllKeys()).filter(
+            key => key.startsWith('card_') && key.endsWith('_status')
+        );
+        const entries = await AsyncStorage.multiGet(keys);
+        return entries
+            .filter(([, value]) => value === 'skipped')
+            .map(([key]) => key.slice('card_'.length, -'_status'.length))
+            .sort();
+    }
+
+    // Rimette in studio una carta saltata: torna a essere una carta nuova
+    static async restoreCard(name: string) {
+        await AsyncStorage.multiRemove(CARD_FIELDS.map(field => `card_${name}_${field}`));
+        logger.debug(`[SRS:restoreCard] ${name} restored as new`);
     }
 }

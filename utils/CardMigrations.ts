@@ -9,7 +9,7 @@ const RENAMED_CARDS: Record<string, string> = {
     gabbage: 'cabbage',
 };
 
-const SRS_FIELDS = ['reps', 'interval', 'ease', 'nextReview', 'difficulty'];
+const SRS_FIELDS = ['reps', 'interval', 'ease', 'nextReview', 'difficulty', 'status'];
 
 const keysFor = (name: string) => SRS_FIELDS.map((field) => `card_${name}_${field}`);
 

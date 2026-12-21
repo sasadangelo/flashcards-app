@@ -1,6 +1,8 @@
 import { Picker } from '@react-native-picker/picker';
-import React, { useEffect, useState } from 'react';
-import { Alert, Button, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
+import { useFocusEffect } from '@react-navigation/native';
+import React, { useCallback, useEffect, useState } from 'react';
+import { Alert, Button, ScrollView, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
+import { SRS } from '../../models/SRS';
 import { AppConfig, CardOrder, ConfigManager } from '../../utils/ConfigManager';
 
 export default function SettingsScreen() {
@@ -12,6 +14,24 @@ export default function SettingsScreen() {
     });
 
     const [loading, setLoading] = useState(true);
+    const [skippedCards, setSkippedCards] = useState<string[]>([]);
+    const [showSkipped, setShowSkipped] = useState(false);
+
+    const loadSkippedCards = useCallback(async () => {
+        setSkippedCards(await SRS.getSkippedCardNames());
+    }, []);
+
+    // Ricarica la lista ogni volta che si apre la pagina (le carte si saltano dallo studio)
+    useFocusEffect(
+        useCallback(() => {
+            loadSkippedCards();
+        }, [loadSkippedCards])
+    );
+
+    const restoreCard = async (name: string) => {
+        await SRS.restoreCard(name);
+        await loadSkippedCards();
+    };
 
     useEffect(() => {
         (async () => {
@@ -37,6 +57,7 @@ export default function SettingsScreen() {
     const resetProgress = async () => {
         try {
             await ConfigManager.resetProgress();
+            await loadSkippedCards();
             Alert.alert('Progressi resettati');
         } catch (e) {
             Alert.alert('Errore nel resettare i progressi');
@@ -53,7 +74,7 @@ export default function SettingsScreen() {
     }
 
     return (
-        <View style={styles.container}>
+        <ScrollView style={styles.scroll} contentContainerStyle={styles.container}>
             <Text style={styles.label}>Limite carte nuove al giorno</Text>
             <TextInput
                 style={styles.input}
@@ -99,14 +120,33 @@ export default function SettingsScreen() {
             </View>
 
             <View style={styles.buttons}>
+                <Button
+                    title={`${showSkipped ? 'Nascondi' : 'Mostra'} carte saltate (${skippedCards.length})`}
+                    onPress={() => setShowSkipped(!showSkipped)}
+                    color="#7f8c8d"
+                />
+            </View>
+
+            {showSkipped && skippedCards.length === 0 && (
+                <Text style={styles.emptyText}>Nessuna carta saltata</Text>
+            )}
+            {showSkipped && skippedCards.map(name => (
+                <View key={name} style={styles.skippedRow}>
+                    <Text style={styles.skippedName}>{name.replace(/_/g, ' ')}</Text>
+                    <Button title="Ripristina" onPress={() => restoreCard(name)} color="#27ae60" />
+                </View>
+            ))}
+
+            <View style={styles.buttons}>
                 <Button title="Reset Progressi" onPress={resetProgress} color="#c0392b" />
             </View>
-        </View>
+        </ScrollView>
     );
 }
 
 const styles = StyleSheet.create({
-    container: { flex: 1, padding: 20, justifyContent: 'flex-start' },
+    scroll: { flex: 1 },
+    container: { padding: 20, justifyContent: 'flex-start' },
     label: { fontSize: 16, marginVertical: 8 },
     input: {
         borderWidth: 1,
@@ -128,4 +168,14 @@ const styles = StyleSheet.create({
     buttons: {
         marginTop: 20,
     },
+    skippedRow: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        paddingVertical: 6,
+        borderBottomWidth: 1,
+        borderBottomColor: '#eee',
+    },
+    skippedName: { fontSize: 16 },
+    emptyText: { marginTop: 10, color: '#777', textAlign: 'center' },
 });
