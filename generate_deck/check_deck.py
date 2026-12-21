@@ -9,6 +9,11 @@ def normalize(s: str) -> str:
     return s.strip().lower().replace(" ", "_")
 
 
+def variant_key(name: str, value: str, suffix: str = "") -> str:
+    """Chiave audio come la costruisce l'app (study.tsx): `${name}_${value}` in lowercase, spazi inclusi."""
+    return f"{name}_{value.strip()}{suffix}".lower()
+
+
 def check_deck(folder: str):
     deck_file = os.path.join(folder, "deck.json")
     audio_map_file = os.path.join(folder, "audiosMap.ts")
@@ -58,14 +63,12 @@ def check_deck(folder: str):
 
         # simple_past → name_SimplePast_simple
         if "simple_past" in card:
-            simple_past = normalize(card["simple_past"])
-            audio_variants.append(f"{name}_{simple_past}_simple")
+            audio_variants.append(variant_key(name, card["simple_past"], "_simple"))
             simple_past_count += 1
 
         # past_participle → name_PastParticiple_participle
         if "past_participle" in card:
-            past_participle = normalize(card["past_participle"])
-            audio_variants.append(f"{name}_{past_participle}_participle")
+            audio_variants.append(variant_key(name, card["past_participle"], "_participle"))
             past_participle_count += 1
 
         # check categorie
@@ -84,9 +87,9 @@ def check_deck(folder: str):
         image_map_text = f.read()
 
     # Regex che cattura chiavi sia con virgolette che senza
-    key_pattern = r'["\']?([a-zA-Z0-9_]+)["\']?\s*:\s*require'
-    audio_keys = set(re.findall(key_pattern, audio_map_text))
-    image_keys = set(re.findall(key_pattern, image_map_text))
+    key_pattern = r'["\']?([a-zA-Z0-9_ ]+)["\']?\s*:\s*require'
+    audio_keys = {k.strip() for k in re.findall(key_pattern, audio_map_text)}
+    image_keys = {k.strip() for k in re.findall(key_pattern, image_map_text)}
 
     missing_in_audio_map = []
     missing_in_image_map = []

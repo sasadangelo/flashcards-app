@@ -117,7 +117,7 @@ export const imagesMap: { [key: string]: any } = {
   "fourth": require('./images/fourth.png'),
   "france": require('./images/france.png'),
   "frequently": require('./images/frequently.png'),
-  "gabbage": require('./images/gabbage.png'),
+  "cabbage": require('./images/cabbage.png'),
   "gallery": require('./images/gallery.png'),
   "garlic": require('./images/garlic.png'),
   "germany": require('./images/germany.png'),

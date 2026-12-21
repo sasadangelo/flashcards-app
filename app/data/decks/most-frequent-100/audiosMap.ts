@@ -27,6 +27,7 @@ export const audiosMap: { [key: string]: any } = {
     clock: require('./audio/clock.mp3'),
     cloud: require('./audio/cloud.mp3'),
     cookie: require('./audio/cookie.mp3'),
+    cookie_biscuit: require('./audio/cookie_biscuit.mp3'),
     cow: require('./audio/cow.mp3'),
     cup: require('./audio/cup.mp3'),
     dog: require('./audio/dog.mp3'),

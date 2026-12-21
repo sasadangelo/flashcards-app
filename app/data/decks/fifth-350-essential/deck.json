@@ -311,7 +311,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈbʌkɪt"
+      "ipa": "ˈbʌkɪt",
+      "synonyms": [
+        "Pail"
+      ]
     },
     {
       "name": "bug",
@@ -1017,8 +1020,8 @@
       "ipa": "ˈfɹiː.kwənt.li"
     },
     {
-      "name": "gabbage",
-      "back": "Gabbage",
+      "name": "cabbage",
+      "back": "Cabbage",
       "categories": [
         "Food"
       ],
@@ -1281,7 +1284,10 @@
       "categories": [
         "Body"
       ],
-      "ipa": "ˈɪn.dʒə.ɹi"
+      "ipa": "ˈɪn.dʒə.ɹi",
+      "synonyms": [
+        "Wound"
+      ]
     },
     {
       "name": "instrument",
@@ -1424,7 +1430,10 @@
       "categories": [
         "Electronics"
       ],
-      "ipa": "lʌɪt · bʌlb"
+      "ipa": "lʌɪt · bʌlb",
+      "synonyms": [
+        "Bulb"
+      ]
     },
     {
       "name": "lime",
@@ -1545,6 +1554,7 @@
     {
       "name": "marmalade",
       "back": "Marmalade",
+      "front_note": "made with citrus fruit like oranges",
       "categories": [
         "Food"
       ],
@@ -1814,7 +1824,10 @@
       "categories": [
         "Society"
       ],
-      "ipa": "ˈpækɪdʒ"
+      "ipa": "ˈpækɪdʒ",
+      "synonyms": [
+        "Parcel"
+      ]
     },
     {
       "name": "paint_verb",
@@ -2696,7 +2709,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "tɹæʃ · bɪn"
+      "ipa": "tɹæʃ · bɪn",
+      "synonyms": [
+        "Bin"
+      ]
     },
     {
       "name": "treasure",
@@ -2720,7 +2736,10 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈtrɒl.i"
+      "ipa": "ˈtrɒl.i",
+      "synonyms": [
+        "Cart"
+      ]
     },
     {
       "name": "ugly",
