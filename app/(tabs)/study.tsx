@@ -503,7 +503,7 @@ const styles = StyleSheet.create({
     frontButtons: {
         flexDirection: 'row',
         justifyContent: 'space-evenly',
-        marginTop: 10,
+        marginTop: 40,
         width: '90%',
     },
     counter: { marginBottom: 10, fontSize: 18 },
