@@ -1,6 +1,6 @@
 # WordBuddy – English Vocabulary Builder App
 
-WordBuddy is an English vocabulary learning app focused on **1500 frequent and useful English words**. It helps learners build a solid vocabulary foundation through images, sounds, and repeated practice.
+WordBuddy is an English vocabulary learning app focused on **2000 frequent and useful English words**. It helps learners build a solid vocabulary foundation through images, sounds, and repeated practice.
 
 - **Not a translation app:** WordBuddy prioritizes **correct pronunciation** and auditory memory over direct translation.
 - Uses **images and sounds** to stimulate memory and aid recall.
@@ -12,7 +12,7 @@ You can install the app on your Android phone by downloading the APK of the [lat
 
 ## Key Features
 
-- Learn and practice 1500 common English words, grouped in 6 decks from easiest to hardest
+- Learn and practice 2000 common English words, grouped in 7 decks from easiest to hardest
 - Enhance your listening and pronunciation skills
 - Visual and auditory association to improve retention
 - Smart repetition scheduling via SRS to maximize memory consolidation
