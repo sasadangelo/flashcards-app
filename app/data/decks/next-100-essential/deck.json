@@ -158,7 +158,8 @@
       ],
       "ipa": "ˈkʌb.əd",
       "synonyms": [
-        "Closet"
+        "Closet",
+        "Wardrobe"
       ]
     },
     {
@@ -299,7 +300,10 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈɡlasɪz"
+      "ipa": "ˈɡlasɪz",
+      "synonyms": [
+        "Goggles"
+      ]
     },
     {
       "name": "glove",

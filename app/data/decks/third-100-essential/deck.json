@@ -68,7 +68,8 @@
       "name": "big",
       "back": "Big",
       "synonyms": [
-        "Large"
+        "Large",
+        "Huge"
       ],
       "categories": [
         "Adjectives"
@@ -121,7 +122,10 @@
       "categories": [
         "Food"
       ],
-      "ipa": "tʃɪps"
+      "ipa": "tʃɪps",
+      "synonyms": [
+        "Fries"
+      ]
     },
     {
       "name": "christmas_tree",

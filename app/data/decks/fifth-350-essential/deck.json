@@ -303,7 +303,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "bɹʌʃ"
+      "ipa": "bɹʌʃ",
+      "synonyms": [
+        "Paintbrush"
+      ]
     },
     {
       "name": "bucket",
@@ -498,7 +501,10 @@
       "categories": [
         "Job"
       ],
-      "ipa": "ˈkɛmɪst"
+      "ipa": "ˈkɛmɪst",
+      "synonyms": [
+        "Scientist"
+      ]
     },
     {
       "name": "chess",
@@ -1136,7 +1142,10 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈhæm.bə.ɡə"
+      "ipa": "ˈhæm.bə.ɡə",
+      "synonyms": [
+        "Burger"
+      ]
     },
     {
       "name": "handbag",
@@ -1816,7 +1825,10 @@
       "categories": [
         "Electronics"
       ],
-      "ipa": "ˈaʊtlɛt"
+      "ipa": "ˈaʊtlɛt",
+      "synonyms": [
+        "Socket"
+      ]
     },
     {
       "name": "package",

@@ -541,7 +541,10 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "bəʊ"
+      "ipa": "bəʊ",
+      "synonyms": [
+        "Ribbon"
+      ]
     },
     {
       "name": "brake",
@@ -1369,7 +1372,10 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "dʌv"
+      "ipa": "dʌv",
+      "synonyms": [
+        "Pigeon"
+      ]
     },
     {
       "name": "dragonfly",
@@ -2903,7 +2909,10 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈɹeɪvən"
+      "ipa": "ˈɹeɪvən",
+      "synonyms": [
+        "Crow"
+      ]
     },
     {
       "name": "rectangle",
@@ -3345,7 +3354,10 @@
       "categories": [
         "Art"
       ],
-      "ipa": "ˈstæt.juː"
+      "ipa": "ˈstæt.juː",
+      "synonyms": [
+        "Sculpture"
+      ]
     },
     {
       "name": "stomach",
@@ -3582,7 +3594,10 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "tɔːtʃ"
+      "ipa": "tɔːtʃ",
+      "synonyms": [
+        "Flashlight"
+      ]
     },
     {
       "name": "tornado",

@@ -26,7 +26,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈskuːl.bæɡ"
+      "ipa": "ˈskuːl.bæɡ",
+      "synonyms": [
+        "Backpack"
+      ]
     },
     {
       "name": "banana",
@@ -236,7 +239,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "kʌp"
+      "ipa": "kʌp",
+      "synonyms": [
+        "Mug"
+      ]
     },
     {
       "name": "dog",

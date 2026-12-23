@@ -45,20 +45,18 @@ def check_deck(folder: str):
 
         # abbreviation → name_abbreviation
         if "abbreviation" in card:
-            abbr = normalize(card["abbreviation"])
-            audio_variants.append(f"{name}_{abbr}")
+            audio_variants.append(variant_key(name, card["abbreviation"]))
             abbrev_count += 1
 
         # synonyms → name_synonym
         if "synonyms" in card and isinstance(card["synonyms"], list):
             for syn in card["synonyms"]:
-                audio_variants.append(f"{name}_{normalize(syn)}")
+                audio_variants.append(variant_key(name, syn))
                 syn_count += 1
 
         # plural → name_plural
         if "plural" in card:
-            plural = normalize(card["plural"])
-            audio_variants.append(f"{name}_{plural}")
+            audio_variants.append(variant_key(name, card["plural"]))
             plural_count += 1
 
         # simple_past → name_SimplePast_simple

@@ -344,7 +344,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈkɑː(ɹ)pɪt"
+      "ipa": "ˈkɑː(ɹ)pɪt",
+      "synonyms": [
+        "Rug"
+      ]
     },
     {
       "name": "carry",
@@ -1645,7 +1648,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "lɒk"
+      "ipa": "lɒk",
+      "synonyms": [
+        "Padlock"
+      ]
     },
     {
       "name": "log",
@@ -2186,7 +2192,10 @@
       "categories": [
         "Location"
       ],
-      "ipa": "pul"
+      "ipa": "pul",
+      "synonyms": [
+        "Swimming pool"
+      ]
     },
     {
       "name": "poor",
@@ -2751,7 +2760,10 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ˈtʌɪ̯ɚ"
+      "ipa": "ˈtʌɪ̯ɚ",
+      "synonyms": [
+        "Wheel"
+      ]
     },
     {
       "name": "toilet",
