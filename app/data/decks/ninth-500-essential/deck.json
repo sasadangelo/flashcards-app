@@ -1,0 +1,4667 @@
+{
+  "group": "Flashcard Inglese",
+  "name": "None 500 parole essenziali",
+  "slug": "ninth-500-essential",
+  "cards": [
+    {
+      "name": "abacus",
+      "back": "Abacus",
+      "front_note": "a frame with beads used for counting",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈæbəkəs"
+    },
+    {
+      "name": "accelerator",
+      "back": "Accelerator",
+      "front_note": "the pedal that makes the car go faster",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "əkˈsɛləɹeɪtə",
+      "region": "UK"
+    },
+    {
+      "name": "accountant",
+      "back": "Accountant",
+      "front_note": "a person who looks after the money of a company",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "əˈkaʊntənt"
+    },
+    {
+      "name": "aeroplane",
+      "back": "Aeroplane",
+      "region": "UK",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈeəɹəpleɪn"
+    },
+    {
+      "name": "air_conditioner",
+      "back": "Air conditioner",
+      "front_note": "a machine that makes a room cool",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ɛə · kənˈdɪʃənə"
+    },
+    {
+      "name": "air_freshener",
+      "back": "Air freshener",
+      "front_note": "a little paper tree that makes the car smell nice",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ɛə · ˈfɹɛʃənə"
+    },
+    {
+      "name": "airbag",
+      "back": "Airbag",
+      "front_note": "a bag that fills with air in a crash",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈɛəbæɡ"
+    },
+    {
+      "name": "aloe",
+      "back": "Aloe",
+      "front_note": "a plant with thick leaves full of gel",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈæləʊ"
+    },
+    {
+      "name": "aluminum_foil",
+      "back": "Aluminum foil",
+      "front_note": "thin silver metal to wrap food",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "əˈluːmɪnəm · fɔɪl",
+      "region": "US"
+    },
+    {
+      "name": "amphitheater",
+      "back": "Amphitheater",
+      "front_note": "a round open theatre with rows of seats",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈæmfɪθɪətə"
+    },
+    {
+      "name": "aqueduct",
+      "back": "Aqueduct",
+      "front_note": "an old bridge that carried water",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈækwɪdʌkt"
+    },
+    {
+      "name": "archaeologist",
+      "back": "Archaeologist",
+      "front_note": "a person who digs up very old things",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˌɑːkiˈɒlədʒɪst"
+    },
+    {
+      "name": "arugula",
+      "back": "Arugula",
+      "front_note": "a salad leaf with a peppery taste",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "əˈɹuːɡjʊlə",
+      "region": "US"
+    },
+    {
+      "name": "ashtray",
+      "back": "Ashtray",
+      "front_note": "a small dish for cigarette ash",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "æʃtʃɹeɪ"
+    },
+    {
+      "name": "astronomer",
+      "back": "Astronomer",
+      "front_note": "a person who studies the stars",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "əˈstɹɒnəmə"
+    },
+    {
+      "name": "atm",
+      "back": "ATM",
+      "front_note": "a machine in the wall that gives you money",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˌeɪ tiː ˈɛm",
+      "region": "US"
+    },
+    {
+      "name": "aubergine",
+      "back": "Aubergine",
+      "region": "UK",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈəʊbəʒiːn"
+    },
+    {
+      "name": "azalea",
+      "back": "Azalea",
+      "front_note": "a bush covered in pink flowers",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "əˈzeɪliə"
+    },
+    {
+      "name": "bagpipes",
+      "back": "Bagpipes",
+      "front_note": "a Scottish instrument with a bag and pipes",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈbæɡpaɪps"
+    },
+    {
+      "name": "band_aid",
+      "back": "Band-Aid",
+      "front_note": "a small sticky bandage for a cut",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈbænd · eɪd",
+      "region": "US"
+    },
+    {
+      "name": "banjo",
+      "back": "Banjo",
+      "front_note": "a round guitar",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈbæn.dʒəʊ"
+    },
+    {
+      "name": "banker",
+      "back": "Banker",
+      "front_note": "a person who runs a bank",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈbæŋkə"
+    },
+    {
+      "name": "barista",
+      "back": "Barista",
+      "front_note": "a person who makes coffee",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "bəˈɹɪstə"
+    },
+    {
+      "name": "barrier",
+      "back": "Barrier",
+      "front_note": "a bar that goes up and down to stop cars",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈbæɹiə"
+    },
+    {
+      "name": "basil",
+      "back": "Basil",
+      "front_note": "a herb with green leaves, used in pesto",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈbæzəl"
+    },
+    {
+      "name": "bath_mat",
+      "back": "Bath mat",
+      "front_note": "a small mat next to the bath",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "bɑːθ · mæt"
+    },
+    {
+      "name": "battleship",
+      "back": "Battleship",
+      "front_note": "a big war ship",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈbætəlʃɪp"
+    },
+    {
+      "name": "beach_towel",
+      "back": "Beach towel",
+      "front_note": "a big colourful towel to lie on the sand",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "biːtʃ · ˈtaʊəl"
+    },
+    {
+      "name": "beach_umbrella",
+      "back": "Beach umbrella",
+      "front_note": "a big umbrella that gives shade on the beach",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "biːtʃ · ʌmˈbɹɛlə"
+    },
+    {
+      "name": "beanie",
+      "back": "Beanie",
+      "front_note": "a warm, soft hat for cold days",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈbiːni"
+    },
+    {
+      "name": "bed_sheet",
+      "back": "Bed sheet",
+      "front_note": "a large thin cloth that covers the mattress",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "bɛd · ʃiːt"
+    },
+    {
+      "name": "bedside_table",
+      "back": "Bedside table",
+      "front_note": "a small table next to the bed",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈbɛdsaɪd · ˈteɪbəl",
+      "region": "UK"
+    },
+    {
+      "name": "beehive",
+      "back": "Beehive",
+      "front_note": "the home where bees make honey",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈbiːhaɪv"
+    },
+    {
+      "name": "beret",
+      "back": "Beret",
+      "front_note": "a round flat hat",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈbeɹ.eɪ"
+    },
+    {
+      "name": "bike_lane",
+      "back": "Bike lane",
+      "front_note": "a part of the road only for bicycles",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "baɪk · leɪn",
+      "region": "US"
+    },
+    {
+      "name": "bike_lock",
+      "back": "Bike lock",
+      "front_note": "a lock that stops people stealing your bike",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "baɪk · lɒk"
+    },
+    {
+      "name": "biker",
+      "back": "Biker",
+      "front_note": "a person who rides a motorbike",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈbaɪkə"
+    },
+    {
+      "name": "billboard",
+      "back": "Billboard",
+      "front_note": "a huge board with an advert, high up beside a road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈbɪlbɔːd"
+    },
+    {
+      "name": "bin_bag",
+      "back": "Bin bag",
+      "front_note": "a big plastic bag that goes inside the bin, for rubbish",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈbɪn · bæɡ",
+      "region": "UK"
+    },
+    {
+      "name": "binman",
+      "back": "Binman",
+      "front_note": "a person who takes away the rubbish",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈbɪnmæn",
+      "region": "UK"
+    },
+    {
+      "name": "birch",
+      "back": "Birch",
+      "front_note": "a tree with white bark",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "bɜːtʃ"
+    },
+    {
+      "name": "bird_feeder",
+      "back": "Bird feeder",
+      "front_note": "a box with seeds for birds in the garden",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "bɜːd · ˈfiːdə"
+    },
+    {
+      "name": "birdhouse",
+      "back": "Birdhouse",
+      "front_note": "a little house for birds",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈbɜːdhaʊs"
+    },
+    {
+      "name": "birthday_card",
+      "back": "Birthday card",
+      "front_note": "a card you give on someone's birthday",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈbɜːθdeɪ · kɑːd"
+    },
+    {
+      "name": "biscuit",
+      "back": "Biscuit",
+      "region": "UK",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈbɪskɪt"
+    },
+    {
+      "name": "bleach",
+      "back": "Bleach",
+      "front_note": "a strong liquid that cleans and makes clothes white",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "bliːtʃ"
+    },
+    {
+      "name": "blimp",
+      "back": "Blimp",
+      "front_note": "a big balloon that flies",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "blɪmp"
+    },
+    {
+      "name": "blindfold",
+      "back": "Blindfold",
+      "front_note": "a cloth tied over the eyes, so you cannot see",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈblaɪndfəʊld"
+    },
+    {
+      "name": "blossom",
+      "back": "Blossom",
+      "front_note": "the small pink or white flowers that cover fruit trees in spring",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈblɒ.səm"
+    },
+    {
+      "name": "boarding_pass",
+      "back": "Boarding pass",
+      "front_note": "the ticket you show to get on a plane",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈbɔːdɪŋ · pɑːs"
+    },
+    {
+      "name": "bonsai",
+      "back": "Bonsai",
+      "front_note": "a very small tree in a pot",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈbɒnsaɪ"
+    },
+    {
+      "name": "bookcase",
+      "back": "Bookcase",
+      "front_note": "a piece of furniture with shelves for books",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈbʊkkeɪs"
+    },
+    {
+      "name": "bookshop",
+      "back": "Bookshop",
+      "front_note": "a shop that sells books",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈbʊkʃɒp"
+    },
+    {
+      "name": "bottle_opener",
+      "back": "Bottle opener",
+      "front_note": "a tool to take the cap off a bottle",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈbɒtəl · ˈəʊpənə"
+    },
+    {
+      "name": "braces",
+      "back": "Braces",
+      "front_note": "metal wires to straighten teeth",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈbɹeɪsɪz"
+    },
+    {
+      "name": "braces_clothing",
+      "back": "Braces",
+      "front_note": "straps that hold up trousers",
+      "region": "UK",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈbɹeɪsɪz"
+    },
+    {
+      "name": "bricklayer",
+      "back": "Bricklayer",
+      "front_note": "a person who builds walls with bricks",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈbɹɪkleɪə"
+    },
+    {
+      "name": "bridesmaid",
+      "back": "Bridesmaid",
+      "front_note": "a woman who helps the bride",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈbɹaɪdzˌmeɪd"
+    },
+    {
+      "name": "bubble_wand",
+      "back": "Bubble wand",
+      "front_note": "you blow through it to make soap bubbles",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈbʌbəl · wɒnd"
+    },
+    {
+      "name": "bud",
+      "back": "Bud",
+      "front_note": "a flower before it opens",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "bʌd"
+    },
+    {
+      "name": "bulldog",
+      "back": "Bulldog",
+      "front_note": "a strong dog with a flat face",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈbʊldɑɡ"
+    },
+    {
+      "name": "bumper_cars",
+      "back": "Bumper cars",
+      "front_note": "small electric cars that crash into each other at the funfair",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈbʌmpə · kɑːz"
+    },
+    {
+      "name": "bun",
+      "back": "Bun",
+      "front_note": "a small round bread",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "bʌn"
+    },
+    {
+      "name": "bunk_bed",
+      "back": "Bunk bed",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "bʌŋk · bɛd"
+    },
+    {
+      "name": "bus_driver",
+      "back": "Bus driver",
+      "front_note": "a person who drives a bus",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "bʌs · ˈdɹaɪvə"
+    },
+    {
+      "name": "busy",
+      "back": "Busy",
+      "front_note": "having a lot of things to do",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈbɪzi"
+    },
+    {
+      "name": "butchers",
+      "back": "Butcher's",
+      "front_note": "a shop that sells meat",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈbʊtʃəz"
+    },
+    {
+      "name": "cable_car",
+      "back": "Cable car",
+      "front_note": "it carries people up a mountain",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈkeɪbəl · kɑː"
+    },
+    {
+      "name": "cable_tie",
+      "back": "Cable tie",
+      "front_note": "a plastic strip that holds cables together",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkeɪbəl · taɪ",
+      "region": "UK"
+    },
+    {
+      "name": "cafe",
+      "back": "Café",
+      "front_note": "a small place to drink coffee and eat cake",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈkæfeɪ"
+    },
+    {
+      "name": "camellia",
+      "back": "Camellia",
+      "front_note": "a flower with round pink or red petals and shiny leaves",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "kəˈmiːliə"
+    },
+    {
+      "name": "can_opener",
+      "back": "Can opener",
+      "front_note": "a tool to open tins of food",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kæn · ˈəʊpənə",
+      "region": "US"
+    },
+    {
+      "name": "candy_floss",
+      "back": "Candy floss",
+      "front_note": "a pink sugar cloud on a stick",
+      "region": "UK",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈkændi · flɒs"
+    },
+    {
+      "name": "cannoli",
+      "back": "Cannoli",
+      "front_note": "a crispy Sicilian pastry tube filled with sweet cream",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "kəˈnəʊli"
+    },
+    {
+      "name": "cappuccino",
+      "back": "Cappuccino",
+      "front_note": "coffee with milk foam",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˌkæpəˈtʃiːnəʊ"
+    },
+    {
+      "name": "car_jack",
+      "back": "Car jack",
+      "front_note": "a tool to lift a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "kɑː · dʒæk"
+    },
+    {
+      "name": "car_key",
+      "back": "Car key",
+      "front_note": "the key that opens and starts a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "kɑː · kiː"
+    },
+    {
+      "name": "car_park",
+      "back": "Car park",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "kɑː · pɑːk"
+    },
+    {
+      "name": "car_wash",
+      "back": "Car wash",
+      "front_note": "a place where cars are washed",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "kɑː · wɒʃ"
+    },
+    {
+      "name": "cardinal",
+      "back": "Cardinal",
+      "front_note": "an important priest of the Catholic Church, dressed in red",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈkɑː.dɪ.nəl"
+    },
+    {
+      "name": "caretaker",
+      "back": "Caretaker",
+      "front_note": "a person who cleans and looks after a school",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈkɛəteɪkə",
+      "region": "UK"
+    },
+    {
+      "name": "carnation",
+      "back": "Carnation",
+      "front_note": "a flower with frilly petals",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "kɑːˈneɪʃən"
+    },
+    {
+      "name": "carriage",
+      "back": "Carriage",
+      "front_note": "a royal coach pulled by horses",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈkæɹɪdʒ"
+    },
+    {
+      "name": "cart",
+      "back": "Cart",
+      "region": "US",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "kɑːt"
+    },
+    {
+      "name": "cash_machine",
+      "back": "Cash machine",
+      "front_note": "a machine in the wall that gives you money",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "kæʃ · məˈʃiːn",
+      "region": "UK"
+    },
+    {
+      "name": "castanets",
+      "back": "Castanets",
+      "front_note": "two small pieces of wood you click with your fingers",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˌkæstəˈnɛts"
+    },
+    {
+      "name": "caveman",
+      "back": "Caveman",
+      "front_note": "a man who lived in caves long ago",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈkeɪvmæn"
+    },
+    {
+      "name": "cedar",
+      "back": "Cedar",
+      "front_note": "a big tree with flat layers of branches",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈsiːdə"
+    },
+    {
+      "name": "ceiling_fan",
+      "back": "Ceiling fan",
+      "front_note": "a fan that turns on the ceiling",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈsiːlɪŋ · fæn"
+    },
+    {
+      "name": "centaur",
+      "back": "Centaur",
+      "front_note": "half man and half horse in old stories",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsɛntɔː"
+    },
+    {
+      "name": "centipede",
+      "back": "Centipede",
+      "front_note": "a long, thin creature with very many legs",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈsɛntɪpiːd"
+    },
+    {
+      "name": "centre",
+      "back": "Centre",
+      "region": "UK",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsɛntə"
+    },
+    {
+      "name": "chamomile",
+      "back": "Chamomile",
+      "front_note": "a small white flower like a daisy, with a yellow centre",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈkæməmaɪl"
+    },
+    {
+      "name": "chariot",
+      "back": "Chariot",
+      "front_note": "an ancient cart pulled by horses",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈt͡ʃæɹɪət"
+    },
+    {
+      "name": "chessboard",
+      "back": "Chessboard",
+      "front_note": "a board with black and white squares for chess",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtʃɛsbɔːd"
+    },
+    {
+      "name": "chest_of_drawers",
+      "back": "Chest of drawers",
+      "front_note": "a piece of furniture with drawers",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "tʃɛst · əv · dɹɔːz"
+    },
+    {
+      "name": "child_seat",
+      "back": "Child seat",
+      "front_note": "a special seat for a child in the car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "tʃaɪld · siːt"
+    },
+    {
+      "name": "chimney_sweep",
+      "back": "Chimney sweep",
+      "front_note": "a person who cleans chimneys",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈtʃɪmni · swiːp"
+    },
+    {
+      "name": "chrysanthemum",
+      "back": "Chrysanthemum",
+      "front_note": "a flower with many thin petals",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "kɹɪˈsænθəməm"
+    },
+    {
+      "name": "cling_film",
+      "back": "Cling film",
+      "front_note": "thin plastic to cover food",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "klɪŋ · fɪlm",
+      "region": "UK"
+    },
+    {
+      "name": "clothes_peg",
+      "back": "Clothes peg",
+      "front_note": "it holds wet clothes on a line",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kləʊðz · pɛɡ"
+    },
+    {
+      "name": "clothesline",
+      "back": "Clothesline",
+      "front_note": "a rope where you hang wet clothes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkləʊðzlaɪn",
+      "region": "US"
+    },
+    {
+      "name": "coaster",
+      "back": "Coaster",
+      "front_note": "a small mat you put under a glass",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkəʊstə"
+    },
+    {
+      "name": "coat_rack",
+      "back": "Coat rack",
+      "front_note": "a stand with hooks for coats",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kəʊt · ɹæk"
+    },
+    {
+      "name": "cobbler",
+      "back": "Cobbler",
+      "front_note": "a person who repairs shoes",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈkɒblə"
+    },
+    {
+      "name": "cocoa",
+      "back": "Cocoa",
+      "front_note": "a hot chocolate drink",
+      "categories": [
+        "Beverages"
+      ],
+      "ipa": "ˈkəʊ.kəʊ"
+    },
+    {
+      "name": "coffee_maker",
+      "back": "Coffee maker",
+      "front_note": "a machine that makes coffee",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkɒfi · ˈmeɪkə"
+    },
+    {
+      "name": "collect",
+      "back": "Collect",
+      "front_note": "She likes to ________ shells on the beach.",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "kəˈlɛkt"
+    },
+    {
+      "name": "college",
+      "back": "College",
+      "front_note": "Place of study after high school",
+      "region": "US",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈkɒlɪdʒ"
+    },
+    {
+      "name": "colour",
+      "back": "Colour",
+      "region": "UK",
+      "categories": [
+        "Colors"
+      ],
+      "ipa": "ˈkʌlə"
+    },
+    {
+      "name": "comforter",
+      "back": "Comforter",
+      "front_note": "a thick soft cover for your bed",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkʌmfətə",
+      "region": "US"
+    },
+    {
+      "name": "computer_mouse",
+      "back": "Mouse",
+      "front_note": "you move it to use a computer",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "kəmˈpjuːtə · maʊs"
+    },
+    {
+      "name": "conditioner",
+      "back": "Conditioner",
+      "front_note": "you put it on your hair after shampoo",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kənˈdɪʃənə"
+    },
+    {
+      "name": "convenience_store",
+      "back": "Convenience store",
+      "front_note": "a small shop near your home, open until late",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "kənˈviːniəns · stɔː",
+      "region": "US"
+    },
+    {
+      "name": "cooker",
+      "back": "Cooker",
+      "front_note": "you cook on top of it",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkʊkə"
+    },
+    {
+      "name": "cool_box",
+      "back": "Cool box",
+      "front_note": "a box that keeps food cold",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kuːl · bɒks"
+    },
+    {
+      "name": "corner_shop",
+      "back": "Corner shop",
+      "front_note": "a small shop near your home, open until late",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈkɔːnə · ʃɒp",
+      "region": "UK"
+    },
+    {
+      "name": "cornflower",
+      "back": "Cornflower",
+      "front_note": "a blue wild flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈkɔːnflaʊə"
+    },
+    {
+      "name": "cot",
+      "back": "Cot",
+      "front_note": "a small bed with bars for a baby",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kɒt",
+      "region": "UK"
+    },
+    {
+      "name": "cotton_bud",
+      "back": "Cotton bud",
+      "front_note": "a small stick with cotton at each end",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkɒtn · bʌd"
+    },
+    {
+      "name": "cotton_swab",
+      "back": "Cotton swab",
+      "front_note": "a small stick with cotton at each end",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkɒtən · swɒb",
+      "region": "US"
+    },
+    {
+      "name": "courgette",
+      "back": "Courgette",
+      "region": "UK",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "kɔːˈʒɛt"
+    },
+    {
+      "name": "courier",
+      "back": "Courier",
+      "front_note": "a person who delivers parcels",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈkʊɹiə"
+    },
+    {
+      "name": "crib",
+      "back": "Crib",
+      "front_note": "a small bed with bars for a baby",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kɹɪb",
+      "region": "US"
+    },
+    {
+      "name": "crowbar",
+      "back": "Crowbar",
+      "front_note": "a metal bar to open things",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkɹəʊbɑː"
+    },
+    {
+      "name": "crumple",
+      "back": "Crumple",
+      "front_note": "to crush paper into a ball",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈkɹʌmpəl"
+    },
+    {
+      "name": "cup_holder",
+      "back": "Cup holder",
+      "front_note": "a place to put your drink in the car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "kʌp · ˈhəʊldə"
+    },
+    {
+      "name": "cupcake",
+      "back": "Cupcake",
+      "front_note": "a small cake with cream on top",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈkʌpkeɪk"
+    },
+    {
+      "name": "cycle_lane",
+      "back": "Cycle lane",
+      "front_note": "a part of the road only for bicycles",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈsaɪkəl · leɪn",
+      "region": "UK"
+    },
+    {
+      "name": "cypress",
+      "back": "Cypress",
+      "front_note": "a tall thin dark green tree",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈsaɪpɹəs"
+    },
+    {
+      "name": "daffodil",
+      "back": "Daffodil",
+      "front_note": "a yellow spring flower shaped like a trumpet",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈdæfədɪl"
+    },
+    {
+      "name": "dancer",
+      "back": "Dancer",
+      "front_note": "a person who dances on a stage",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈdɑːnsə"
+    },
+    {
+      "name": "dartboard",
+      "back": "Dartboard",
+      "front_note": "a round board you throw darts at",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdɑːtbɔːd"
+    },
+    {
+      "name": "deckchair",
+      "back": "Deckchair",
+      "front_note": "a folding chair for the beach or the garden",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdɛktʃeə"
+    },
+    {
+      "name": "deli",
+      "back": "Deli",
+      "front_note": "a shop that sells cheese, ham and salami",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈdɛli"
+    },
+    {
+      "name": "dental_floss",
+      "back": "Dental floss",
+      "front_note": "a thin thread to clean between your teeth",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdɛntəl · flɒs"
+    },
+    {
+      "name": "dentures",
+      "back": "Dentures",
+      "front_note": "false teeth",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈdɛntʃəz"
+    },
+    {
+      "name": "deodorant",
+      "back": "Deodorant",
+      "front_note": "you put it under your arms so you smell nice",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "diˈəʊdəɹənt"
+    },
+    {
+      "name": "department_store",
+      "back": "Department store",
+      "front_note": "a very big shop with many floors",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "dɪˈpɑːtmənt · stɔː"
+    },
+    {
+      "name": "designer",
+      "back": "Designer",
+      "front_note": "a person who designs clothes",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "dɪˈzaɪnə"
+    },
+    {
+      "name": "dirt_bike",
+      "back": "Dirt bike",
+      "front_note": "a motorbike for mud and hills",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "dɜːt · baɪk"
+    },
+    {
+      "name": "dish_towel",
+      "back": "Dish towel",
+      "front_note": "a cloth to dry plates",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "dɪʃ · ˈtaʊəl",
+      "region": "US"
+    },
+    {
+      "name": "doorman",
+      "back": "Doorman",
+      "front_note": "a man who opens the door of a building",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈdɔːmən"
+    },
+    {
+      "name": "doormat",
+      "back": "Doormat",
+      "front_note": "a mat in front of the door to clean your shoes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdɔːmæt"
+    },
+    {
+      "name": "doughnut",
+      "back": "Doughnut",
+      "region": "UK",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈdəʊnʌt"
+    },
+    {
+      "name": "drawing_pin",
+      "back": "Drawing pin",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdɹɔːɪŋ · pɪn"
+    },
+    {
+      "name": "dressing_gown",
+      "back": "Dressing gown",
+      "region": "UK",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈdɹɛsɪŋ · ɡaʊn"
+    },
+    {
+      "name": "dry_cleaners",
+      "back": "Dry cleaner's",
+      "front_note": "a shop that cleans clothes without water",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "dɹaɪ · ˈkliːnəz"
+    },
+    {
+      "name": "dummy",
+      "back": "Dummy",
+      "front_note": "a baby sucks on it to stay calm",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdʌmi"
+    },
+    {
+      "name": "dumpster",
+      "back": "Dumpster",
+      "front_note": "a very big metal box for building rubbish",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈdʌmpstə",
+      "region": "US"
+    },
+    {
+      "name": "dungarees",
+      "back": "Dungarees",
+      "front_note": "trousers with a top piece and straps",
+      "region": "UK",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˌdʌŋɡəˈɹiːz"
+    },
+    {
+      "name": "duvet",
+      "back": "Duvet",
+      "front_note": "a thick soft cover for your bed",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈduːveɪ",
+      "region": "UK"
+    },
+    {
+      "name": "ear_defenders",
+      "back": "Ear defenders",
+      "front_note": "they cover your ears to block loud noise",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ɪə · dɪˈfɛndəz",
+      "region": "UK"
+    },
+    {
+      "name": "earmuffs",
+      "back": "Earmuffs",
+      "front_note": "they cover your ears to block loud noise",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈɪəmʌfs",
+      "region": "US"
+    },
+    {
+      "name": "earphones",
+      "back": "Earphones",
+      "front_note": "small speakers you put in your ears",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈɪəfəʊnz"
+    },
+    {
+      "name": "earplugs",
+      "back": "Earplugs",
+      "front_note": "small soft things you put in your ears to block noise",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈɪəplʌɡz"
+    },
+    {
+      "name": "electrical_tape",
+      "back": "Electrical tape",
+      "front_note": "tape to cover electric wires",
+      "synonyms": [
+        "Insulating tape"
+      ],
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ɪˈlɛktɹɪkəl · teɪp"
+    },
+    {
+      "name": "eraser",
+      "back": "Eraser",
+      "region": "US",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ɪˈɹeɪzə"
+    },
+    {
+      "name": "estate_agent",
+      "back": "Estate agent",
+      "front_note": "a person who sells houses",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ɪˈsteɪt · ˈeɪdʒənt",
+      "region": "UK"
+    },
+    {
+      "name": "eucalyptus",
+      "back": "Eucalyptus",
+      "front_note": "the tree whose leaves koalas eat",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˌjuːkəˈlɪptəs"
+    },
+    {
+      "name": "excavator",
+      "back": "Excavator",
+      "front_note": "a big machine that digs the ground",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈɛkskəveɪtə"
+    },
+    {
+      "name": "extension_lead",
+      "back": "Extension lead",
+      "front_note": "a cable with many sockets",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ɪkˈstɛnʃən · liːd",
+      "region": "UK"
+    },
+    {
+      "name": "eyepatch",
+      "back": "Eyepatch",
+      "front_note": "a small cover for one eye, like a pirate",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈaɪpætʃ"
+    },
+    {
+      "name": "fall_season",
+      "back": "Fall",
+      "front_note": "The season after Summer",
+      "region": "US",
+      "categories": [
+        "Seasons"
+      ],
+      "ipa": "fɔːl"
+    },
+    {
+      "name": "fender",
+      "back": "Fender",
+      "front_note": "it covers the wheel of a bike and stops the mud",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈfɛndə",
+      "region": "US"
+    },
+    {
+      "name": "fern",
+      "back": "Fern",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "fɜːn"
+    },
+    {
+      "name": "file",
+      "back": "File",
+      "front_note": "a metal tool to make edges smooth",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "faɪl"
+    },
+    {
+      "name": "film",
+      "back": "Film",
+      "front_note": "A film or story shown on a screen",
+      "region": "UK",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "fɪlm"
+    },
+    {
+      "name": "fishmonger",
+      "back": "Fishmonger",
+      "front_note": "a person who sells fish",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈfɪʃmʌŋɡə"
+    },
+    {
+      "name": "fishmongers",
+      "back": "Fishmonger's",
+      "front_note": "a shop that sells fish",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈfɪʃmʌŋɡəz"
+    },
+    {
+      "name": "flashlight",
+      "back": "Flashlight",
+      "region": "US",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈflæʃˌlaɪt"
+    },
+    {
+      "name": "flight_attendant",
+      "back": "Flight attendant",
+      "front_note": "a person who looks after passengers on a plane",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "flaɪt · əˈtɛndənt"
+    },
+    {
+      "name": "flippers",
+      "back": "Flippers",
+      "front_note": "long rubber shoes for swimming",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈflɪpəz"
+    },
+    {
+      "name": "florists",
+      "back": "Florist's",
+      "front_note": "a shop that sells flowers",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈflɒɹɪsts"
+    },
+    {
+      "name": "flyover",
+      "back": "Flyover",
+      "front_note": "a road that goes over another road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈflaɪəʊvə",
+      "region": "UK"
+    },
+    {
+      "name": "footstool",
+      "back": "Footstool",
+      "front_note": "a low seat where you rest your feet",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈfʊtstuːl"
+    },
+    {
+      "name": "fries",
+      "back": "Fries",
+      "region": "US",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "fɹaɪz"
+    },
+    {
+      "name": "fuel_tank",
+      "back": "Fuel tank",
+      "front_note": "where the fuel goes in a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈfjuːəl · tæŋk"
+    },
+    {
+      "name": "garbage_can",
+      "back": "Garbage can",
+      "front_note": "a big rubbish bin with wheels, outside the house",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈɡɑːbɪdʒ · kæn",
+      "region": "US"
+    },
+    {
+      "name": "garbage_collector",
+      "back": "Garbage collector",
+      "front_note": "a person who takes away the rubbish",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈɡɑːbɪdʒ · kəˈlɛktə",
+      "region": "US"
+    },
+    {
+      "name": "gas_pedal",
+      "back": "Gas pedal",
+      "front_note": "the pedal that makes the car go faster",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ɡæs · ˈpɛdəl",
+      "region": "US"
+    },
+    {
+      "name": "gazebo",
+      "back": "Gazebo",
+      "front_note": "a small open building in a garden",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ɡəˈziːbəʊ"
+    },
+    {
+      "name": "gear_shift",
+      "back": "Gear shift",
+      "front_note": "you move it to change gear",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ɡɪə · ʃɪft",
+      "region": "US"
+    },
+    {
+      "name": "gearstick",
+      "back": "Gearstick",
+      "front_note": "you move it to change gear",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈɡɪəstɪk",
+      "region": "UK"
+    },
+    {
+      "name": "geranium",
+      "back": "Geranium",
+      "front_note": "a red flower often grown on balconies",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "dʒəˈɹeɪniəm"
+    },
+    {
+      "name": "geyser",
+      "back": "Geyser",
+      "front_note": "hot water that shoots up from the ground",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈɡaɪzə"
+    },
+    {
+      "name": "glove_compartment",
+      "back": "Glove compartment",
+      "front_note": "a small cupboard in front of the passenger seat",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ɡlʌv · kəmˈpɑːtmənt"
+    },
+    {
+      "name": "gondola",
+      "back": "Gondola",
+      "front_note": "a long, thin boat in Venice",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈɡɒn.də.lə"
+    },
+    {
+      "name": "gps",
+      "back": "GPS",
+      "front_note": "a screen in the car that shows you the way",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˌdʒiː piː ˈɛs",
+      "region": "US"
+    },
+    {
+      "name": "graffiti",
+      "back": "Graffiti",
+      "front_note": "words and pictures painted on a wall in the street",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ɡɹəˈfiːti"
+    },
+    {
+      "name": "gramophone",
+      "back": "Gramophone",
+      "front_note": "an old machine that plays records",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈɡɹæməfəʊn"
+    },
+    {
+      "name": "greengrocer",
+      "back": "Greengrocer",
+      "front_note": "a person who sells fruit and vegetables",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈɡɹiːnɡɹəʊsə"
+    },
+    {
+      "name": "greengrocers",
+      "back": "Greengrocer's",
+      "front_note": "a shop that sells fruit and vegetables",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɡɹiːnɡɹəʊsəz"
+    },
+    {
+      "name": "gumball",
+      "back": "Gumball",
+      "front_note": "a round, colourful chewing gum from a machine",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈɡʌmbɔːl"
+    },
+    {
+      "name": "hacksaw",
+      "back": "Hacksaw",
+      "front_note": "a saw for cutting metal",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈhæksɔː"
+    },
+    {
+      "name": "hairspray",
+      "back": "Hairspray",
+      "front_note": "a spray that keeps your hair in place",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈhɛəspɹeɪ"
+    },
+    {
+      "name": "hamper",
+      "back": "Hamper",
+      "front_note": "a basket for dirty clothes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈhæmpə",
+      "region": "US"
+    },
+    {
+      "name": "handbrake",
+      "back": "Handbrake",
+      "front_note": "you pull it to stop a parked car from moving",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈhændbɹeɪk",
+      "region": "UK"
+    },
+    {
+      "name": "hardware_store",
+      "back": "Hardware store",
+      "front_note": "a shop that sells tools, nails and screws",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈhɑːdwɛə · stɔː"
+    },
+    {
+      "name": "harpoon",
+      "back": "Harpoon",
+      "front_note": "a spear to catch fish",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "hɑːˈpuːn"
+    },
+    {
+      "name": "haystack",
+      "back": "Haystack",
+      "front_note": "a big pile of dry grass on a farm",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈheɪstæk"
+    },
+    {
+      "name": "headband",
+      "back": "Headband",
+      "front_note": "a band you wear round your head",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈhɛdbænd"
+    },
+    {
+      "name": "headlight",
+      "back": "Headlight",
+      "front_note": "the big light at the front of a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈhɛdlaɪt"
+    },
+    {
+      "name": "headrest",
+      "back": "Headrest",
+      "front_note": "the top part of a car seat, for your head",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈhɛdɹɛst"
+    },
+    {
+      "name": "heat_gun",
+      "back": "Heat gun",
+      "front_note": "a tool that blows very hot air",
+      "synonyms": [
+        "Hot air gun"
+      ],
+      "categories": [
+        "Home"
+      ],
+      "ipa": "hiːt · ɡʌn"
+    },
+    {
+      "name": "hiccup",
+      "back": "Hiccup",
+      "front_note": "a sudden \"hic!\" sound from your throat",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈhɪkʌp"
+    },
+    {
+      "name": "highlighter",
+      "back": "Highlighter",
+      "front_note": "a bright pen to colour words on a page",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhaɪlaɪtə"
+    },
+    {
+      "name": "hitchhiker",
+      "back": "Hitchhiker",
+      "front_note": "a person who asks drivers for a free ride",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈhɪtʃhaɪkə"
+    },
+    {
+      "name": "hood_car",
+      "back": "Hood",
+      "front_note": "the cover over a car engine",
+      "region": "US",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "hʊd"
+    },
+    {
+      "name": "hot_water_bottle",
+      "back": "Hot water bottle",
+      "front_note": "a rubber bag full of hot water to keep you warm in bed",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "hɒt · ˈwɔːtə · ˈbɒtəl"
+    },
+    {
+      "name": "hubcap",
+      "back": "Hubcap",
+      "front_note": "a round cover on a car wheel",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈhʌbkæp"
+    },
+    {
+      "name": "hula_hoop",
+      "back": "Hula hoop",
+      "front_note": "a big ring you turn around your waist",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhuːlə · huːp"
+    },
+    {
+      "name": "hydrant",
+      "back": "Hydrant",
+      "front_note": "a water pipe on the street for firefighters",
+      "synonyms": [
+        "Fire hydrant"
+      ],
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhaɪdɹənt"
+    },
+    {
+      "name": "ice_cream_parlour",
+      "back": "Ice cream parlour",
+      "front_note": "a shop that sells ice cream",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "aɪs · kɹiːm · ˈpɑːlə"
+    },
+    {
+      "name": "ice_cube",
+      "back": "Ice cube",
+      "front_note": "a small block of ice for drinks",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "aɪs · kjuːb"
+    },
+    {
+      "name": "ice_lolly",
+      "back": "Ice lolly",
+      "region": "UK",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "aɪs · ˈlɒli"
+    },
+    {
+      "name": "ice_skates",
+      "back": "Ice skates",
+      "front_note": "boots with a metal blade to glide on ice",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "aɪs · skeɪts"
+    },
+    {
+      "name": "ignition",
+      "back": "Ignition",
+      "front_note": "where you put the key to start the car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ɪɡˈnɪʃən"
+    },
+    {
+      "name": "iguana",
+      "back": "Iguana",
+      "front_note": "a big green lizard",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ɪɡjuˈɑːnə"
+    },
+    {
+      "name": "indicator",
+      "back": "Indicator",
+      "front_note": "a light that blinks when the car turns",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈɪndɪkeɪtə",
+      "region": "UK"
+    },
+    {
+      "name": "inhaler",
+      "back": "Inhaler",
+      "front_note": "a small device you breathe medicine from",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ɪnˈheɪlə"
+    },
+    {
+      "name": "intersection",
+      "back": "Intersection",
+      "front_note": "where two roads cross",
+      "region": "US",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˌɪntəˈsɛkʃən"
+    },
+    {
+      "name": "inventor",
+      "back": "Inventor",
+      "front_note": "a person who invents new things",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ɪnˈvɛntə"
+    },
+    {
+      "name": "iris",
+      "back": "Iris",
+      "front_note": "a purple flower with long thin leaves",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈaɪəɹɪs"
+    },
+    {
+      "name": "janitor",
+      "back": "Janitor",
+      "front_note": "a person who cleans and looks after a school",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈdʒænɪtə",
+      "region": "US"
+    },
+    {
+      "name": "javelin",
+      "back": "Javelin",
+      "front_note": "a long spear thrown in athletics",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdʒævlɪn"
+    },
+    {
+      "name": "jewellers",
+      "back": "Jeweller's",
+      "front_note": "a shop that sells rings and necklaces",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈdʒuːələz",
+      "region": "UK"
+    },
+    {
+      "name": "jewellery",
+      "back": "Jewellery",
+      "front_note": "rings, necklaces and bracelets",
+      "region": "UK",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdʒuːlɹi"
+    },
+    {
+      "name": "jewellery_box",
+      "back": "Jewellery box",
+      "front_note": "a box for rings and necklaces",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdʒuːəlɹi · bɒks",
+      "region": "UK"
+    },
+    {
+      "name": "jewelry_box",
+      "back": "Jewelry box",
+      "front_note": "a box for rings and necklaces",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdʒuːəlɹi · bɒks",
+      "region": "US"
+    },
+    {
+      "name": "jewelry_store",
+      "back": "Jewelry store",
+      "front_note": "a shop that sells rings and necklaces",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈdʒuːəlɹi · stɔː",
+      "region": "US"
+    },
+    {
+      "name": "jigsaw",
+      "back": "Jigsaw",
+      "front_note": "an electric saw that cuts curves",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdʒɪɡsɔː"
+    },
+    {
+      "name": "jump_leads",
+      "back": "Jump leads",
+      "front_note": "cables to start a car with a flat battery",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "dʒʌmp · liːdz",
+      "region": "UK"
+    },
+    {
+      "name": "jumper",
+      "back": "Jumper",
+      "region": "UK",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈdʒʌmpə"
+    },
+    {
+      "name": "jumper_cables",
+      "back": "Jumper cables",
+      "front_note": "cables to start a car with a flat battery",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈdʒʌmpə · ˈkeɪbəlz",
+      "region": "US"
+    },
+    {
+      "name": "kaleidoscope",
+      "back": "Kaleidoscope",
+      "front_note": "a tube with coloured patterns that change when you turn it",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "kəˈlaɪdəskəʊp"
+    },
+    {
+      "name": "keyhole",
+      "back": "Keyhole",
+      "front_note": "the hole where you put the key",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkiːhəʊl"
+    },
+    {
+      "name": "keyring",
+      "back": "Keyring",
+      "front_note": "a ring that holds your keys together",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkiːɹɪŋ"
+    },
+    {
+      "name": "kickstand",
+      "back": "Kickstand",
+      "front_note": "it holds the bike up when it is parked",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈkɪkstænd"
+    },
+    {
+      "name": "kilt",
+      "back": "Kilt",
+      "front_note": "a Scottish skirt for men",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "kɪlt"
+    },
+    {
+      "name": "kiosk",
+      "back": "Kiosk",
+      "front_note": "a small hut in the street that sells snacks and drinks",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈkiːɒsk"
+    },
+    {
+      "name": "kitchen_roll",
+      "back": "Kitchen roll",
+      "front_note": "a roll of thick paper for the kitchen",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkɪtʃən · ɹəʊl",
+      "region": "UK"
+    },
+    {
+      "name": "knead",
+      "back": "Knead",
+      "front_note": "to press and fold dough with your hands",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "niːd"
+    },
+    {
+      "name": "knee_pads",
+      "back": "Knee pads",
+      "front_note": "they protect your knees",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "niː · pædz"
+    },
+    {
+      "name": "lamppost",
+      "back": "Lamppost",
+      "front_note": "a tall post with a light on the street",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈlæmppəʊst"
+    },
+    {
+      "name": "lampshade",
+      "back": "Lampshade",
+      "front_note": "the cover over the bulb of a lamp",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈlæmpʃeɪd"
+    },
+    {
+      "name": "lasso",
+      "back": "Lasso",
+      "front_note": "a rope to catch animals",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "læsˈuː"
+    },
+    {
+      "name": "launderette",
+      "back": "Launderette",
+      "front_note": "a shop with washing machines you pay to use",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˌlɔːndəˈɹɛt",
+      "region": "UK"
+    },
+    {
+      "name": "laundromat",
+      "back": "Laundromat",
+      "front_note": "a shop with washing machines you pay to use",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈlɔːndɹəmæt",
+      "region": "US"
+    },
+    {
+      "name": "laundry_basket",
+      "back": "Laundry basket",
+      "front_note": "a basket for dirty clothes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈlɔːndɹi · ˈbɑːskɪt",
+      "region": "UK"
+    },
+    {
+      "name": "lawnmower",
+      "back": "Lawnmower",
+      "front_note": "a machine that cuts the grass",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈlɔːnməʊə"
+    },
+    {
+      "name": "leather_jacket",
+      "back": "Leather jacket",
+      "front_note": "a jacket made of leather",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈlɛðə · ˈdʒækɪt"
+    },
+    {
+      "name": "level_crossing",
+      "back": "Level crossing",
+      "front_note": "a place where a road crosses a railway",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈlɛvəl · ˈkɹɒsɪŋ",
+      "region": "UK"
+    },
+    {
+      "name": "license_plate",
+      "back": "License plate",
+      "front_note": "the plate with letters and numbers on a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈlaɪsəns · pleɪt",
+      "region": "US"
+    },
+    {
+      "name": "lifebuoy",
+      "back": "Lifebuoy",
+      "front_note": "a ring you throw to someone in the water",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈlaɪfbɔɪ"
+    },
+    {
+      "name": "lifeguard_tower",
+      "back": "Lifeguard tower",
+      "front_note": "a tall chair where the lifeguard watches the sea",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈlaɪfɡɑːd · ˈtaʊə"
+    },
+    {
+      "name": "lilac",
+      "back": "Lilac",
+      "front_note": "a bush with small purple flowers that smell nice",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈlaɪlək"
+    },
+    {
+      "name": "liquor_store",
+      "back": "Liquor store",
+      "front_note": "a shop that sells wine and beer",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈlɪkə · stɔː",
+      "region": "US"
+    },
+    {
+      "name": "locksmith",
+      "back": "Locksmith",
+      "front_note": "a person who makes keys and opens locks",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈlɒksmɪθ"
+    },
+    {
+      "name": "lorry",
+      "back": "Lorry",
+      "region": "UK",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈlɒɹi"
+    },
+    {
+      "name": "lorry_driver",
+      "back": "Lorry driver",
+      "front_note": "a person who drives a big vehicle that carries goods",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈlɒɹi · ˈdɹaɪvə",
+      "region": "UK"
+    },
+    {
+      "name": "lumberjack",
+      "back": "Lumberjack",
+      "front_note": "a person whose job is to cut down trees",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈlʌm.bə.dʒæk"
+    },
+    {
+      "name": "lute",
+      "back": "Lute",
+      "front_note": "an old instrument like a guitar with a round back",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "luːt"
+    },
+    {
+      "name": "lyre",
+      "back": "Lyre",
+      "front_note": "a small, old harp from ancient Greece",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈlaɪə"
+    },
+    {
+      "name": "magnolia",
+      "back": "Magnolia",
+      "front_note": "a tree with big pink and white flowers",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "mæɡˈnəʊliə"
+    },
+    {
+      "name": "mailman",
+      "back": "Mailman",
+      "region": "US",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈmeɪlmæn"
+    },
+    {
+      "name": "masking_tape",
+      "back": "Masking tape",
+      "front_note": "paper tape you use when you paint",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈmɑːskɪŋ · teɪp"
+    },
+    {
+      "name": "mayor",
+      "back": "Mayor",
+      "front_note": "the person who leads a town",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "mɛə"
+    },
+    {
+      "name": "meatloaf",
+      "back": "Meatloaf",
+      "front_note": "minced meat baked like bread",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈmiːtləʊf"
+    },
+    {
+      "name": "megaphone",
+      "back": "Megaphone",
+      "front_note": "a cone you speak into to make your voice louder",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈmɛɡəfəʊn"
+    },
+    {
+      "name": "metronome",
+      "back": "Metronome",
+      "front_note": "it ticks to keep the time when you play music",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈmɛtɹənəʊm"
+    },
+    {
+      "name": "midwife",
+      "back": "Midwife",
+      "front_note": "a person who helps women have babies",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈmɪdwaɪf"
+    },
+    {
+      "name": "mimosa",
+      "back": "Mimosa",
+      "front_note": "a tree with small fluffy yellow flowers",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "mɪˈməʊzə"
+    },
+    {
+      "name": "minotaur",
+      "back": "Minotaur",
+      "front_note": "a monster with a bull's head in old Greek stories",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈmaɪnətɔː"
+    },
+    {
+      "name": "mobile_phone",
+      "back": "Mobile phone",
+      "region": "UK",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈməʊbaɪl · fəʊn",
+      "synonyms": [
+        "Smartphone"
+      ]
+    },
+    {
+      "name": "model",
+      "back": "Model",
+      "front_note": "a person who wears clothes for photos and fashion shows",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈmɒdəl"
+    },
+    {
+      "name": "monocle",
+      "back": "Monocle",
+      "front_note": "one round lens you wear on one eye",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈmɒnəkəl"
+    },
+    {
+      "name": "motorway",
+      "back": "Motorway",
+      "front_note": "A big road for fast cars",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈməʊtəweɪ"
+    },
+    {
+      "name": "mountain_bike",
+      "back": "Mountain bike",
+      "front_note": "a strong bike for hills and rough roads",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈmaʊntɪn · baɪk"
+    },
+    {
+      "name": "mouse_mat",
+      "back": "Mouse mat",
+      "front_note": "you move the computer mouse on it",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "maʊs · mæt",
+      "region": "UK"
+    },
+    {
+      "name": "mouse_pad",
+      "back": "Mouse pad",
+      "front_note": "you move the computer mouse on it",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "maʊs · pæd",
+      "region": "US"
+    },
+    {
+      "name": "moustache",
+      "back": "Moustache",
+      "region": "UK",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "məˈstɑːʃ"
+    },
+    {
+      "name": "mudguard",
+      "back": "Mudguard",
+      "front_note": "it covers the wheel of a bike and stops the mud",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈmʌdɡɑːd",
+      "region": "UK"
+    },
+    {
+      "name": "nachos",
+      "back": "Nachos",
+      "front_note": "tortilla chips with melted cheese",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈnætʃəʊz"
+    },
+    {
+      "name": "nail_clippers",
+      "back": "Nail clippers",
+      "front_note": "a small tool to cut your nails",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "neɪl · ˈklɪpəz"
+    },
+    {
+      "name": "nappy",
+      "back": "Nappy",
+      "front_note": "what a baby wears instead of underwear",
+      "region": "UK",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈnæpi"
+    },
+    {
+      "name": "nettle",
+      "back": "Nettle",
+      "front_note": "a plant that stings your skin",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈnɛtəl"
+    },
+    {
+      "name": "newsagents",
+      "back": "Newsagent's",
+      "front_note": "a shop that sells newspapers, magazines and sweets",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈnjuːzeɪdʒənts"
+    },
+    {
+      "name": "newsstand",
+      "back": "Newsstand",
+      "front_note": "a stand in the street that sells newspapers and magazines",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈnjuːzstænd"
+    },
+    {
+      "name": "nightlight",
+      "back": "Nightlight",
+      "front_note": "a small light for a child's room at night",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈnaɪtlaɪt"
+    },
+    {
+      "name": "nightstand",
+      "back": "Nightstand",
+      "front_note": "a small table next to the bed",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈnaɪtstænd",
+      "region": "US"
+    },
+    {
+      "name": "number_plate",
+      "back": "Number plate",
+      "front_note": "the plate with letters and numbers on a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈnʌmbə · pleɪt",
+      "region": "UK"
+    },
+    {
+      "name": "nut",
+      "back": "Nut",
+      "front_note": "you screw it onto a bolt",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "nʌt"
+    },
+    {
+      "name": "obelisk",
+      "back": "Obelisk",
+      "front_note": "a tall stone pillar with a pointed top",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɒbəlɪsk"
+    },
+    {
+      "name": "off_licence",
+      "back": "Off-licence",
+      "front_note": "a shop that sells wine and beer",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɒf · laɪsəns",
+      "region": "UK"
+    },
+    {
+      "name": "oleander",
+      "back": "Oleander",
+      "front_note": "a bush with pink flowers; it is poisonous",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˌəʊliˈændə"
+    },
+    {
+      "name": "olive_tree",
+      "back": "Olive tree",
+      "front_note": "the tree that gives olives",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈɒlɪv · tɹiː"
+    },
+    {
+      "name": "optician",
+      "back": "Optician",
+      "front_note": "a person who checks your eyes and sells glasses",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ɒpˈtɪʃən"
+    },
+    {
+      "name": "opticians",
+      "back": "Optician's",
+      "front_note": "a shop that sells glasses",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ɒpˈtɪʃənz"
+    },
+    {
+      "name": "oregano",
+      "back": "Oregano",
+      "front_note": "a herb you put on pizza",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˌɒɹɪˈɡɑːnəʊ"
+    },
+    {
+      "name": "oven_glove",
+      "back": "Oven glove",
+      "front_note": "a thick glove for holding hot pans",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈʌvən · ɡlʌv",
+      "region": "UK"
+    },
+    {
+      "name": "overpass",
+      "back": "Overpass",
+      "front_note": "a road that goes over another road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈəʊvəpɑːs",
+      "region": "US"
+    },
+    {
+      "name": "pacifier",
+      "back": "Pacifier",
+      "front_note": "a baby sucks on it to stay calm",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpæsɪfaɪə",
+      "region": "US"
+    },
+    {
+      "name": "pagoda",
+      "back": "Pagoda",
+      "front_note": "a tall Asian temple with many roofs",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "pəˈɡəʊdə"
+    },
+    {
+      "name": "painter",
+      "back": "Painter",
+      "front_note": "a person who paints walls and houses",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈpeɪntə"
+    },
+    {
+      "name": "pajamas",
+      "back": "Pajamas",
+      "region": "US",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "pəˈdʒɑːməz"
+    },
+    {
+      "name": "papaya",
+      "back": "Papaya",
+      "front_note": "a tropical fruit with black seeds",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "pəˈpaɪə"
+    },
+    {
+      "name": "paper_towel",
+      "back": "Paper towel",
+      "front_note": "a roll of thick paper for the kitchen",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpeɪpə · ˈtaʊəl",
+      "region": "US"
+    },
+    {
+      "name": "paramedic",
+      "back": "Paramedic",
+      "front_note": "a person who helps sick people in an ambulance",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˌpæɹəˈmɛdɪk"
+    },
+    {
+      "name": "parking_brake",
+      "back": "Parking brake",
+      "front_note": "you pull it to stop a parked car from moving",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈpɑːkɪŋ · bɹeɪk",
+      "region": "US"
+    },
+    {
+      "name": "parking_meter",
+      "back": "Parking meter",
+      "front_note": "a machine where you pay for parking",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈpɑːkɪŋ · ˈmiːtə"
+    },
+    {
+      "name": "party_hat",
+      "back": "Party hat",
+      "front_note": "a paper hat for a party",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈpɑːti · hæt"
+    },
+    {
+      "name": "pavement",
+      "back": "Pavement",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈpeɪvmənt"
+    },
+    {
+      "name": "pencil_sharpener",
+      "back": "Pencil sharpener",
+      "front_note": "it makes a pencil sharp",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈpɛnsəl · ˈʃɑːpənə"
+    },
+    {
+      "name": "peony",
+      "back": "Peony",
+      "front_note": "a big round pink flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈpiːəni"
+    },
+    {
+      "name": "periscope",
+      "back": "Periscope",
+      "front_note": "a long tube to see above the water from a submarine",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈpɛɹɪskəʊp"
+    },
+    {
+      "name": "persimmon",
+      "back": "Persimmon",
+      "front_note": "an orange fruit that looks like a tomato",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈpɜːsəmən"
+    },
+    {
+      "name": "petrol",
+      "back": "Petrol",
+      "region": "UK",
+      "categories": [
+        "Materials"
+      ],
+      "ipa": "ˈpɛtɹəl"
+    },
+    {
+      "name": "petrol_station",
+      "back": "Petrol station",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈpɛtɹəl · ˈsteɪʃən"
+    },
+    {
+      "name": "phone_booth",
+      "back": "Phone booth",
+      "front_note": "a small box in the street with a public telephone",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "fəʊn · buːð",
+      "region": "US"
+    },
+    {
+      "name": "phone_box",
+      "back": "Phone box",
+      "front_note": "a small box in the street with a public telephone",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "fəʊn · bɒks",
+      "region": "UK"
+    },
+    {
+      "name": "physiotherapist",
+      "back": "Physiotherapist",
+      "front_note": "a person who helps you move again after an injury",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˌfɪziəʊˈθɛɹəpɪst"
+    },
+    {
+      "name": "pickaxe",
+      "back": "Pickaxe",
+      "front_note": "a tool with a pointed head for breaking rock",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈpɪkæks"
+    },
+    {
+      "name": "pillowcase",
+      "back": "Pillowcase",
+      "front_note": "a cloth cover for a pillow",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpɪləʊkeɪs"
+    },
+    {
+      "name": "pimple",
+      "back": "Pimple",
+      "front_note": "a small red spot on the skin",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈpɪmp(ə)l"
+    },
+    {
+      "name": "pincers",
+      "back": "Pincers",
+      "front_note": "a tool to pull out nails",
+      "synonyms": [
+        "Nippers"
+      ],
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpɪnsəz"
+    },
+    {
+      "name": "pinwheel",
+      "back": "Pinwheel",
+      "front_note": "a toy that spins in the wind",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈpɪnwiːl"
+    },
+    {
+      "name": "piranha",
+      "back": "Piranha",
+      "front_note": "a river fish with very sharp teeth",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "pɪˈɹɑːnjə"
+    },
+    {
+      "name": "pizzeria",
+      "back": "Pizzeria",
+      "front_note": "a restaurant that makes pizza",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˌpiːtsəˈɹiːə"
+    },
+    {
+      "name": "placemat",
+      "back": "Placemat",
+      "front_note": "a mat on the table under your plate",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpleɪsmæt"
+    },
+    {
+      "name": "plait",
+      "back": "Plait",
+      "region": "UK",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "plæt"
+    },
+    {
+      "name": "plaster",
+      "back": "Plaster",
+      "front_note": "a small sticky bandage for a cut",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈplɑːstə",
+      "region": "UK"
+    },
+    {
+      "name": "plastic_wrap",
+      "back": "Plastic wrap",
+      "front_note": "thin plastic to cover food",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈplæstɪk · ɹæp",
+      "region": "US"
+    },
+    {
+      "name": "plow",
+      "back": "Plow",
+      "front_note": "a farm tool that turns over the soil",
+      "region": "US",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "plaʊ"
+    },
+    {
+      "name": "poinsettia",
+      "back": "Poinsettia",
+      "front_note": "a plant with red leaves at Christmas",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "pɔɪnˈsɛtiə"
+    },
+    {
+      "name": "politician",
+      "back": "Politician",
+      "front_note": "a person who works in politics",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˌpɒlɪˈtɪʃən"
+    },
+    {
+      "name": "pollen",
+      "back": "Pollen",
+      "front_note": "yellow dust inside a flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈpɒlən"
+    },
+    {
+      "name": "poncho",
+      "back": "Poncho",
+      "front_note": "a coat with a hole for the head",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈpɒn.tʃəʊ"
+    },
+    {
+      "name": "poplar",
+      "back": "Poplar",
+      "front_note": "a very tall thin tree",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈpɒplə"
+    },
+    {
+      "name": "porter",
+      "back": "Porter",
+      "front_note": "a person who carries bags in a hotel or station",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈpɔːtə"
+    },
+    {
+      "name": "post_office",
+      "back": "Post office",
+      "front_note": "where you send letters and parcels",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "pəʊst · ˈɒfɪs"
+    },
+    {
+      "name": "postbox",
+      "back": "Postbox",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpəʊstbɒks"
+    },
+    {
+      "name": "pothole",
+      "back": "Pothole",
+      "front_note": "a hole in the road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈpɒthəʊl"
+    },
+    {
+      "name": "power_strip",
+      "back": "Power strip",
+      "front_note": "a cable with many sockets",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈpaʊə · stɹɪp",
+      "region": "US"
+    },
+    {
+      "name": "pram",
+      "back": "Pram",
+      "region": "UK",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "pɹæm"
+    },
+    {
+      "name": "price_tag",
+      "back": "Price tag",
+      "front_note": "a small label on a product that shows how much it costs",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "pɹaɪs · tæɡ"
+    },
+    {
+      "name": "programmer",
+      "back": "Programmer",
+      "front_note": "a person who writes computer programs",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈpɹəʊɡɹæmə"
+    },
+    {
+      "name": "protractor",
+      "back": "Protractor",
+      "front_note": "a tool to measure angles",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "pɹəˈtɹæktə"
+    },
+    {
+      "name": "pub",
+      "back": "Pub",
+      "front_note": "a British bar that sells beer",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "pʌb"
+    },
+    {
+      "name": "puppeteer",
+      "back": "Puppeteer",
+      "front_note": "a person who moves puppets in a show",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˌpʌpɪˈtɪə"
+    },
+    {
+      "name": "quad_bike",
+      "back": "Quad bike",
+      "front_note": "a motorbike with four wheels",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "kwɒd · baɪk"
+    },
+    {
+      "name": "quilt",
+      "back": "Quilt",
+      "front_note": "a warm bed cover made of many coloured squares",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kwɪlt"
+    },
+    {
+      "name": "railing",
+      "back": "Railing",
+      "front_note": "a metal fence along stairs or a bridge",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɹeɪlɪŋ"
+    },
+    {
+      "name": "railroad",
+      "back": "Railroad",
+      "front_note": "the tracks for trains",
+      "region": "US",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɹeɪlɹəʊd"
+    },
+    {
+      "name": "railroad_crossing",
+      "back": "Railroad crossing",
+      "front_note": "a place where a road crosses a railway",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɹeɪlɹəʊd · ˈkɹɒsɪŋ",
+      "region": "US"
+    },
+    {
+      "name": "rain_boots",
+      "back": "Rain boots",
+      "front_note": "rubber boots for rain and mud",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ɹeɪn · buːts",
+      "region": "US"
+    },
+    {
+      "name": "real_estate_agent",
+      "back": "Real estate agent",
+      "front_note": "a person who sells houses",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ɹɪəl · ɪˈsteɪt · ˈeɪdʒənt",
+      "region": "US"
+    },
+    {
+      "name": "rear_view_mirror",
+      "back": "Rear-view mirror",
+      "front_note": "the mirror inside the car, above the driver",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ɹɪə · vjuː · ˈmɪɹə"
+    },
+    {
+      "name": "road_works",
+      "back": "Road works",
+      "front_note": "work to repair a road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɹəʊdwɜːks",
+      "region": "UK"
+    },
+    {
+      "name": "roadrunner",
+      "back": "Roadrunner",
+      "front_note": "a fast bird that runs across the desert",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈɹəʊdɹʌnə"
+    },
+    {
+      "name": "roadwork",
+      "back": "Roadwork",
+      "front_note": "work to repair a road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɹəʊdwɜːk",
+      "region": "US"
+    },
+    {
+      "name": "rocket_salad",
+      "back": "Rocket",
+      "front_note": "a salad leaf with a peppery taste",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈɹɒkɪt · ˈsæləd",
+      "region": "UK"
+    },
+    {
+      "name": "roller_shutter",
+      "back": "Roller shutter",
+      "front_note": "a window cover that rolls up and down",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈɹəʊlə · ˈʃʌtə"
+    },
+    {
+      "name": "roof_rack",
+      "back": "Roof rack",
+      "front_note": "bars on the roof of a car to carry things",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ɹuːf · ɹæk"
+    },
+    {
+      "name": "rubber_band",
+      "back": "Rubber band",
+      "front_note": "a small ring of rubber that holds things together",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈɹʌbə · bænd"
+    },
+    {
+      "name": "saddle",
+      "back": "Saddle",
+      "front_note": "the seat of a bicycle",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈsædəl"
+    },
+    {
+      "name": "saddlebag",
+      "back": "Saddlebag",
+      "front_note": "a bag on the side of a bike",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈsædəlbæɡ"
+    },
+    {
+      "name": "safety_glasses",
+      "back": "Safety glasses",
+      "front_note": "glasses that protect your eyes when you work",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈseɪfti · ˈɡlɑːsɪz"
+    },
+    {
+      "name": "safety_pin",
+      "back": "Safety pin",
+      "front_note": "a pin with a cover over the point",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈseɪfti · pɪn"
+    },
+    {
+      "name": "salami",
+      "back": "Salami",
+      "front_note": "a long sausage you slice",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "səˈlɑːmɪ"
+    },
+    {
+      "name": "sales_clerk",
+      "back": "Sales clerk",
+      "front_note": "a person who helps you in a shop",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "seɪlz · klɑːk",
+      "region": "US"
+    },
+    {
+      "name": "sandpaper",
+      "back": "Sandpaper",
+      "front_note": "rough paper for making wood smooth",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsændpeɪpə"
+    },
+    {
+      "name": "sandpit",
+      "back": "Sandpit",
+      "front_note": "a box full of sand where children play",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsændpɪt",
+      "region": "UK"
+    },
+    {
+      "name": "satnav",
+      "back": "Satnav",
+      "front_note": "a screen in the car that shows you the way",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈsætnæv",
+      "region": "UK"
+    },
+    {
+      "name": "saucepan",
+      "back": "Saucepan",
+      "front_note": "a deep pan with a long handle",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈsɔːspən"
+    },
+    {
+      "name": "scaffolding",
+      "back": "Scaffolding",
+      "front_note": "metal poles and boards around a building",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈskæfəldɪŋ"
+    },
+    {
+      "name": "scalpel",
+      "back": "Scalpel",
+      "front_note": "a small sharp knife for surgeons",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈskælpəl"
+    },
+    {
+      "name": "scraper",
+      "back": "Scraper",
+      "front_note": "a flat tool to remove old paint",
+      "synonyms": [
+        "Putty knife"
+      ],
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈskɹeɪpə"
+    },
+    {
+      "name": "sea_urchin",
+      "back": "Sea urchin",
+      "front_note": "a round sea animal covered in spines",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "siː · ˈɜːtʃən"
+    },
+    {
+      "name": "seaplane",
+      "back": "Seaplane",
+      "front_note": "a plane that can land on water",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈsiːpleɪn"
+    },
+    {
+      "name": "security_guard",
+      "back": "Security guard",
+      "front_note": "a person who protects a building",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "sɪˈkjʊəɹəti · ɡɑːd"
+    },
+    {
+      "name": "shaving_foam",
+      "back": "Shaving foam",
+      "front_note": "white foam you put on your face before shaving",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈʃeɪvɪŋ · fəʊm"
+    },
+    {
+      "name": "shelving_unit",
+      "back": "Shelving unit",
+      "front_note": "metal shelves for storing things",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈʃɛlvɪŋ · ˈjuːnɪt"
+    },
+    {
+      "name": "shoe_rack",
+      "back": "Shoe rack",
+      "front_note": "shelves for your shoes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ʃuː · ɹæk"
+    },
+    {
+      "name": "shoe_shop",
+      "back": "Shoe shop",
+      "front_note": "a shop that sells shoes",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ʃuː · ʃɒp"
+    },
+    {
+      "name": "shop_assistant",
+      "back": "Shop assistant",
+      "front_note": "a person who helps you in a shop",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ʃɒp · əˈsɪstənt",
+      "region": "UK"
+    },
+    {
+      "name": "shopping_bag",
+      "back": "Shopping bag",
+      "front_note": "a bag to carry what you buy",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈʃɒpɪŋ · bæɡ"
+    },
+    {
+      "name": "shopping_centre",
+      "back": "Shopping centre",
+      "front_note": "a big building full of shops",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈʃɒpɪŋ · ˈsɛntə"
+    },
+    {
+      "name": "shower_curtain",
+      "back": "Shower curtain",
+      "front_note": "a plastic curtain around the shower",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈʃaʊə · ˈkɜːtən"
+    },
+    {
+      "name": "shutters",
+      "back": "Shutters",
+      "front_note": "wooden window covers that open like doors",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈʃʌtəz"
+    },
+    {
+      "name": "side_mirror",
+      "back": "Side mirror",
+      "front_note": "the mirror on the side of a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "saɪd · ˈmɪɹə",
+      "region": "US"
+    },
+    {
+      "name": "sideboard",
+      "back": "Sideboard",
+      "front_note": "a long low cupboard in the dining room",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈsaɪdbɔːd"
+    },
+    {
+      "name": "sidecar",
+      "back": "Sidecar",
+      "front_note": "a small car fixed to the side of a motorbike",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈsaɪdkɑː"
+    },
+    {
+      "name": "signpost",
+      "back": "Signpost",
+      "front_note": "a post with signs that show the way",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈsaɪnpəʊst"
+    },
+    {
+      "name": "skip",
+      "back": "Skip",
+      "front_note": "a very big metal box for building rubbish",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "skɪp",
+      "region": "UK"
+    },
+    {
+      "name": "skipping_rope",
+      "back": "Skipping rope",
+      "front_note": "a rope you jump over",
+      "region": "UK",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈskɪpɪŋ · ɹəʊp"
+    },
+    {
+      "name": "smoke_alarm",
+      "back": "Smoke alarm",
+      "front_note": "it beeps loudly when there is smoke",
+      "synonyms": [
+        "Smoke detector"
+      ],
+      "categories": [
+        "Home"
+      ],
+      "ipa": "sməʊk · əˈlɑːm"
+    },
+    {
+      "name": "snorkel",
+      "back": "Snorkel",
+      "front_note": "a tube to breathe under water",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsnɔːkəl"
+    },
+    {
+      "name": "snowmobile",
+      "back": "Snowmobile",
+      "front_note": "a vehicle for driving on snow",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈsnəʊməbiːl"
+    },
+    {
+      "name": "spanner",
+      "back": "Spanner",
+      "region": "UK",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈspænə"
+    },
+    {
+      "name": "spare_tire",
+      "back": "Spare tire",
+      "front_note": "an extra wheel you keep in the car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "spɛə · ˈtaɪə",
+      "region": "US"
+    },
+    {
+      "name": "spare_tyre",
+      "back": "Spare tyre",
+      "front_note": "an extra wheel you keep in the car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "spɛə · ˈtaɪə",
+      "region": "UK"
+    },
+    {
+      "name": "speed_camera",
+      "back": "Speed camera",
+      "front_note": "a camera that takes photos of cars that go too fast",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "spiːd · ˈkæməɹə"
+    },
+    {
+      "name": "speedometer",
+      "back": "Speedometer",
+      "front_note": "it shows how fast the car is going",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "spiːˈdɒmɪtə"
+    },
+    {
+      "name": "sprinkler",
+      "back": "Sprinkler",
+      "front_note": "it sprays water on the grass",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈspɹɪŋklə"
+    },
+    {
+      "name": "stationers",
+      "back": "Stationer's",
+      "front_note": "a shop that sells pens, paper and notebooks",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈsteɪʃənəz"
+    },
+    {
+      "name": "sticky_note",
+      "back": "Sticky note",
+      "front_note": "a small square of paper that sticks",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈstɪki · nəʊt"
+    },
+    {
+      "name": "stingray",
+      "back": "Stingray",
+      "front_note": "a flat sea fish with a long tail",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈstɪŋɹeɪ"
+    },
+    {
+      "name": "stop_sign",
+      "back": "Stop sign",
+      "front_note": "a red sign that tells cars to stop",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "stɒp · saɪn"
+    },
+    {
+      "name": "stopwatch",
+      "back": "Stopwatch",
+      "front_note": "a watch that measures time in a race",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈstɒpwɒtʃ"
+    },
+    {
+      "name": "store",
+      "back": "Store",
+      "region": "US",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "stɔː"
+    },
+    {
+      "name": "street_sign",
+      "back": "Street sign",
+      "front_note": "a sign with the name of the street",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "stɹiːt · saɪn"
+    },
+    {
+      "name": "street_sweeper",
+      "back": "Street sweeper",
+      "front_note": "a person who cleans the streets",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "stɹiːt · ˈswiːpə"
+    },
+    {
+      "name": "streetcar",
+      "back": "Streetcar",
+      "region": "US",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈstɹiːtkɑː"
+    },
+    {
+      "name": "strudel",
+      "back": "Strudel",
+      "front_note": "a pastry roll filled with apple",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈstɹuːdəl"
+    },
+    {
+      "name": "sugar_cube",
+      "back": "Sugar cube",
+      "front_note": "a small block of sugar for your coffee",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈʃʊɡə · kjuːb"
+    },
+    {
+      "name": "sun_hat",
+      "back": "Sun hat",
+      "front_note": "a wide hat that keeps the sun off your face",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "sʌn · hæt"
+    },
+    {
+      "name": "sun_visor",
+      "back": "Sun visor",
+      "front_note": "you pull it down to keep the sun out of your eyes",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "sʌn · ˈvaɪzə"
+    },
+    {
+      "name": "sunbathe",
+      "back": "Sunbathe",
+      "front_note": "to lie in the sun",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈsʌnbeɪð"
+    },
+    {
+      "name": "sunroof",
+      "back": "Sunroof",
+      "front_note": "a window in the roof of a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈsʌnɹuːf"
+    },
+    {
+      "name": "surfboard",
+      "back": "Surfboard",
+      "front_note": "a long board to ride the waves",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsɜːfbɔːd"
+    },
+    {
+      "name": "suspenders",
+      "back": "Suspenders",
+      "front_note": "straps that hold up trousers",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "səˈspɛndəz",
+      "region": "US"
+    },
+    {
+      "name": "sweets",
+      "back": "Sweets",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "swiːts"
+    },
+    {
+      "name": "swordfish",
+      "back": "Swordfish",
+      "front_note": "a fish with a long nose like a sword",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈsɔː(ɹ)dfɪʃ"
+    },
+    {
+      "name": "tail_light",
+      "back": "Tail light",
+      "front_note": "the red light at the back of a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "teɪl · laɪt"
+    },
+    {
+      "name": "tandem",
+      "back": "Tandem",
+      "front_note": "a bicycle for two people",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈtændəm"
+    },
+    {
+      "name": "tap",
+      "back": "Tap",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "tæp"
+    },
+    {
+      "name": "tapir",
+      "back": "Tapir",
+      "front_note": "an animal like a pig with a short, soft trunk",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈteɪpə"
+    },
+    {
+      "name": "taxi_driver",
+      "back": "Taxi driver",
+      "front_note": "a person who drives a taxi",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈtæksi · ˈdɹaɪvə"
+    },
+    {
+      "name": "taxi_rank",
+      "back": "Taxi rank",
+      "front_note": "a place where taxis wait for people",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈtæksi · ɹæŋk",
+      "region": "UK"
+    },
+    {
+      "name": "taxi_stand",
+      "back": "Taxi stand",
+      "front_note": "a place where taxis wait for people",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈtæksi · stænd",
+      "region": "US"
+    },
+    {
+      "name": "tea_towel",
+      "back": "Tea towel",
+      "front_note": "a cloth to dry plates",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "tiː · ˈtaʊəl",
+      "region": "UK"
+    },
+    {
+      "name": "tepee",
+      "back": "Tepee",
+      "front_note": "a tent shaped like a cone",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈtiːpiː"
+    },
+    {
+      "name": "theatre",
+      "back": "Theatre",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈθɪətə"
+    },
+    {
+      "name": "thermostat",
+      "back": "Thermostat",
+      "front_note": "you turn it to make a room warmer or cooler",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈθɜːməstæt"
+    },
+    {
+      "name": "throttle",
+      "back": "Throttle",
+      "front_note": "you turn it on the handlebar to make the motorbike go faster",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈθɹɒtəl"
+    },
+    {
+      "name": "thyme",
+      "back": "Thyme",
+      "front_note": "a herb with very small leaves",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "taɪm"
+    },
+    {
+      "name": "tin_foil",
+      "back": "Tin foil",
+      "front_note": "thin silver metal to wrap food",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "tɪn · fɔɪl",
+      "region": "UK"
+    },
+    {
+      "name": "tin_opener",
+      "back": "Tin opener",
+      "front_note": "a tool to open tins of food",
+      "region": "UK",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "tɪn · ˈəʊpənə"
+    },
+    {
+      "name": "tissue_box",
+      "back": "Tissue box",
+      "front_note": "a box of soft paper for your nose",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈtɪʃuː · bɒks"
+    },
+    {
+      "name": "tobacconists",
+      "back": "Tobacconist's",
+      "front_note": "a shop that sells cigarettes",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "təˈbækənɪsts"
+    },
+    {
+      "name": "toilet_brush",
+      "back": "Toilet brush",
+      "front_note": "a brush to clean the toilet",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈtɔɪlət · bɹʌʃ"
+    },
+    {
+      "name": "toll_booth",
+      "back": "Toll booth",
+      "front_note": "where you pay to use the road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "təʊl · buːð"
+    },
+    {
+      "name": "toothpick",
+      "back": "Toothpick",
+      "front_note": "a small stick to clean your teeth",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "tuːθ.pɪk"
+    },
+    {
+      "name": "tour_guide",
+      "back": "Tour guide",
+      "front_note": "a person who shows a city to tourists",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "tʊə · ɡaɪd"
+    },
+    {
+      "name": "toy_car",
+      "back": "Toy car",
+      "front_note": "a small car to play with",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "tɔɪ · kɑː"
+    },
+    {
+      "name": "toy_shop",
+      "back": "Toy shop",
+      "front_note": "a shop that sells toys",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "tɔɪ · ʃɒp",
+      "region": "UK"
+    },
+    {
+      "name": "toy_store",
+      "back": "Toy store",
+      "front_note": "a shop that sells toys",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "tɔɪ · stɔː",
+      "region": "US"
+    },
+    {
+      "name": "tracksuit",
+      "back": "Tracksuit",
+      "front_note": "a jacket and trousers for sport",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈtɹæksuːt"
+    },
+    {
+      "name": "traffic_jam",
+      "back": "Traffic jam",
+      "front_note": "a long line of cars that cannot move",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈtɹæfɪk · dʒæm"
+    },
+    {
+      "name": "traffic_warden",
+      "back": "Traffic warden",
+      "front_note": "a person who gives tickets to cars parked in the wrong place",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈtɹæfɪk · ˈwɔːdən"
+    },
+    {
+      "name": "trailer",
+      "back": "Trailer",
+      "region": "US",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈtɹeɪlə"
+    },
+    {
+      "name": "trainers",
+      "back": "Trainers",
+      "front_note": "sports shoes",
+      "region": "UK",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈtɹeɪnəz"
+    },
+    {
+      "name": "translator",
+      "back": "Translator",
+      "front_note": "a person who changes words into another language",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "tɹænsˈleɪtə"
+    },
+    {
+      "name": "trapeze",
+      "back": "Trapeze",
+      "front_note": "a swing for acrobats",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "tɹəˈpiːz"
+    },
+    {
+      "name": "trapezium",
+      "back": "Trapezium",
+      "front_note": "a shape with two parallel sides",
+      "region": "UK",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "tɹəˈpiːziəm"
+    },
+    {
+      "name": "trash_bag",
+      "back": "Trash bag",
+      "front_note": "a big plastic bag that goes inside the bin, for rubbish",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈtɹæʃ · bæɡ",
+      "region": "US"
+    },
+    {
+      "name": "treehouse",
+      "back": "Treehouse",
+      "front_note": "a small house built in a tree",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈtɹiːhaʊs"
+    },
+    {
+      "name": "trousers",
+      "back": "Trousers",
+      "region": "UK",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈtɹaʊzəz"
+    },
+    {
+      "name": "trowel",
+      "back": "Trowel",
+      "front_note": "a flat tool for spreading cement",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtɹaʊəl"
+    },
+    {
+      "name": "truck_driver",
+      "back": "Truck driver",
+      "front_note": "a person who drives a big vehicle that carries goods",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "tɹʌk · ˈdɹaɪvə",
+      "region": "US"
+    },
+    {
+      "name": "tuba",
+      "back": "Tuba",
+      "front_note": "a very big brass instrument",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈtjuː.bə"
+    },
+    {
+      "name": "tumble_dryer",
+      "back": "Tumble dryer",
+      "front_note": "a machine that dries clothes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈtʌmbəl · ˈdɹaɪə"
+    },
+    {
+      "name": "turn_signal",
+      "back": "Turn signal",
+      "front_note": "a light that blinks when the car turns",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "tɜːn · ˈsɪɡnəl",
+      "region": "US"
+    },
+    {
+      "name": "turnip",
+      "back": "Turnip",
+      "front_note": "a round white vegetable",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈtɜː.nɪp"
+    },
+    {
+      "name": "tweezers",
+      "back": "Tweezers",
+      "front_note": "a small tool for pulling out hairs",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈtwiːzəz"
+    },
+    {
+      "name": "tyre",
+      "back": "Tyre",
+      "region": "UK",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "taɪə"
+    },
+    {
+      "name": "underground",
+      "back": "Underground",
+      "front_note": "an underground train in a city",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "synonyms": [
+        "Tube"
+      ],
+      "ipa": "ˈʌndəɡɹaʊnd"
+    },
+    {
+      "name": "utility_knife",
+      "back": "Utility knife",
+      "front_note": "a knife with a sharp blade that slides out",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "juːˈtɪləti · naɪf"
+    },
+    {
+      "name": "vacation",
+      "back": "Vacation",
+      "front_note": "A day when people rest or celebrate",
+      "region": "US",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "veɪˈkeɪʃən"
+    },
+    {
+      "name": "vacuum_cleaner",
+      "back": "Vacuum cleaner",
+      "front_note": "a machine that sucks up dust from the floor",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈvækjuːm · ˈkliːnə"
+    },
+    {
+      "name": "violet",
+      "back": "Violet",
+      "front_note": "a small purple flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈvaɪələt"
+    },
+    {
+      "name": "visor",
+      "back": "Visor",
+      "front_note": "the clear front part of a helmet",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈvaɪzə"
+    },
+    {
+      "name": "walkie_talkie",
+      "back": "Walkie-talkie",
+      "front_note": "a small radio to talk to someone far away",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˌwɔːkiˈtɔːki"
+    },
+    {
+      "name": "walking_stick",
+      "back": "Walking stick",
+      "front_note": "a stick that helps you walk",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈwɔːkɪŋ · stɪk"
+    },
+    {
+      "name": "wall_anchor",
+      "back": "Wall anchor",
+      "front_note": "you put it in a hole in the wall to hold a screw",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "wɔːl · ˈæŋkə",
+      "region": "US"
+    },
+    {
+      "name": "wall_plug",
+      "back": "Wall plug",
+      "front_note": "you put it in a hole in the wall to hold a screw",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "wɔːl · plʌɡ",
+      "region": "UK"
+    },
+    {
+      "name": "warthog",
+      "back": "Warthog",
+      "front_note": "an African wild pig with big teeth",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈwɔːthɒɡ"
+    },
+    {
+      "name": "washing_line",
+      "back": "Washing line",
+      "front_note": "a rope where you hang wet clothes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈwɒʃɪŋ · laɪn",
+      "region": "UK"
+    },
+    {
+      "name": "wastebasket",
+      "back": "Wastebasket",
+      "front_note": "a small basket for paper you throw away",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈweɪstbɑːskɪt",
+      "region": "US"
+    },
+    {
+      "name": "wastepaper_basket",
+      "back": "Wastepaper basket",
+      "front_note": "a small basket for paper you throw away",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˌweɪstˈpeɪpə · ˈbɑːskɪt",
+      "region": "UK"
+    },
+    {
+      "name": "water_lily",
+      "back": "Water lily",
+      "front_note": "a flower that floats on a pond",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈwɔːtə · ˈlɪli"
+    },
+    {
+      "name": "water_pump_pliers",
+      "back": "Water pump pliers",
+      "front_note": "big pliers that open wide to hold pipes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈwɔːtə · pʌmp · ˈplaɪəz"
+    },
+    {
+      "name": "webcam",
+      "back": "Webcam",
+      "front_note": "a small camera on top of a computer",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈwɛbkæm"
+    },
+    {
+      "name": "welder",
+      "back": "Welder",
+      "front_note": "a worker who joins metal with heat",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈwɛldə"
+    },
+    {
+      "name": "wellies",
+      "back": "Wellies",
+      "front_note": "rubber boots for rain and mud",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈwɛliz",
+      "region": "UK"
+    },
+    {
+      "name": "wetsuit",
+      "back": "Wetsuit",
+      "front_note": "a rubber suit for swimming in cold water",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈwɛtsuːt"
+    },
+    {
+      "name": "wheelie_bin",
+      "back": "Wheelie bin",
+      "front_note": "a big rubbish bin with wheels, outside the house",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈwiːli · bɪn",
+      "region": "UK"
+    },
+    {
+      "name": "whiteboard",
+      "back": "Whiteboard",
+      "front_note": "a white board you write on with markers",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈwaɪtbɔːd"
+    },
+    {
+      "name": "window_cleaner",
+      "back": "Window cleaner",
+      "front_note": "a person who cleans windows",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈwɪndəʊ · ˈkliːnə"
+    },
+    {
+      "name": "windowsill",
+      "back": "Windowsill",
+      "front_note": "the shelf at the bottom of a window",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈwɪndəʊsɪl"
+    },
+    {
+      "name": "windscreen",
+      "back": "Windscreen",
+      "front_note": "the front window of a car",
+      "region": "UK",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈwɪndskɹiːn"
+    },
+    {
+      "name": "windscreen_wiper",
+      "back": "Windscreen wiper",
+      "front_note": "it cleans the rain off the car window",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈwɪndskɹiːn · ˈwaɪpə",
+      "region": "UK"
+    },
+    {
+      "name": "windshield_wiper",
+      "back": "Windshield wiper",
+      "front_note": "it cleans the rain off the car window",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈwɪndʃiːld · ˈwaɪpə",
+      "region": "US"
+    },
+    {
+      "name": "wing_mirror",
+      "back": "Wing mirror",
+      "front_note": "the mirror on the side of a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "wɪŋ · ˈmɪɹə",
+      "region": "UK"
+    },
+    {
+      "name": "wire_cutters",
+      "back": "Wire cutters",
+      "front_note": "a tool to cut wire",
+      "synonyms": [
+        "Side cutters"
+      ],
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈwaɪə · ˈkʌtəz"
+    },
+    {
+      "name": "wisteria",
+      "back": "Wisteria",
+      "front_note": "a climbing plant with hanging purple flowers",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "wɪˈstɪəɹiə"
+    },
+    {
+      "name": "zebra_crossing",
+      "back": "Zebra crossing",
+      "front_note": "where people cross the street",
+      "region": "UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈzɛbɹə · ˈkɹɒsɪŋ"
+    },
+    {
+      "name": "zip_tie",
+      "back": "Zip tie",
+      "front_note": "a plastic strip that holds cables together",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "zɪp · taɪ",
+      "region": "US"
+    },
+    {
+      "name": "zookeeper",
+      "back": "Zookeeper",
+      "front_note": "a person who looks after the animals in a zoo",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈzuːkiːpə"
+    }
+  ]
+}

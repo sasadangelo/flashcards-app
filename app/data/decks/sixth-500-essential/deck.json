@@ -708,7 +708,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈkændi"
+      "ipa": "ˈkændi",
+      "region": "US"
     },
     {
       "name": "cane",
@@ -1458,7 +1459,8 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈeɡ.plɑːnt"
+      "ipa": "ˈeɡ.plɑːnt",
+      "region": "US"
     },
     {
       "name": "elbow",
@@ -1540,13 +1542,11 @@
     {
       "name": "faucet",
       "back": "Faucet",
-      "synonyms": [
-        "Tap"
-      ],
       "categories": [
         "Home"
       ],
-      "ipa": "ˈfɔːsɪt"
+      "ipa": "ˈfɔːsɪt",
+      "region": "US"
     },
     {
       "name": "fax",
@@ -3427,7 +3427,8 @@
       "categories": [
         "Location"
       ],
-      "ipa": "ˈsʌbˌweɪ"
+      "ipa": "ˈsʌbˌweɪ",
+      "region": "US"
     },
     {
       "name": "surgery",
@@ -3575,7 +3576,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈθʌm.tæk"
+      "ipa": "ˈθʌm.tæk",
+      "region": "US"
     },
     {
       "name": "tobacco",
@@ -3600,9 +3602,7 @@
         "Miscellaneous"
       ],
       "ipa": "tɔːtʃ",
-      "synonyms": [
-        "Flashlight"
-      ]
+      "region": "UK"
     },
     {
       "name": "tornado",
@@ -3645,7 +3645,8 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "tɹam"
+      "ipa": "tɹam",
+      "region": "UK"
     },
     {
       "name": "trance",
@@ -3908,7 +3909,8 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ɹɛnt͡ʃ̩̩"
+      "ipa": "ɹɛnt͡ʃ̩̩",
+      "region": "US"
     },
     {
       "name": "yoga",
@@ -4117,7 +4119,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈmeɪl.bɒks"
+      "ipa": "ˈmeɪl.bɒks",
+      "region": "US"
     },
     {
       "name": "fountain",
@@ -4190,7 +4193,8 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈdoʊnət"
+      "ipa": "ˈdoʊnət",
+      "region": "US"
     },
     {
       "name": "pancake",
@@ -4214,7 +4218,8 @@
       "categories": [
         "Body"
       ],
-      "ipa": "məsˈtɑːʃ"
+      "ipa": "məsˈtɑːʃ",
+      "region": "US"
     },
     {
       "name": "eyebrow",

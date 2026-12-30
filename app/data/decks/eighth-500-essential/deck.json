@@ -305,7 +305,7 @@
       "back": "Bonnet",
       "front_note": "the cover over a car engine",
       "categories": [
-        "Clothing"
+        "Transportation"
       ],
       "ipa": "ˈbɒn.ɪt",
       "region": "UK"
@@ -1122,7 +1122,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈdɹɛsə"
+      "ipa": "ˈdɹɛsə",
+      "region": "US"
     },
     {
       "name": "dribble",
@@ -2259,7 +2260,10 @@
       "categories": [
         "Job"
       ],
-      "ipa": "meɪd"
+      "ipa": "meɪd",
+      "synonyms": [
+        "Housekeeper"
+      ]
     },
     {
       "name": "mall",
@@ -2268,7 +2272,8 @@
       "categories": [
         "Location"
       ],
-      "ipa": "mɔːl"
+      "ipa": "mɔːl",
+      "region": "US"
     },
     {
       "name": "mannequin",
@@ -2667,7 +2672,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈʌvən · mɪt"
+      "ipa": "ˈʌvən · mɪt",
+      "region": "US"
     },
     {
       "name": "overalls",
@@ -2676,7 +2682,8 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈəʊvəɹɔːlz"
+      "ipa": "ˈəʊvəɹɔːlz",
+      "region": "US"
     },
     {
       "name": "paint_roller",
@@ -2883,7 +2890,8 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "plaʊ"
+      "ipa": "plaʊ",
+      "region": "UK"
     },
     {
       "name": "podium",

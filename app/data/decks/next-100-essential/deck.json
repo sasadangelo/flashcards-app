@@ -10,7 +10,8 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈɛəpleɪn"
+      "ipa": "ˈɛəpleɪn",
+      "region": "US"
     },
     {
       "name": "animal",
@@ -140,7 +141,8 @@
       "categories": [
         "Colors"
       ],
-      "ipa": "ˈkʌl.ə(ɹ)"
+      "ipa": "ˈkʌl.ə(ɹ)",
+      "region": "US"
     },
     {
       "name": "cricket",
@@ -166,7 +168,7 @@
       "name": "dance",
       "back": "Dance",
       "categories": [
-        "Verb"
+        "Verbs"
       ],
       "ipa": "dæːns"
     },
@@ -553,10 +555,7 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "pænts",
-      "synonyms": [
-        "Trousers"
-      ]
+      "ipa": "pænts"
     },
     {
       "name": "park",
@@ -629,10 +628,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈrʌb.ər",
-      "synonyms": [
-        "Eraser"
-      ]
+      "ipa": "ˈrʌb.ər"
     },
     {
       "name": "ruler",

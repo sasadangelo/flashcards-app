@@ -1,6 +1,6 @@
 # WordBuddy roadmap
 
-WordBuddy today: 8 vocabulary decks, 2500 words with pictures, audio and IPA (release 0.0.7).
+WordBuddy today: 9 vocabulary decks, 3000 words with pictures, audio and IPA (release 0.0.8).
 
 The goal is a complete English course for Italian speakers. The steps below are in the planned order.
 
@@ -8,7 +8,7 @@ The goal is a complete English course for Italian speakers. The steps below are 
 
 Two more decks of 500 concrete words each, from the most used to the least used:
 - eighth deck: common words (2500 words in total), done in release 0.0.7;
-- ninth deck: the last common words and the less common ones, many of them by theme (animals, food, fantasy), 3000 words in total.
+- ninth deck: the last common words and the less common ones, many of them by theme (animals, food, fantasy), 3000 words in total, done in release 0.0.8.
 
 Beyond 3000 the words get too rare to be useful.
 

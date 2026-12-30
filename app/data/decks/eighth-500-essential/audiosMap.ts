@@ -250,6 +250,7 @@ export const audiosMap: { [key: string]: any } = {
   "lynx": require('./audio/lynx.mp3'),
   "madrid": require('./audio/madrid.mp3'),
   "maid": require('./audio/maid.mp3'),
+  "maid_housekeeper": require('./audio/maid_housekeeper.mp3'),
   "mall": require('./audio/mall.mp3'),
   "mannequin": require('./audio/mannequin.mp3'),
   "mansion": require('./audio/mansion.mp3'),

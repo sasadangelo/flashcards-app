@@ -67,7 +67,10 @@
       "categories": [
         "Home"
       ],
-      "ipa": "əˈkwɛəɹiəm"
+      "ipa": "əˈkwɛəɹiəm",
+      "synonyms": [
+        "Fish tank"
+      ]
     },
     {
       "name": "architect",
@@ -363,7 +366,8 @@
       "categories": [
         "Body"
       ],
-      "ipa": "bɹeɪd"
+      "ipa": "bɹeɪd",
+      "region": "US"
     },
     {
       "name": "breathe",
@@ -452,7 +456,8 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈkæɹəvæn"
+      "ipa": "ˈkæɹəvæn",
+      "region": "UK"
     },
     {
       "name": "carousel",
@@ -602,7 +607,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈkləʊðzpɪn"
+      "ipa": "ˈkləʊðzpɪn",
+      "region": "US"
     },
     {
       "name": "cloudy",
@@ -687,13 +693,11 @@
       "name": "cotton_candy",
       "back": "Cotton candy",
       "front_note": "a pink sugar cloud on a stick",
-      "synonyms": [
-        "Candy floss"
-      ],
       "categories": [
         "Food"
       ],
-      "ipa": "ˈkɒtən · ˈkændi"
+      "ipa": "ˈkɒtən · ˈkændi",
+      "region": "US"
     },
     {
       "name": "cough",
@@ -753,19 +757,18 @@
       "categories": [
         "Location"
       ],
-      "ipa": "ˈkɹɒsɹəʊdz"
+      "ipa": "ˈkɹɒsɹəʊdz",
+      "region": "UK"
     },
     {
       "name": "crosswalk",
       "back": "Crosswalk",
       "front_note": "where people cross the street",
-      "synonyms": [
-        "Zebra crossing"
-      ],
       "categories": [
         "Location"
       ],
-      "ipa": "ˈkɹɒswɔːk"
+      "ipa": "ˈkɹɒswɔːk",
+      "region": "US"
     },
     {
       "name": "crutches",
@@ -1293,13 +1296,11 @@
     {
       "name": "gas_station",
       "back": "Gas station",
-      "synonyms": [
-        "Petrol station"
-      ],
       "categories": [
         "Location"
       ],
-      "ipa": "ɡæs · ˈsteɪʃən"
+      "ipa": "ɡæs · ˈsteɪʃən",
+      "region": "US"
     },
     {
       "name": "giant",
@@ -1776,7 +1777,8 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "dʒʌmp · ɹəʊp"
+      "ipa": "dʒʌmp · ɹəʊp",
+      "region": "US"
     },
     {
       "name": "karate",
@@ -2318,13 +2320,11 @@
     {
       "name": "parking_lot",
       "back": "Parking lot",
-      "synonyms": [
-        "Car park"
-      ],
       "categories": [
         "Location"
       ],
-      "ipa": "ˈpɑːkɪŋ · lɒt"
+      "ipa": "ˈpɑːkɪŋ · lɒt",
+      "region": "US"
     },
     {
       "name": "pebble",
@@ -2588,13 +2588,11 @@
     {
       "name": "popsicle",
       "back": "Popsicle",
-      "synonyms": [
-        "Ice lolly"
-      ],
       "categories": [
         "Food"
       ],
-      "ipa": "ˈpɒpsɪkl̩"
+      "ipa": "ˈpɒpsɪkl̩",
+      "region": "US"
     },
     {
       "name": "porch",
@@ -2630,7 +2628,8 @@
       "categories": [
         "Job"
       ],
-      "ipa": "ˈpəʊstmən"
+      "ipa": "ˈpəʊstmən",
+      "region": "UK"
     },
     {
       "name": "pregnant",
@@ -2986,10 +2985,12 @@
     {
       "name": "sandbox",
       "back": "Sandbox",
+      "front_note": "a box full of sand where children play",
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ˈsændbɒks"
+      "ipa": "ˈsændbɒks",
+      "region": "US"
     },
     {
       "name": "sandcastle",
@@ -3204,13 +3205,11 @@
     {
       "name": "sidewalk",
       "back": "Sidewalk",
-      "synonyms": [
-        "Pavement"
-      ],
       "categories": [
         "Location"
       ],
-      "ipa": "ˈsaɪdwɔːk"
+      "ipa": "ˈsaɪdwɔːk",
+      "region": "US"
     },
     {
       "name": "singer",
@@ -3338,13 +3337,11 @@
       "name": "sneakers",
       "back": "Sneakers",
       "front_note": "sports shoes",
-      "synonyms": [
-        "Trainers"
-      ],
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈsniːkəz"
+      "ipa": "ˈsniːkəz",
+      "region": "US"
     },
     {
       "name": "sneeze",
@@ -3587,7 +3584,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "stəʊv"
+      "ipa": "stəʊv",
+      "region": "US"
     },
     {
       "name": "straw",
@@ -3619,13 +3617,11 @@
     {
       "name": "stroller",
       "back": "Stroller",
-      "synonyms": [
-        "Pram"
-      ],
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈstɹəʊlə"
+      "ipa": "ˈstɹəʊlə",
+      "region": "US"
     },
     {
       "name": "suitcase",
@@ -3715,13 +3711,11 @@
     {
       "name": "sweater",
       "back": "Sweater",
-      "synonyms": [
-        "Jumper"
-      ],
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈswetə"
+      "ipa": "ˈswetə",
+      "region": "US"
     },
     {
       "name": "sweep",
@@ -4394,13 +4388,11 @@
     {
       "name": "zucchini",
       "back": "Zucchini",
-      "synonyms": [
-        "Courgette"
-      ],
       "categories": [
         "Food"
       ],
-      "ipa": "zuːˈkiːniː"
+      "ipa": "zuːˈkiːniː",
+      "region": "US"
     }
   ]
 }

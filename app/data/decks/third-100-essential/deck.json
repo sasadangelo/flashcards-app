@@ -7,13 +7,11 @@
       "name": "autumn",
       "back": "Autumn",
       "front_note": "The season after Summer",
-      "synonyms": [
-        "Fall"
-      ],
       "categories": [
         "Seasons"
       ],
-      "ipa": "ˈɔːtəm"
+      "ipa": "ˈɔːtəm",
+      "region": "UK"
     },
     {
       "name": "balloon",
@@ -123,9 +121,7 @@
         "Food"
       ],
       "ipa": "tʃɪps",
-      "synonyms": [
-        "Fries"
-      ]
+      "region": "UK"
     },
     {
       "name": "christmas_tree",
@@ -420,13 +416,11 @@
       "name": "movie",
       "back": "Movie",
       "front_note": "A film or story shown on a screen",
-      "synonyms": [
-        "Film"
-      ],
       "categories": [
         "Art"
       ],
-      "ipa": "ˈmuːvi"
+      "ipa": "ˈmuːvi",
+      "region": "US"
     },
     {
       "name": "new",
@@ -547,9 +541,7 @@
         "Clothing"
       ],
       "ipa": "paɪˈd͡ʒɑːməz",
-      "synonyms": [
-        "Pajamas"
-      ]
+      "region": "UK"
     },
     {
       "name": "queen",

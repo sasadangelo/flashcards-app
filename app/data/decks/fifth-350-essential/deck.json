@@ -170,7 +170,8 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈbɑːθ.ɹəʊb"
+      "ipa": "ˈbɑːθ.ɹəʊb",
+      "region": "US"
     },
     {
       "name": "bean",
@@ -337,7 +338,10 @@
       "categories": [
         "Location"
       ],
-      "ipa": "bɐs · stɒp"
+      "ipa": "bɐs · stɒp",
+      "synonyms": [
+        "Bus shelter"
+      ]
     },
     {
       "name": "bush",
@@ -456,7 +460,11 @@
       "categories": [
         "Electronics"
       ],
-      "ipa": "sɛl · fəʊ̯n"
+      "ipa": "sɛl · fəʊ̯n",
+      "region": "US",
+      "synonyms": [
+        "Smartphone"
+      ]
     },
     {
       "name": "cent",
@@ -472,7 +480,8 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ˈsɛn.tə(ɹ)"
+      "ipa": "ˈsɛn.tə(ɹ)",
+      "region": "US"
     },
     {
       "name": "chain",
@@ -850,7 +859,7 @@
       "name": "enter",
       "back": "Enter",
       "categories": [
-        "Verb"
+        "Verbs"
       ],
       "ipa": "ˈɛntə(ɹ)"
     },
@@ -874,7 +883,7 @@
       "name": "exit",
       "back": "Exit",
       "categories": [
-        "Verb"
+        "Verbs"
       ],
       "ipa": "ˈɛksɪt"
     },
@@ -943,7 +952,10 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ˈfɪʃɪŋ · pɔːl"
+      "ipa": "ˈfɪʃɪŋ · pəʊl",
+      "synonyms": [
+        "Fishing rod"
+      ]
     },
     {
       "name": "flat_adjective",
@@ -1231,7 +1243,8 @@
       "categories": [
         "Location"
       ],
-      "ipa": "ˈhaɪweɪ"
+      "ipa": "ˈhaɪweɪ",
+      "region": "US"
     },
     {
       "name": "netherlands",
@@ -2261,7 +2274,10 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈskuːtə(ɹ)"
+      "ipa": "ˈskuːtə(ɹ)",
+      "synonyms": [
+        "Moped"
+      ]
     },
     {
       "name": "seat",
@@ -2358,7 +2374,10 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "saɪn"
+      "ipa": "saɪn",
+      "synonyms": [
+        "Road sign"
+      ]
     },
     {
       "name": "signature",
@@ -2609,7 +2628,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈθi(ə)tɚ"
+      "ipa": "ˈθi(ə)tɚ",
+      "region": "US"
     },
     {
       "name": "they",
@@ -2769,9 +2789,7 @@
         "Transportation"
       ],
       "ipa": "ˈtrɒl.i",
-      "synonyms": [
-        "Cart"
-      ]
+      "region": "UK"
     },
     {
       "name": "ugly",
@@ -2835,7 +2853,7 @@
     },
     {
       "name": "verb",
-      "back": "Verb",
+      "back": "Verbs",
       "categories": [
         "Verbs"
       ],
