@@ -1,11 +1,15 @@
 // models/Stats.ts
 
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Clock } from '../utils/Clock';
 import { Card } from './Card';
 
 const SHORT_TERM_DAYS = 3;
 const MEDIUM_TERM_DAYS = 7;
 const LONG_TERM_DAYS = 90;
+// reps e intervallo minimo scritti da SRS.markKnown: se sono cambiati, la carta "Conosco" è stata ripassata
+const KNOWN_REPS = '3';
+const KNOWN_MIN_INTERVAL = 45;
 
 const LEVELS = [
     { level: "pre-A1", min: 0, max: 499, steps: [{ min: 0, max: 99 }, { min: 100, max: 199 }, { min: 200, max: 299 }, { min: 300, max: 399 }, { min: 400, max: 499 }] },
@@ -18,51 +22,54 @@ const LEVELS = [
 ];
 
 export class Stats {
-    studied: number;     // tutte le carte viste almeno una volta
-    short: number;       // carte con review < 7 giorni
-    medium: number;      // carte con review 7-90 giorni
-    long: number;        // carte con review > 90 giorni
+    studied: number;     // tutte le carte viste almeno una volta (anche "Salta" e "Conosco")
+    limbo: number;       // studiate ma con il prossimo ripasso entro SHORT_TERM_DAYS giorni
+    short: number;       // prossimo ripasso tra SHORT_TERM_DAYS e MEDIUM_TERM_DAYS giorni
+    medium: number;      // prossimo ripasso tra MEDIUM_TERM_DAYS e LONG_TERM_DAYS giorni
+    long: number;        // prossimo ripasso oltre LONG_TERM_DAYS giorni, "Salta" e "Conosco"
 
-    constructor(
-        studied: number,
-        short: number,
-        medium: number,
-        long: number
-    ) {
+    constructor(studied: number, limbo: number, short: number, medium: number, long: number) {
         this.studied = studied;
+        this.limbo = limbo;
         this.short = short;
         this.medium = medium;
         this.long = long;
     }
 
     /**
-     * Calcola statistiche da una lista di card
+     * Calcola statistiche da una lista di card.
+     * Legge tutti i dati con una sola multiGet: una lettura per carta era troppo lenta con migliaia di carte.
+     * Vale sempre studied = limbo + short + medium + long.
      */
     static async fromCards(cards: Card[]): Promise<Stats> {
         const today = Clock.today();
+        const fields = ['nextReview', 'reps', 'interval', 'status'];
+        const keys = cards.flatMap(card => fields.map(field => `card_${card.name}_${field}`));
+        const values = new Map(await AsyncStorage.multiGet(keys));
         let studied = 0;
+        let limbo = 0;
         let short = 0;
         let medium = 0;
         let long = 0;
 
         for (const card of cards) {
-            const { nextReview } = await card.getReviewData();
+            const next = values.get(`card_${card.name}_nextReview`);
+            if (!next) continue; // carta mai studiata
 
-            if (!nextReview) {
-                // Carta mai studiata -> non conta
+            studied++;
+            const status = values.get(`card_${card.name}_status`);
+            const reps = values.get(`card_${card.name}_reps`);
+            const interval = parseInt(values.get(`card_${card.name}_interval`) ?? '0', 10);
+            const untouchedKnown = status === 'known' && reps === KNOWN_REPS && interval >= KNOWN_MIN_INTERVAL;
+            // "Salta" non torna più; "Conosco" resta a lungo termine finché non viene ripassata
+            if (status === 'skipped' || untouchedKnown) {
+                long++;
                 continue;
             }
 
-            // La carta è stata studiata almeno una volta
-            studied++;
-
-            const diffDays = Math.ceil(
-                (nextReview.getTime() - today.getTime()) / (1000 * 60 * 60 * 24)
-            );
-
+            const diffDays = Math.ceil((new Date(next).getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
             if (diffDays < SHORT_TERM_DAYS) {
-                // troppo recente → solo studied
-                continue;
+                limbo++;
             } else if (diffDays < MEDIUM_TERM_DAYS) {
                 short++;
             } else if (diffDays < LONG_TERM_DAYS) {
@@ -72,12 +79,12 @@ export class Stats {
             }
         }
 
-        return new Stats(studied, short, medium, long);
+        return new Stats(studied, limbo, short, medium, long);
     }
 
     computeScore(): number {
         const score =
-            (this.studied - this.short - this.medium - this.long) * 0.05 +
+            this.limbo * 0.05 +
             this.short * 0.20 +
             this.medium * 0.40 +
             this.long * 1.00;

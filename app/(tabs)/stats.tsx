@@ -10,6 +10,7 @@ import { useDecks } from '../contexts/DeckContext';
 export default function StatsScreen() {
     const decks = useDecks(); // tutti i deck caricati
     const [cardsStudied, setCardsStudied] = useState(0);
+    const [limboCount, setLimboCount] = useState(0);
     const [shortCount, setShortCount] = useState(0);
     const [mediumCount, setMediumCount] = useState(0);
     const [longCount, setLongCount] = useState(0);
@@ -27,6 +28,7 @@ export default function StatsScreen() {
             const stats = await Stats.fromCards(allCards);
 
             setCardsStudied(stats.studied);
+            setLimboCount(stats.limbo);
             setShortCount(stats.short);
             setMediumCount(stats.medium);
             setLongCount(stats.long);
@@ -45,6 +47,7 @@ export default function StatsScreen() {
             <View style={styles.deckStats}>
                 <Text style={styles.deckName}>📚 Progresso</Text>
                 <Text>Carte studiate: {cardsStudied}</Text>
+                <Text>Carte appena studiate, non ancora in memoria: {limboCount}</Text>
                 <Text>Carte nella memoria a breve termine: {shortCount}</Text>
                 <Text>Carte nella memoria a medio termine: {mediumCount}</Text>
                 <Text>Carte nella memoria a lungo termine: {longCount}</Text>
