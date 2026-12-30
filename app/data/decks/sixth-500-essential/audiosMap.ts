@@ -270,6 +270,8 @@ export const audiosMap: { [key: string]: any } = {
   "language": require('./audio/language.mp3'),
   "launch": require('./audio/launch.mp3'),
   "leap": require('./audio/leap.mp3'),
+  "leap_leapt_simple": require('./audio/leap_leapt_simple.mp3'),
+  "leap_leapt_participle": require('./audio/leap_leapt_participle.mp3'),
   "lecture": require('./audio/lecture.mp3'),
   "leo": require('./audio/leo.mp3'),
   "leopard": require('./audio/leopard.mp3'),

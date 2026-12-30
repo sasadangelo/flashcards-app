@@ -7,6 +7,7 @@ const logger = log.extend('CardMigrations');
 // SRS progress is stored by card name, so without this the progress of a renamed card is lost.
 const RENAMED_CARDS: Record<string, string> = {
     gabbage: 'cabbage',
+    shiny: 'shine',
 };
 
 const SRS_FIELDS = ['reps', 'interval', 'ease', 'nextReview', 'difficulty', 'status'];

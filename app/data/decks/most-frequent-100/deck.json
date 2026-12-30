@@ -356,6 +356,9 @@
     {
       "name": "friends",
       "back": "Friends",
+      "synonyms": [
+        "Mates"
+      ],
       "categories": [
         "People"
       ],

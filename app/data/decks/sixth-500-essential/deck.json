@@ -1312,7 +1312,8 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "daɪs"
+      "ipa": "daɪs",
+      "front_note": "one or more cubes with dots, used in games"
     },
     {
       "name": "dna",
@@ -2246,9 +2247,11 @@
       "back": "Leap",
       "front_note": "to make a big jump",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "liːp"
+      "ipa": "liːp",
+      "simple_past": "Leapt",
+      "past_participle": "Leapt"
     },
     {
       "name": "lecture",
@@ -2261,6 +2264,7 @@
     {
       "name": "leo",
       "back": "Leo",
+      "front_note": "a star sign: 23 July – 22 August",
       "categories": [
         "Nature"
       ],
@@ -3497,6 +3501,7 @@
     {
       "name": "taurus",
       "back": "Taurus",
+      "front_note": "a star sign: 20 April – 20 May",
       "categories": [
         "Nature"
       ],

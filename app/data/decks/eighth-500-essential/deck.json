@@ -1,0 +1,4558 @@
+{
+  "group": "Flashcard Inglese",
+  "name": "Ottave 500 parole essenziali",
+  "slug": "eighth-500-essential",
+  "cards": [
+    {
+      "name": "actress",
+      "back": "Actress",
+      "front_note": "a woman who acts in films",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈak.tɹəs"
+    },
+    {
+      "name": "aisle",
+      "back": "Aisle",
+      "front_note": "a passage between shelves or seats",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "aɪ̯l"
+    },
+    {
+      "name": "alley",
+      "back": "Alley",
+      "front_note": "a narrow street between buildings",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈæ.li"
+    },
+    {
+      "name": "alphabet",
+      "back": "Alphabet",
+      "front_note": "the letters from A to Z",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈæl.fə.bɛt"
+    },
+    {
+      "name": "amsterdam",
+      "back": "Amsterdam",
+      "front_note": "________ is the capital of the Netherlands",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈæm.stə.dæm"
+    },
+    {
+      "name": "angle",
+      "back": "Angle",
+      "front_note": "the space between two lines that meet, measured in degrees",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈæŋ.ɡəl"
+    },
+    {
+      "name": "antenna",
+      "back": "Antenna",
+      "front_note": "a metal rod to receive TV or radio",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ænˈtɛn.ə"
+    },
+    {
+      "name": "anvil",
+      "back": "Anvil",
+      "front_note": "a heavy iron block where a blacksmith hammers metal",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈæn.vɪl"
+    },
+    {
+      "name": "aquarius",
+      "back": "Aquarius",
+      "front_note": "a star sign: 20 January – 18 February",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "əˈkweə.ri.əs"
+    },
+    {
+      "name": "arch",
+      "back": "Arch",
+      "front_note": "a curved stone structure over an opening",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ɑːt͡ʃ"
+    },
+    {
+      "name": "archaeology",
+      "back": "Archaeology",
+      "front_note": "the study of very old things dug from the ground (the subject, not the person)",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˌɑː.kiˈɒl.ə.dʒi"
+    },
+    {
+      "name": "argue",
+      "back": "Argue",
+      "front_note": "to speak angrily with someone",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈɑː.ɡjuː"
+    },
+    {
+      "name": "aries",
+      "back": "Aries",
+      "front_note": "a star sign: 21 March – 19 April",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈeə.riːz"
+    },
+    {
+      "name": "armor",
+      "back": "Armor",
+      "front_note": "the metal suit of a knight",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈɑː.mə"
+    },
+    {
+      "name": "armpit",
+      "back": "Armpit",
+      "front_note": "the space under your arm",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈɑɹmˌpɪt"
+    },
+    {
+      "name": "arrival",
+      "back": "Arrival",
+      "front_note": "when you get to a place (the opposite of departure)",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "əˈraɪ.vəl"
+    },
+    {
+      "name": "asteroid",
+      "back": "Asteroid",
+      "front_note": "a big rock that moves through space",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈæs.tər.ɔɪd"
+    },
+    {
+      "name": "athens",
+      "back": "Athens",
+      "front_note": "________ is the capital of Greece",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈæθ.ɪnz"
+    },
+    {
+      "name": "avalanche",
+      "back": "Avalanche",
+      "front_note": "a lot of snow falling down a mountain",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈævəlɑːnʃ"
+    },
+    {
+      "name": "baby_bottle",
+      "back": "Baby bottle",
+      "front_note": "a bottle with a soft top for feeding a baby",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈbeɪbi · ˈbɒtəl"
+    },
+    {
+      "name": "bacteria",
+      "back": "Bacteria",
+      "front_note": "tiny living things that can make you ill",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "bækˈtɪəɹ.ɪ.ə"
+    },
+    {
+      "name": "barefoot",
+      "back": "Barefoot",
+      "front_note": "with no shoes or socks on your feet",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈbɛəfʊt"
+    },
+    {
+      "name": "bartender",
+      "back": "Bartender",
+      "front_note": "a person who makes drinks in a bar",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈbɑːˌtɛndə(ɹ)"
+    },
+    {
+      "name": "beg",
+      "back": "Beg",
+      "front_note": "to ask for something again and again, like a dog asking for food",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "bɛɡ"
+    },
+    {
+      "name": "beijing",
+      "back": "Beijing",
+      "front_note": "________ is the capital of China",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "beɪˈdʒɪŋ"
+    },
+    {
+      "name": "berlin",
+      "back": "Berlin",
+      "front_note": "________ is the capital of Germany",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "bɜːˈlɪn"
+    },
+    {
+      "name": "bern",
+      "back": "Bern",
+      "front_note": "________ is the capital of Switzerland",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "bɜːn"
+    },
+    {
+      "name": "bingo",
+      "back": "Bingo",
+      "front_note": "a game with numbers on cards",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈbɪŋ.ɡəʊ"
+    },
+    {
+      "name": "blizzard",
+      "back": "Blizzard",
+      "front_note": "a very strong storm with a lot of snow and wind",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈblɪ.zəd"
+    },
+    {
+      "name": "blonde",
+      "back": "Blonde",
+      "front_note": "with light yellow hair: she is ________ (not the hair itself)",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "blɒnd"
+    },
+    {
+      "name": "blush",
+      "back": "Blush",
+      "front_note": "when your face becomes red",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "blʌʃ"
+    },
+    {
+      "name": "boar",
+      "back": "Boar",
+      "front_note": "a wild pig",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "bɔː"
+    },
+    {
+      "name": "boiler",
+      "back": "Boiler",
+      "front_note": "a machine that heats water",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈbɔɪlə"
+    },
+    {
+      "name": "bonnet",
+      "back": "Bonnet",
+      "front_note": "the cover over a car engine",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈbɒn.ɪt",
+      "region": "UK"
+    },
+    {
+      "name": "bookstore",
+      "back": "Bookstore",
+      "front_note": "a shop that sells books",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈbʊkstɔː",
+      "region": "US"
+    },
+    {
+      "name": "booth",
+      "back": "Booth",
+      "front_note": "a small closed space, like a phone booth",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "buːð"
+    },
+    {
+      "name": "bouquet",
+      "back": "Bouquet",
+      "front_note": "a bunch of flowers",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "buˈkeɪ"
+    },
+    {
+      "name": "brasilia",
+      "back": "Brasilia",
+      "front_note": "________ is the capital of Brazil",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "brəˈzɪl.i.ə"
+    },
+    {
+      "name": "briefcase",
+      "back": "Briefcase",
+      "front_note": "a bag for documents",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈbɹiːfˌkeɪs"
+    },
+    {
+      "name": "bruise",
+      "back": "Bruise",
+      "front_note": "a blue or purple mark on the skin after you hit something",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "bɹuːz"
+    },
+    {
+      "name": "brussels",
+      "back": "Brussels",
+      "front_note": "________ is the capital of Belgium",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈbrʌs.əlz"
+    },
+    {
+      "name": "buckle",
+      "back": "Buckle",
+      "front_note": "the metal part of a belt",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈbʌk(ə)l"
+    },
+    {
+      "name": "buffet",
+      "back": "Buffet",
+      "front_note": "a meal where you serve yourself",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈbʊfeɪ"
+    },
+    {
+      "name": "burrito",
+      "back": "Burrito",
+      "front_note": "a Mexican wrap with beans and meat",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "bəˈɹiː.təʊ"
+    },
+    {
+      "name": "bury",
+      "back": "Bury",
+      "front_note": "to put something in a hole and cover it with earth",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈbʌ.ɹi"
+    },
+    {
+      "name": "businessman",
+      "back": "Businessman",
+      "front_note": "a man who works in business",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈbɪznəsmən"
+    },
+    {
+      "name": "calm",
+      "back": "Calm",
+      "front_note": "quiet and relaxed, not angry",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "kam"
+    },
+    {
+      "name": "cameraman",
+      "back": "Cameraman",
+      "front_note": "a person who films with a camera",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈkæməɹəmæn"
+    },
+    {
+      "name": "canal",
+      "back": "Canal",
+      "front_note": "a river made by people",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "kəˈnɛl"
+    },
+    {
+      "name": "canberra",
+      "back": "Canberra",
+      "front_note": "________ is the capital of Australia",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈkæn.bər.ə"
+    },
+    {
+      "name": "cancer",
+      "back": "Cancer",
+      "front_note": "a star sign: 21 June – 22 July",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈkæn.sə"
+    },
+    {
+      "name": "candy_cane",
+      "back": "Candy cane",
+      "front_note": "a red and white Christmas sweet shaped like a hook",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈkændi · keɪn"
+    },
+    {
+      "name": "cannon",
+      "back": "Cannon",
+      "front_note": "a big old gun on wheels",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkæn.ən"
+    },
+    {
+      "name": "capricorn",
+      "back": "Capricorn",
+      "front_note": "a star sign: 22 December – 19 January",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈkæp.rɪ.kɔːn"
+    },
+    {
+      "name": "captain",
+      "back": "Captain",
+      "front_note": "the person in charge of a ship",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈkæp.tən"
+    },
+    {
+      "name": "car_hire",
+      "back": "Car hire",
+      "front_note": "paying to use a car for a few days",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈkɑː haɪə",
+      "region": "UK"
+    },
+    {
+      "name": "car_rental",
+      "back": "Car rental",
+      "front_note": "paying to use a car for a few days",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈkɑː ˌren.təl",
+      "region": "US"
+    },
+    {
+      "name": "carton",
+      "back": "Carton",
+      "front_note": "a box for milk or juice",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkɑːtn̩"
+    },
+    {
+      "name": "cartoons",
+      "back": "Cartoons",
+      "front_note": "funny drawn films on TV: children love watching ________",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "kɑːˈtuːnz"
+    },
+    {
+      "name": "cassette",
+      "back": "Cassette",
+      "front_note": "a small plastic box with tape for music",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "kæˈsɛt"
+    },
+    {
+      "name": "catapult",
+      "back": "Catapult",
+      "front_note": "an old machine that throws stones",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkætəpʌlt"
+    },
+    {
+      "name": "catfish",
+      "back": "Catfish",
+      "front_note": "a fish with whiskers",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈkætfɪʃ"
+    },
+    {
+      "name": "caviar",
+      "back": "Caviar",
+      "front_note": "fish eggs you can eat",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "kæviːɑː"
+    },
+    {
+      "name": "cavity",
+      "back": "Cavity",
+      "front_note": "a hole in a tooth",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈkʰævɪɾi"
+    },
+    {
+      "name": "cello",
+      "back": "Cello",
+      "front_note": "a big violin you play sitting",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈtʃɛləʊ"
+    },
+    {
+      "name": "cement",
+      "back": "Cement",
+      "front_note": "a grey powder for building",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "səˈmɛnt"
+    },
+    {
+      "name": "cement_mixer",
+      "back": "Cement mixer",
+      "front_note": "a truck with a turning drum for concrete",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "sɪˈmɛnt · ˈmɪksə"
+    },
+    {
+      "name": "chainsaw",
+      "back": "Chainsaw",
+      "front_note": "a machine with a chain for cutting trees",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtʃeɪnsɔː"
+    },
+    {
+      "name": "champagne",
+      "back": "Champagne",
+      "front_note": "a sparkling wine for parties",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ʃæmˈpeɪn"
+    },
+    {
+      "name": "checkers",
+      "back": "Checkers",
+      "front_note": "a board game with round pieces",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtʃɛkəz",
+      "region": "US"
+    },
+    {
+      "name": "cheer",
+      "back": "Cheer",
+      "front_note": "to shout with joy for someone, like fans at a match",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "t͡ʃɪə(ɹ)"
+    },
+    {
+      "name": "cheerleader",
+      "back": "Cheerleader",
+      "front_note": "a person who dances to support a team",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈtʃɪəliːdə"
+    },
+    {
+      "name": "cheesecake",
+      "back": "Cheesecake",
+      "front_note": "a cake made with cream cheese",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈtʃiːzkeɪk"
+    },
+    {
+      "name": "chisel",
+      "back": "Chisel",
+      "front_note": "a tool with a sharp end for cutting wood",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtʃɪzəl"
+    },
+    {
+      "name": "choir",
+      "back": "Choir",
+      "front_note": "a group of people who sing together",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "kwaɪə(ɹ)"
+    },
+    {
+      "name": "circle",
+      "back": "Circle",
+      "front_note": "a round flat shape",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈsɜɹkəl"
+    },
+    {
+      "name": "circus",
+      "back": "Circus",
+      "front_note": "a show with clowns and acrobats",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈsɜːkəs"
+    },
+    {
+      "name": "clamp",
+      "back": "Clamp",
+      "front_note": "a tool that holds things tightly together",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "klæmp"
+    },
+    {
+      "name": "clarinet",
+      "back": "Clarinet",
+      "front_note": "a black wind instrument",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˌklæɹɪˈnɛt"
+    },
+    {
+      "name": "classmate",
+      "back": "Classmate",
+      "front_note": "a person in the same class as you at school",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈklɑːs.meɪt"
+    },
+    {
+      "name": "cleaver",
+      "back": "Cleaver",
+      "front_note": "a big, heavy knife for cutting meat",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkliːvə"
+    },
+    {
+      "name": "click",
+      "back": "Click",
+      "front_note": "to press the mouse button",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "klɪk"
+    },
+    {
+      "name": "clover",
+      "back": "Clover",
+      "front_note": "a small plant with three leaves",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈkləʊ.və(ɹ)"
+    },
+    {
+      "name": "coal",
+      "back": "Coal",
+      "front_note": "a black rock that burns",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "kɔʊl"
+    },
+    {
+      "name": "cockpit",
+      "back": "Cockpit",
+      "front_note": "the place where the pilot sits",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈkɒkpɪt"
+    },
+    {
+      "name": "cocktail",
+      "back": "Cocktail",
+      "front_note": "a mixed drink in a glass",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkɒkteɪl"
+    },
+    {
+      "name": "coke",
+      "back": "Coke",
+      "front_note": "a sweet, dark, fizzy drink, often with ice",
+      "synonyms": [
+        "Cola"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "ipa": "kəʊk"
+    },
+    {
+      "name": "comedian",
+      "back": "Comedian",
+      "front_note": "a person who makes people laugh",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "kəˈmiːdi.ən"
+    },
+    {
+      "name": "conductor",
+      "back": "Conductor",
+      "front_note": "the person who leads an orchestra",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "kənˈdʌktə"
+    },
+    {
+      "name": "cone",
+      "back": "Cone",
+      "front_note": "a 3D shape like an ice cream cone",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "kəʊn"
+    },
+    {
+      "name": "confetti",
+      "back": "Confetti",
+      "front_note": "small pieces of coloured paper thrown at parties",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "kənˈfɛti"
+    },
+    {
+      "name": "constellation",
+      "back": "Constellation",
+      "front_note": "a group of stars that makes a shape",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˌkɒn.stəˈleɪ.ʃən"
+    },
+    {
+      "name": "convertible",
+      "back": "Convertible",
+      "front_note": "a car with a roof that opens",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "kənˈvəːtɪbəl"
+    },
+    {
+      "name": "cooler",
+      "back": "Cooler",
+      "front_note": "a box that keeps food cold",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkuːl.ə(ɹ)",
+      "region": "US"
+    },
+    {
+      "name": "copenhagen",
+      "back": "Copenhagen",
+      "front_note": "________ is the capital of Denmark",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˌkəʊ.pənˈheɪ.ɡən"
+    },
+    {
+      "name": "countryside",
+      "back": "Countryside",
+      "front_note": "the land with fields and farms, outside towns and cities",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈkʌn.tɹiˌsaɪd"
+    },
+    {
+      "name": "crate",
+      "back": "Crate",
+      "front_note": "a wooden box",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "kɹeɪt"
+    },
+    {
+      "name": "credit_card",
+      "back": "Credit card",
+      "front_note": "a plastic card for paying",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkred.ɪt kɑːd"
+    },
+    {
+      "name": "crossbow",
+      "back": "Crossbow",
+      "front_note": "an old weapon that shoots short arrows",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkɹɒsbəʊ"
+    },
+    {
+      "name": "crossword",
+      "back": "Crossword",
+      "front_note": "a word puzzle",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkɹɒswɜːd"
+    },
+    {
+      "name": "crouch",
+      "back": "Crouch",
+      "front_note": "to bend your knees low to the ground",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "kɹaʊt͡ʃ"
+    },
+    {
+      "name": "cruise_ship",
+      "back": "Cruise ship",
+      "front_note": "a big ship for holidays",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "kɹuːz · ʃɪp"
+    },
+    {
+      "name": "cub",
+      "back": "Cub",
+      "front_note": "a baby lion or bear",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "kʌb"
+    },
+    {
+      "name": "cuboid",
+      "back": "Cuboid",
+      "front_note": "a 3D box shape",
+      "synonyms": [
+        "Rectangular prism"
+      ],
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈkjuːbɔɪd"
+    },
+    {
+      "name": "cuckoo_clock",
+      "back": "Cuckoo clock",
+      "front_note": "a clock with a little bird that comes out",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈkʊkuː · klɒk"
+    },
+    {
+      "name": "curry",
+      "back": "Curry",
+      "front_note": "a spicy dish from India",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈkʌ.ɹi"
+    },
+    {
+      "name": "cylinder",
+      "back": "Cylinder",
+      "front_note": "a 3D shape like a can",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈsɪlɪndə(ɹ)"
+    },
+    {
+      "name": "decagon",
+      "back": "Decagon",
+      "front_note": "a shape with ten sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈdɛ.kə.ɡən"
+    },
+    {
+      "name": "departure",
+      "back": "Departure",
+      "front_note": "when you leave a place (the opposite of arrival)",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "dɪˈpɑː.tʃə"
+    },
+    {
+      "name": "dew",
+      "back": "Dew",
+      "front_note": "small drops of water on the grass early in the morning",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "djuː"
+    },
+    {
+      "name": "diaper",
+      "back": "Diaper",
+      "front_note": "what a baby wears instead of underwear",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdaɪ(ə)pə",
+      "region": "US"
+    },
+    {
+      "name": "different",
+      "back": "Different",
+      "front_note": "not the same: these two are ________",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈdɪf.(ə)ɹ.ənt"
+    },
+    {
+      "name": "dip",
+      "back": "Dip",
+      "front_note": "to put food into a sauce for a moment before you eat it",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "dɪp"
+    },
+    {
+      "name": "diploma",
+      "back": "Diploma",
+      "front_note": "a paper you get when you finish school",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "dɪˈpləʊmə"
+    },
+    {
+      "name": "dodecagon",
+      "back": "Dodecagon",
+      "front_note": "a shape with twelve sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "dəʊˈdɛkəɡɒn"
+    },
+    {
+      "name": "dodecahedron",
+      "back": "Dodecahedron",
+      "front_note": "a 3D shape with twelve pentagons",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˌdəʊdɛkəˈhiːdɹən"
+    },
+    {
+      "name": "dome",
+      "back": "Dome",
+      "front_note": "a round roof",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "dəʊm"
+    },
+    {
+      "name": "doorstep",
+      "back": "Doorstep",
+      "front_note": "the step in front of the door of a house",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈdɔːstɛp"
+    },
+    {
+      "name": "dozen",
+      "back": "Dozen",
+      "front_note": "twelve of something: a ________ eggs",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdʌzən"
+    },
+    {
+      "name": "drag",
+      "back": "Drag",
+      "front_note": "to pull something heavy along the ground behind you",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "dɹæɡ"
+    },
+    {
+      "name": "dragon_fruit",
+      "back": "Dragon fruit",
+      "front_note": "a pink fruit with white inside and black seeds",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈdɹæɡən · fɹuːt"
+    },
+    {
+      "name": "draughts",
+      "back": "Draughts",
+      "front_note": "a board game with round pieces",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "drɑːfts",
+      "region": "UK"
+    },
+    {
+      "name": "dresser",
+      "back": "Dresser",
+      "front_note": "a piece of furniture with drawers",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈdɹɛsə"
+    },
+    {
+      "name": "dribble",
+      "back": "Dribble",
+      "front_note": "to move the ball with small kicks or bounces (the action, not the player)",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "dɹɪ.bl̩"
+    },
+    {
+      "name": "drip",
+      "back": "Drip",
+      "front_note": "when water falls drop by drop",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "dɹɪp"
+    },
+    {
+      "name": "driving_licence",
+      "back": "Driving licence",
+      "front_note": "the card that says you can drive",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈdraɪ.vɪŋ ˌlaɪ.səns",
+      "region": "UK"
+    },
+    {
+      "name": "dublin",
+      "back": "Dublin",
+      "front_note": "________ is the capital of Ireland",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈdʌb.lɪn"
+    },
+    {
+      "name": "dune",
+      "back": "Dune",
+      "front_note": "a hill of sand",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "djuːn"
+    },
+    {
+      "name": "dwarf",
+      "back": "Dwarf",
+      "front_note": "a small man in fairy tales",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "dwɔːf"
+    },
+    {
+      "name": "elf",
+      "back": "Elf",
+      "front_note": "a small magic person with pointed ears",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ɛlf"
+    },
+    {
+      "name": "emerald",
+      "back": "Emerald",
+      "front_note": "a green precious stone",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈɛm(ə)ɹəld"
+    },
+    {
+      "name": "entrance",
+      "back": "Entrance",
+      "front_note": "the door you use to go in",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɛn.tɹəns"
+    },
+    {
+      "name": "exhibition",
+      "back": "Exhibition",
+      "front_note": "a show of paintings or objects for people to see",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˌek.sɪˈbɪʃ.ən"
+    },
+    {
+      "name": "fabric",
+      "back": "Fabric",
+      "front_note": "cloth used to make clothes",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈfæb.ɹɪk"
+    },
+    {
+      "name": "faint",
+      "back": "Faint",
+      "front_note": "to fall down and lose consciousness",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "feɪnt"
+    },
+    {
+      "name": "false",
+      "back": "False",
+      "front_note": "the opposite of true",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "fɔːls"
+    },
+    {
+      "name": "far",
+      "back": "Far",
+      "front_note": "a long way away (the opposite of near)",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "fɑː"
+    },
+    {
+      "name": "feast",
+      "back": "Feast",
+      "front_note": "a big special meal with lots of food for many people",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "fiːst"
+    },
+    {
+      "name": "ferry",
+      "back": "Ferry",
+      "front_note": "a big boat that carries people and cars across the water",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈfɛɹi"
+    },
+    {
+      "name": "fetch",
+      "back": "Fetch",
+      "front_note": "to go and bring something back",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "fɛtʃ"
+    },
+    {
+      "name": "fill",
+      "back": "Fill",
+      "front_note": "to make something full: ________ the bucket with sand",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "fɪl"
+    },
+    {
+      "name": "fingerprint",
+      "back": "Fingerprint",
+      "front_note": "the mark of your finger",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈfɪŋɡəpɹɪnt"
+    },
+    {
+      "name": "first_aid_kit",
+      "back": "First aid kit",
+      "front_note": "a box with things for small injuries",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "fɜːst · eɪd · kɪt"
+    },
+    {
+      "name": "first_name",
+      "back": "First name",
+      "front_note": "your name, not your family name",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈfɜːst neɪm"
+    },
+    {
+      "name": "fist",
+      "back": "Fist",
+      "front_note": "a closed hand",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "fɪst"
+    },
+    {
+      "name": "flask",
+      "back": "Flask",
+      "front_note": "a glass bottle used in a chemistry lab",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "flæsk"
+    },
+    {
+      "name": "flea",
+      "back": "Flea",
+      "front_note": "a tiny jumping insect",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "fliː"
+    },
+    {
+      "name": "flip",
+      "back": "Flip",
+      "front_note": "to turn something over quickly in the air, like a pancake",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "flɪp"
+    },
+    {
+      "name": "flock",
+      "back": "Flock",
+      "front_note": "a group of birds or sheep",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "flɒk"
+    },
+    {
+      "name": "fluffy",
+      "back": "Fluffy",
+      "front_note": "soft and light, like a cloud or a kitten's fur",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "flʌfi"
+    },
+    {
+      "name": "foam",
+      "back": "Foam",
+      "front_note": "a mass of small bubbles",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "fəʊm"
+    },
+    {
+      "name": "fortune_cookie",
+      "back": "Fortune cookie",
+      "front_note": "a crisp biscuit with a message inside",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈfɔːtʃuːn · ˈkuːki"
+    },
+    {
+      "name": "fossil",
+      "back": "Fossil",
+      "front_note": "the shape of an old animal in a rock",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈfɒsəl"
+    },
+    {
+      "name": "freezer",
+      "back": "Freezer",
+      "front_note": "a very cold box for frozen food",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "fɹiːzə"
+    },
+    {
+      "name": "fresh",
+      "back": "Fresh",
+      "front_note": "just made or picked, not old: ________ bread",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "fɹɛʃ"
+    },
+    {
+      "name": "frosting",
+      "back": "Frosting",
+      "front_note": "the sweet cream on top of a cake",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈfɹɒst.ɪŋ"
+    },
+    {
+      "name": "fudge",
+      "back": "Fudge",
+      "front_note": "a soft brown sweet made with sugar, butter and milk",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "fʌdʒ"
+    },
+    {
+      "name": "funny",
+      "back": "Funny",
+      "front_note": "it makes you laugh: a ________ clown",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈfʊnɪ"
+    },
+    {
+      "name": "gallop",
+      "back": "Gallop",
+      "front_note": "to run very fast, like a horse",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈɡæləp"
+    },
+    {
+      "name": "gear",
+      "back": "Gear",
+      "front_note": "a wheel with teeth in a machine",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ɡɪə(ɹ)"
+    },
+    {
+      "name": "gemini",
+      "back": "Gemini",
+      "front_note": "a star sign: 21 May – 20 June",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈdʒem.ɪ.naɪ"
+    },
+    {
+      "name": "generator",
+      "back": "Generator",
+      "front_note": "a machine that makes electricity with an engine",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdʒɛnəɹeɪtə"
+    },
+    {
+      "name": "genius",
+      "back": "Genius",
+      "front_note": "a very, very clever person, like Einstein",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈdʒiː.ni.əs"
+    },
+    {
+      "name": "gingerbread",
+      "back": "Gingerbread",
+      "front_note": "a sweet ginger biscuit, often shaped like a little man",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈdʒɪndʒəbɹɛd"
+    },
+    {
+      "name": "gladiator",
+      "back": "Gladiator",
+      "front_note": "a fighter in ancient Rome",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈɡlædieɪtə"
+    },
+    {
+      "name": "glow",
+      "back": "Glow",
+      "front_note": "to give a soft light in the dark, like fireflies",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ɡləʊ"
+    },
+    {
+      "name": "gnome",
+      "back": "Gnome",
+      "front_note": "a little old man with a pointed hat, in gardens",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "nəʊm"
+    },
+    {
+      "name": "go_kart",
+      "back": "Go-kart",
+      "front_note": "a small racing car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈɡəʊkɑːt"
+    },
+    {
+      "name": "goblin",
+      "back": "Goblin",
+      "front_note": "a small, ugly creature in fairy tales",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈɡɒb.lɪn"
+    },
+    {
+      "name": "goldfish",
+      "back": "Goldfish",
+      "front_note": "a small orange fish that people keep in a bowl",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈɡəʊldfɪʃ"
+    },
+    {
+      "name": "gong",
+      "back": "Gong",
+      "front_note": "a big metal plate you hit to make a loud sound",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ɡɒŋ"
+    },
+    {
+      "name": "granddaughter",
+      "back": "Granddaughter",
+      "front_note": "the daughter of your son or daughter",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈɡɹændɔːtə"
+    },
+    {
+      "name": "grandson",
+      "back": "Grandson",
+      "front_note": "the son of your son or daughter",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈɡɹæn(d)sʌn"
+    },
+    {
+      "name": "gravel",
+      "back": "Gravel",
+      "front_note": "small stones on a path",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈɡɹævəl"
+    },
+    {
+      "name": "greece",
+      "back": "Greece",
+      "nationality": "Greek",
+      "languages": [
+        "Greek"
+      ],
+      "categories": [
+        "Nationality"
+      ],
+      "ipa": "ɡriːs"
+    },
+    {
+      "name": "griffin",
+      "back": "Griffin",
+      "front_note": "half eagle and half lion in old stories",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈɡɹɪfɪn"
+    },
+    {
+      "name": "groom",
+      "back": "Groom",
+      "front_note": "the man who is getting married",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ɡɹuːm"
+    },
+    {
+      "name": "gutter",
+      "back": "Gutter",
+      "front_note": "a channel on a roof for rain water",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɡʌt.ə"
+    },
+    {
+      "name": "hallway",
+      "back": "Hallway",
+      "front_note": "a long passage inside a building",
+      "synonyms": [
+        "Corridor"
+      ],
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈhɔːlweɪ"
+    },
+    {
+      "name": "handcuffs",
+      "back": "Handcuffs",
+      "front_note": "metal rings for the hands of a prisoner",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhændkʌfs"
+    },
+    {
+      "name": "handkerchief",
+      "back": "Handkerchief",
+      "front_note": "a small cloth to blow your nose",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhæŋkətʃiːf"
+    },
+    {
+      "name": "handwriting",
+      "back": "Handwriting",
+      "front_note": "the way a person writes by hand",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhændɹaɪtɪŋ"
+    },
+    {
+      "name": "hang_glider",
+      "back": "Hang glider",
+      "front_note": "a big wing you fly with, without an engine",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "hæŋ · ˈɡlaɪdə"
+    },
+    {
+      "name": "harvest",
+      "back": "Harvest",
+      "front_note": "picking the crops in the fields",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈhaːvəst"
+    },
+    {
+      "name": "hatch",
+      "back": "Hatch",
+      "front_note": "when a baby bird comes out of the egg",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "hætʃ"
+    },
+    {
+      "name": "hay",
+      "back": "Hay",
+      "front_note": "dry grass for animals",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "heɪ"
+    },
+    {
+      "name": "hearing_aid",
+      "back": "Hearing aid",
+      "front_note": "a small device that helps you hear",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈhɪəɹɪŋ · eɪd"
+    },
+    {
+      "name": "heptagon",
+      "back": "Heptagon",
+      "front_note": "a shape with seven sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈhɛptəɡən"
+    },
+    {
+      "name": "herbs",
+      "back": "Herbs",
+      "front_note": "plants to give taste to food",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "hɜːbz"
+    },
+    {
+      "name": "herd",
+      "back": "Herd",
+      "front_note": "a big group of animals like cows",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "hɜːd"
+    },
+    {
+      "name": "hexagon",
+      "back": "Hexagon",
+      "front_note": "a shape with six sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈhɛk.sə.ɡən"
+    },
+    {
+      "name": "hoe",
+      "back": "Hoe",
+      "front_note": "a garden tool for breaking up soil",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "həʊ"
+    },
+    {
+      "name": "hole_punch",
+      "back": "Hole punch",
+      "front_note": "a tool that makes holes in paper",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "həʊl · pʌntʃ"
+    },
+    {
+      "name": "hollow",
+      "back": "Hollow",
+      "front_note": "empty inside: a ________ tree",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈhɒl.əʊ"
+    },
+    {
+      "name": "holly",
+      "back": "Holly",
+      "front_note": "a plant with red berries for Christmas",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈhɒli"
+    },
+    {
+      "name": "honk",
+      "back": "Honk",
+      "front_note": "to make the car horn sound",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "hɒŋk"
+    },
+    {
+      "name": "hoop",
+      "back": "Hoop",
+      "front_note": "a big ring",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "huːp"
+    },
+    {
+      "name": "horizon",
+      "back": "Horizon",
+      "front_note": "the line far away where the sky meets the sea or the land",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "həˈɹaɪzən"
+    },
+    {
+      "name": "horoscope",
+      "back": "Horoscope",
+      "front_note": "what the stars say about your future",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈhɒr.ə.skəʊp"
+    },
+    {
+      "name": "horseshoe",
+      "back": "Horseshoe",
+      "front_note": "a metal shoe for a horse",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhɔːs.ʃuː"
+    },
+    {
+      "name": "hump",
+      "back": "Hump",
+      "front_note": "the round part on a camel's back",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "hʌmp"
+    },
+    {
+      "name": "hurdle",
+      "back": "Hurdle",
+      "front_note": "a small fence that runners jump over",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈhɜːdəl"
+    },
+    {
+      "name": "hurry",
+      "back": "Hurry",
+      "front_note": "to move or do something very fast because you are late",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈhʌ.ɹi"
+    },
+    {
+      "name": "icosahedron",
+      "back": "Icosahedron",
+      "front_note": "a 3D shape with twenty triangles",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˌaɪkɒsəˈhiːdɹən"
+    },
+    {
+      "name": "ink",
+      "back": "Ink",
+      "front_note": "the coloured liquid inside a pen",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ɪŋk"
+    },
+    {
+      "name": "interview",
+      "back": "Interview",
+      "front_note": "a meeting where someone asks you questions to give you a job",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈɪn.tə.vjuː"
+    },
+    {
+      "name": "invisible",
+      "back": "Invisible",
+      "front_note": "you cannot see it",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ɪnˈvɪzəb(ə)l"
+    },
+    {
+      "name": "ireland",
+      "back": "Ireland",
+      "nationality": "Irish",
+      "languages": [
+        "English",
+        "Irish"
+      ],
+      "categories": [
+        "Nationality"
+      ],
+      "ipa": "ˈaɪə.lənd"
+    },
+    {
+      "name": "jack_in_the_box",
+      "back": "Jack-in-the-box",
+      "front_note": "a toy box with a figure that jumps out",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdʒæk ɪn ðə bɒks"
+    },
+    {
+      "name": "jasmine",
+      "back": "Jasmine",
+      "front_note": "a white flower with a sweet smell",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈdʒæzmɪn"
+    },
+    {
+      "name": "jet_ski",
+      "back": "Jet ski",
+      "front_note": "a small, fast water vehicle",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈdʒɛt · skiː"
+    },
+    {
+      "name": "jewelry",
+      "back": "Jewelry",
+      "front_note": "rings, necklaces and bracelets",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdʒuːəlɹi",
+      "region": "US"
+    },
+    {
+      "name": "juicy",
+      "back": "Juicy",
+      "front_note": "full of juice: a ________ orange",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈdʒusi"
+    },
+    {
+      "name": "jukebox",
+      "back": "Jukebox",
+      "front_note": "a machine that plays songs for a coin",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈdʒuːkbɒks"
+    },
+    {
+      "name": "jupiter",
+      "back": "Jupiter",
+      "front_note": "the biggest planet",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈdʒuː.pɪ.tə"
+    },
+    {
+      "name": "jury",
+      "back": "Jury",
+      "front_note": "the group of people who decide in a court",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈdʒʊə.ri"
+    },
+    {
+      "name": "karaoke",
+      "back": "Karaoke",
+      "front_note": "singing songs with music and the words on a screen",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈkæ.ɹiˌəʊ.ki"
+    },
+    {
+      "name": "kimono",
+      "back": "Kimono",
+      "front_note": "a long traditional Japanese robe with wide sleeves",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "kɪˈməʊnəʊ"
+    },
+    {
+      "name": "king",
+      "back": "King",
+      "front_note": "the man who rules a country",
+      "categories": [
+        "People"
+      ],
+      "ipa": "kɪŋ"
+    },
+    {
+      "name": "knob",
+      "back": "Knob",
+      "front_note": "a round handle",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "nɒb"
+    },
+    {
+      "name": "knot",
+      "back": "Knot",
+      "front_note": "a tied piece of rope",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "nɒt"
+    },
+    {
+      "name": "lace",
+      "back": "Lace",
+      "front_note": "a fabric with holes in a pattern",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "leɪs"
+    },
+    {
+      "name": "lagoon",
+      "back": "Lagoon",
+      "front_note": "a lake of sea water near the coast",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ləˈɡuːn"
+    },
+    {
+      "name": "lap",
+      "back": "Lap",
+      "front_note": "the top of your legs when you sit: a cat on her ________",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "læp"
+    },
+    {
+      "name": "laundry",
+      "back": "Laundry",
+      "front_note": "clothes to be washed",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈlɔːndɹi"
+    },
+    {
+      "name": "lava",
+      "back": "Lava",
+      "front_note": "hot liquid rock from a volcano",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈlævə"
+    },
+    {
+      "name": "lava_lamp",
+      "back": "Lava lamp",
+      "front_note": "a lamp with coloured blobs that move up and down inside",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈlævə · læmp"
+    },
+    {
+      "name": "leash",
+      "back": "Leash",
+      "front_note": "a strap to walk a dog",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "liːʃ"
+    },
+    {
+      "name": "leather",
+      "back": "Leather",
+      "front_note": "material made from animal skin: a ________ jacket",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈlɛðə"
+    },
+    {
+      "name": "lens",
+      "back": "Lens",
+      "front_note": "the glass of a camera or of glasses",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "lɛnz"
+    },
+    {
+      "name": "libra",
+      "back": "Libra",
+      "front_note": "a star sign: 23 September – 22 October",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈliː.brə"
+    },
+    {
+      "name": "lice",
+      "back": "Lice",
+      "front_note": "tiny insects that live in hair",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "laɪs"
+    },
+    {
+      "name": "life_jacket",
+      "back": "Life jacket",
+      "front_note": "a vest that keeps you floating",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "laɪf · ˈdʒækɪt"
+    },
+    {
+      "name": "lifeboat",
+      "back": "Lifeboat",
+      "front_note": "a boat to save people at sea",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈlaɪfˌbəʊt"
+    },
+    {
+      "name": "lighter",
+      "back": "Lighter",
+      "front_note": "a small tool to make a flame",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈlaɪtə"
+    },
+    {
+      "name": "lily",
+      "back": "Lily",
+      "front_note": "a big flower with long petals",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈlɪli"
+    },
+    {
+      "name": "limousine",
+      "back": "Limousine",
+      "front_note": "a very long elegant car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˌlɪməˈziːn"
+    },
+    {
+      "name": "liquid",
+      "back": "Liquid",
+      "front_note": "like water, not solid: milk is a ________",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈlɪkwɪd"
+    },
+    {
+      "name": "lisbon",
+      "back": "Lisbon",
+      "front_note": "________ is the capital of Portugal",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈlɪz.bən"
+    },
+    {
+      "name": "locker",
+      "back": "Locker",
+      "front_note": "a small cupboard with a lock, at school or at the gym",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈlɒkə"
+    },
+    {
+      "name": "london",
+      "back": "London",
+      "front_note": "________ is the capital of the UK",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈlʌn.dən"
+    },
+    {
+      "name": "lonely",
+      "back": "Lonely",
+      "front_note": "sad because you are alone and have no friends with you",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈləʊnli"
+    },
+    {
+      "name": "lotion",
+      "back": "Lotion",
+      "front_note": "a cream you put on your skin",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈləʊʃən"
+    },
+    {
+      "name": "lottery",
+      "back": "Lottery",
+      "front_note": "a game where you can win money with a ticket",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈlɒtəɹi"
+    },
+    {
+      "name": "lotus",
+      "back": "Lotus",
+      "front_note": "a flower that grows on water",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈləʊtəs"
+    },
+    {
+      "name": "lynx",
+      "back": "Lynx",
+      "front_note": "a wild cat with short tail and pointed ears",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "lɪŋks"
+    },
+    {
+      "name": "madrid",
+      "back": "Madrid",
+      "front_note": "________ is the capital of Spain",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "məˈdrɪd"
+    },
+    {
+      "name": "maid",
+      "back": "Maid",
+      "front_note": "a woman who cleans a house or hotel",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "meɪd"
+    },
+    {
+      "name": "mall",
+      "back": "Mall",
+      "front_note": "a big building full of shops",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "mɔːl"
+    },
+    {
+      "name": "mannequin",
+      "back": "Mannequin",
+      "front_note": "a model of a person in a shop window",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈmænəˌkɪn"
+    },
+    {
+      "name": "mansion",
+      "back": "Mansion",
+      "front_note": "a very big and rich house",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈmæn(t)ʃən"
+    },
+    {
+      "name": "mantis",
+      "back": "Mantis",
+      "front_note": "a green insect that holds its front legs together",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈmæntɪs"
+    },
+    {
+      "name": "maple",
+      "back": "Maple",
+      "front_note": "a tree with leaves like a hand",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈmeɪpl̩"
+    },
+    {
+      "name": "mars",
+      "back": "Mars",
+      "front_note": "the red planet, the fourth from the Sun",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "mɑːz"
+    },
+    {
+      "name": "marshmallow",
+      "back": "Marshmallow",
+      "front_note": "a soft white sweet you can toast",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˌmɑːʃˈmæləʊ"
+    },
+    {
+      "name": "mascot",
+      "back": "Mascot",
+      "front_note": "a person in an animal costume who brings luck to a team",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈmæs.kɒt"
+    },
+    {
+      "name": "massage",
+      "back": "Massage",
+      "front_note": "rubbing the body to relax the muscles",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈmæsɑːʒ"
+    },
+    {
+      "name": "mat",
+      "back": "Mat",
+      "front_note": "a small rug at the door",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "mæt"
+    },
+    {
+      "name": "match",
+      "back": "Match",
+      "front_note": "a small stick to light a fire",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "mæt͡ʃ"
+    },
+    {
+      "name": "maze",
+      "back": "Maze",
+      "front_note": "a puzzle of paths",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈmeɪz"
+    },
+    {
+      "name": "meow",
+      "back": "Meow",
+      "front_note": "the sound of a cat",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "miˈaʊ̯"
+    },
+    {
+      "name": "mercury",
+      "back": "Mercury",
+      "front_note": "the planet nearest to the Sun",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈmɜː.kjə.ri"
+    },
+    {
+      "name": "meteor",
+      "back": "Meteor",
+      "front_note": "a rock from space that burns in the sky",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈmiːtɪɔː"
+    },
+    {
+      "name": "mexico_city",
+      "back": "Mexico City",
+      "front_note": "________ is the capital of Mexico",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈmek.sɪ.kəʊ ˈsɪt.i"
+    },
+    {
+      "name": "mile",
+      "back": "Mile",
+      "front_note": "about 1.6 kilometres",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "maɪl"
+    },
+    {
+      "name": "mint",
+      "back": "Mint",
+      "front_note": "a plant with a fresh taste",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "mɪnt"
+    },
+    {
+      "name": "monk",
+      "back": "Monk",
+      "front_note": "a religious man who lives in a monastery",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "mʌŋk"
+    },
+    {
+      "name": "monument",
+      "back": "Monument",
+      "front_note": "a big statue or building to remember a famous person or event",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈmɒn.jə.mənt"
+    },
+    {
+      "name": "mortar",
+      "back": "Mortar",
+      "front_note": "a bowl for crushing herbs and spices with a stick",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈmɔːtə"
+    },
+    {
+      "name": "mousse",
+      "back": "Mousse",
+      "front_note": "a soft and light dessert",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "muːs"
+    },
+    {
+      "name": "muddy",
+      "back": "Muddy",
+      "front_note": "covered with mud",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈmʌdi"
+    },
+    {
+      "name": "mummy",
+      "back": "Mummy",
+      "front_note": "a dead body wrapped in cloth",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈmʌmi"
+    },
+    {
+      "name": "nail_polish",
+      "back": "Nail polish",
+      "front_note": "colour you paint on your nails",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "neɪl · ˈpɒlɪʃ"
+    },
+    {
+      "name": "nanny",
+      "back": "Nanny",
+      "front_note": "a person who looks after children",
+      "synonyms": [
+        "Babysitter"
+      ],
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈnæni"
+    },
+    {
+      "name": "naughty",
+      "back": "Naughty",
+      "front_note": "behaving badly: a ________ boy",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈnɔːti"
+    },
+    {
+      "name": "nephew",
+      "back": "Nephew",
+      "front_note": "the son of your brother or sister",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈnɛf.ju"
+    },
+    {
+      "name": "neptune",
+      "back": "Neptune",
+      "front_note": "the planet farthest from the Sun",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈnep.tʃuːn"
+    },
+    {
+      "name": "niece",
+      "back": "Niece",
+      "front_note": "the daughter of your brother or sister",
+      "categories": [
+        "People"
+      ],
+      "ipa": "niːs"
+    },
+    {
+      "name": "ninja",
+      "back": "Ninja",
+      "front_note": "a Japanese fighter dressed in black",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈnɪndʒə"
+    },
+    {
+      "name": "nod",
+      "back": "Nod",
+      "front_note": "to move your head up and down to say yes",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "nɔd"
+    },
+    {
+      "name": "nonagon",
+      "back": "Nonagon",
+      "front_note": "a shape with nine sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈnɒnəɡɒn"
+    },
+    {
+      "name": "nun",
+      "back": "Nun",
+      "front_note": "a religious woman who lives in a convent",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "nʌn"
+    },
+    {
+      "name": "oasis",
+      "back": "Oasis",
+      "front_note": "water and palm trees in the middle of a desert",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "əʊˈeɪsɪs"
+    },
+    {
+      "name": "oats",
+      "back": "Oats",
+      "front_note": "grain for breakfast",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈəʊts"
+    },
+    {
+      "name": "octagon",
+      "back": "Octagon",
+      "front_note": "a shape with eight sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈɒktəɡ(ə)n"
+    },
+    {
+      "name": "octahedron",
+      "back": "Octahedron",
+      "front_note": "a 3D shape with eight triangles",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˌɒktəˈhiːdɹən"
+    },
+    {
+      "name": "opera",
+      "back": "Opera",
+      "front_note": "a play where all the words are sung",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈɒp.əɹ.ə"
+    },
+    {
+      "name": "orchestra",
+      "back": "Orchestra",
+      "front_note": "a big group of musicians",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈɔːkəstɹə"
+    },
+    {
+      "name": "orchid",
+      "back": "Orchid",
+      "front_note": "an exotic flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈɔː.kɪd"
+    },
+    {
+      "name": "order",
+      "back": "Order",
+      "front_note": "to ask a waiter for food or drinks in a restaurant",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈɔː.də"
+    },
+    {
+      "name": "oslo",
+      "back": "Oslo",
+      "front_note": "________ is the capital of Norway",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɒz.ləʊ"
+    },
+    {
+      "name": "ottawa",
+      "back": "Ottawa",
+      "front_note": "________ is the capital of Canada",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɒt.ə.wə"
+    },
+    {
+      "name": "oven_mitt",
+      "back": "Oven mitt",
+      "front_note": "a thick glove for holding hot pans",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈʌvən · mɪt"
+    },
+    {
+      "name": "overalls",
+      "back": "Overalls",
+      "front_note": "trousers with a top piece and straps",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈəʊvəɹɔːlz"
+    },
+    {
+      "name": "paint_roller",
+      "back": "Paint roller",
+      "front_note": "a tool that rolls paint onto walls",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "peɪnt · ˈɹəʊlə"
+    },
+    {
+      "name": "parallelogram",
+      "back": "Parallelogram",
+      "front_note": "a shape with two pairs of parallel sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˌpæ.ɹə.ˈlɛl.ə.ˌɡɹæm"
+    },
+    {
+      "name": "paris",
+      "back": "Paris",
+      "front_note": "________ is the capital of France",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈpær.ɪs"
+    },
+    {
+      "name": "parsley",
+      "back": "Parsley",
+      "front_note": "a green herb for cooking",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈpɑː(ɹ)sli"
+    },
+    {
+      "name": "passenger",
+      "back": "Passenger",
+      "front_note": "a person who travels in a car, bus or plane but does not drive",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈpæsənd͡ʒə"
+    },
+    {
+      "name": "pastry",
+      "back": "Pastry",
+      "front_note": "a small sweet cake",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈpeɪstɹi"
+    },
+    {
+      "name": "path",
+      "back": "Path",
+      "front_note": "a narrow way for walking in a park or in the fields",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "pʰäːθ"
+    },
+    {
+      "name": "peck",
+      "back": "Peck",
+      "front_note": "when a bird hits with its beak",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "pɛk"
+    },
+    {
+      "name": "peek",
+      "back": "Peek",
+      "front_note": "to look quickly and secretly",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "piːk"
+    },
+    {
+      "name": "pentagon",
+      "back": "Pentagon",
+      "front_note": "a shape with five sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈpɛntəɡən"
+    },
+    {
+      "name": "pepper_mill",
+      "back": "Pepper mill",
+      "front_note": "you turn it to grind pepper on your food",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpɛpə · mɪl"
+    },
+    {
+      "name": "pet",
+      "back": "Pet",
+      "front_note": "an animal that lives in your home, like a dog or a cat",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "pɛt"
+    },
+    {
+      "name": "petal",
+      "back": "Petal",
+      "front_note": "one of the coloured parts of a flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈpɛtl̩"
+    },
+    {
+      "name": "pharaoh",
+      "back": "Pharaoh",
+      "front_note": "a king of ancient Egypt",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈfɛəɹəʊ"
+    },
+    {
+      "name": "pheasant",
+      "back": "Pheasant",
+      "front_note": "a bird with a long tail",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈfɛzənt"
+    },
+    {
+      "name": "phoenix",
+      "back": "Phoenix",
+      "front_note": "a magic bird that is born again from fire",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈfiːnɪks"
+    },
+    {
+      "name": "pianist",
+      "back": "Pianist",
+      "front_note": "a person who plays the piano",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "piˈænɪst"
+    },
+    {
+      "name": "pickle",
+      "back": "Pickle",
+      "front_note": "a cucumber kept in vinegar",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈpɪkl̩"
+    },
+    {
+      "name": "pier",
+      "back": "Pier",
+      "front_note": "a platform that goes into the sea",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "pɪə"
+    },
+    {
+      "name": "pisces",
+      "back": "Pisces",
+      "front_note": "a star sign: 19 February – 20 March",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈpaɪ.siːz"
+    },
+    {
+      "name": "plank",
+      "back": "Plank",
+      "front_note": "a long flat piece of wood",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "plæŋk"
+    },
+    {
+      "name": "platform",
+      "back": "Platform",
+      "front_note": "the place where you wait for a train",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈplætfɔːm"
+    },
+    {
+      "name": "plough",
+      "back": "Plough",
+      "front_note": "a farm tool that turns over the soil",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "plaʊ"
+    },
+    {
+      "name": "podium",
+      "back": "Podium",
+      "front_note": "the place for the winners",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈpəʊ.dɪi.ʌm"
+    },
+    {
+      "name": "polo",
+      "back": "Polo",
+      "front_note": "a shirt with a collar and buttons",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈpəʊləʊ"
+    },
+    {
+      "name": "poodle",
+      "back": "Poodle",
+      "front_note": "a dog with curly fur",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈpuː.dəl"
+    },
+    {
+      "name": "portrait",
+      "back": "Portrait",
+      "front_note": "a painting of a person",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈpɔːtɹeɪt"
+    },
+    {
+      "name": "postcode",
+      "back": "Postcode",
+      "front_note": "letters and numbers in an address for the post",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈpəʊst.kəʊd",
+      "region": "UK"
+    },
+    {
+      "name": "poster",
+      "back": "Poster",
+      "front_note": "a big printed picture you put on a wall",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈpəʊstə"
+    },
+    {
+      "name": "potion",
+      "back": "Potion",
+      "front_note": "a magic drink made by a witch",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "pəʊ.ʃən"
+    },
+    {
+      "name": "potter",
+      "back": "Potter",
+      "front_note": "a person who makes pots from clay (the person)",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈpɒtə"
+    },
+    {
+      "name": "pottery",
+      "back": "Pottery",
+      "front_note": "making pots and plates from clay (the activity)",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈpɒtəɹi"
+    },
+    {
+      "name": "potty",
+      "back": "Potty",
+      "front_note": "a small toilet for young children",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈpɒti"
+    },
+    {
+      "name": "prism",
+      "back": "Prism",
+      "front_note": "a 3D shape with two triangles",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈpɹɪzəm"
+    },
+    {
+      "name": "propeller",
+      "back": "Propeller",
+      "front_note": "the blades that turn on a plane",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "pɹəˈpɛlə"
+    },
+    {
+      "name": "pump",
+      "back": "Pump",
+      "front_note": "a tool to put air in a tyre",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "pʌmp"
+    },
+    {
+      "name": "quail",
+      "back": "Quail",
+      "front_note": "a small, round bird that lives on the ground",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "kweɪl"
+    },
+    {
+      "name": "quill",
+      "back": "Quill",
+      "front_note": "an old pen made from a feather",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "kwɪl"
+    },
+    {
+      "name": "railway",
+      "back": "Railway",
+      "front_note": "the tracks for trains",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈɹeɪlˌweɪ",
+      "region": "UK"
+    },
+    {
+      "name": "raise",
+      "back": "Raise",
+      "front_note": "to lift something up: ________ your hand",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ɹeɪz"
+    },
+    {
+      "name": "ramp",
+      "back": "Ramp",
+      "front_note": "a slope instead of steps",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ɹæmp"
+    },
+    {
+      "name": "rash",
+      "back": "Rash",
+      "front_note": "red spots on the skin",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ɹæʃ"
+    },
+    {
+      "name": "rattle",
+      "back": "Rattle",
+      "front_note": "a baby toy that makes noise",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈɹæt.l̩"
+    },
+    {
+      "name": "reach",
+      "back": "Reach",
+      "front_note": "to stretch your arm to get something high up",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ɹiːt͡ʃ"
+    },
+    {
+      "name": "recipe",
+      "back": "Recipe",
+      "front_note": "the list of ingredients and steps to cook a dish",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈɹɛs.ə.pi"
+    },
+    {
+      "name": "record",
+      "back": "Record",
+      "front_note": "a black disc with music",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈɹɛkɔːd"
+    },
+    {
+      "name": "recorder",
+      "back": "Recorder",
+      "front_note": "a simple flute for children",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ɹɪˈkɔːdə"
+    },
+    {
+      "name": "red_panda",
+      "back": "Red panda",
+      "front_note": "a small red animal with a long striped tail",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ɹɛd · ˈpændə"
+    },
+    {
+      "name": "rhombus",
+      "back": "Rhombus",
+      "front_note": "a shape with four equal sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈɹɒmbəs"
+    },
+    {
+      "name": "roar",
+      "back": "Roar",
+      "front_note": "the loud sound a lion makes",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ɹɔː"
+    },
+    {
+      "name": "rocking_chair",
+      "back": "Rocking chair",
+      "front_note": "a chair that moves back and forth",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈɹɒkɪŋ · tʃeə"
+    },
+    {
+      "name": "rome",
+      "back": "Rome",
+      "front_note": "________ is the capital of Italy",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "rəʊm"
+    },
+    {
+      "name": "roulette",
+      "back": "Roulette",
+      "front_note": "a casino game with a wheel",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ɹuːˈlɛt"
+    },
+    {
+      "name": "rover",
+      "back": "Rover",
+      "front_note": "a robot car that explores another planet",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈɹəʊvə"
+    },
+    {
+      "name": "sack",
+      "back": "Sack",
+      "front_note": "a big bag made of rough cloth, for potatoes or flour",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "sæk"
+    },
+    {
+      "name": "sagittarius",
+      "back": "Sagittarius",
+      "front_note": "a star sign: 22 November – 21 December",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˌsædʒ.ɪˈteə.ri.əs"
+    },
+    {
+      "name": "sail",
+      "back": "Sail",
+      "front_note": "the big cloth on a boat (not the boat)",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "seɪl"
+    },
+    {
+      "name": "salt_shaker",
+      "back": "Salt shaker",
+      "front_note": "the small pot with holes (not the salt inside)",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "sɔːlt · ˈʃeɪkə"
+    },
+    {
+      "name": "samurai",
+      "back": "Samurai",
+      "front_note": "a Japanese warrior of the past",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈsæm(j)ʊɹaɪ"
+    },
+    {
+      "name": "saturn",
+      "back": "Saturn",
+      "front_note": "the planet with big rings",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈsæt.ən"
+    },
+    {
+      "name": "scar",
+      "back": "Scar",
+      "front_note": "a mark on the skin after a wound",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "skɑː(ɹ)"
+    },
+    {
+      "name": "scoop",
+      "back": "Scoop",
+      "front_note": "a spoon to serve ice cream",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "skuːp"
+    },
+    {
+      "name": "scorpio",
+      "back": "Scorpio",
+      "front_note": "a star sign: 23 October – 21 November",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈskɔː.pi.əʊ"
+    },
+    {
+      "name": "scout",
+      "back": "Scout",
+      "front_note": "a child in a club that goes camping and learns useful skills",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "skʌʊt"
+    },
+    {
+      "name": "scroll",
+      "back": "Scroll",
+      "front_note": "an old rolled sheet of paper with writing on it",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "skɹəʊl"
+    },
+    {
+      "name": "sculptor",
+      "back": "Sculptor",
+      "front_note": "an artist who makes statues",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈskʌlptə"
+    },
+    {
+      "name": "seafood",
+      "back": "Seafood",
+      "front_note": "fish and shellfish you eat, like prawns and crabs",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈsiːfuːd"
+    },
+    {
+      "name": "seatbelt",
+      "back": "Seatbelt",
+      "front_note": "a belt that keeps you safe in a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈsiːtbɛlt"
+    },
+    {
+      "name": "seaweed",
+      "back": "Seaweed",
+      "front_note": "a plant that grows in the sea",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈsiːwiːd"
+    },
+    {
+      "name": "semicircle",
+      "back": "Semicircle",
+      "front_note": "half a circle",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈsɛmisɜːkəl"
+    },
+    {
+      "name": "seoul",
+      "back": "Seoul",
+      "front_note": "________ is the capital of South Korea",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "səʊl"
+    },
+    {
+      "name": "serve",
+      "back": "Serve",
+      "front_note": "to bring food or drinks to people, like a waiter",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "sɜːv"
+    },
+    {
+      "name": "set_square",
+      "back": "Set square",
+      "front_note": "a flat triangle for drawing angles",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "sɛt · skweə"
+    },
+    {
+      "name": "sewer",
+      "back": "Sewer",
+      "front_note": "a pipe under the street for dirty water",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈs(j)uːə"
+    },
+    {
+      "name": "sewing_machine",
+      "back": "Sewing machine",
+      "front_note": "a machine for sewing clothes",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈsəʊɪŋ · məˈʃiːn"
+    },
+    {
+      "name": "shed",
+      "back": "Shed",
+      "front_note": "a small hut in the garden",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ʃɛd"
+    },
+    {
+      "name": "sheriff",
+      "back": "Sheriff",
+      "front_note": "a police chief in a US county",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈʃɛɹəf"
+    },
+    {
+      "name": "shield",
+      "back": "Shield",
+      "front_note": "a cover a knight holds to protect himself",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ʃiːld"
+    },
+    {
+      "name": "shipwreck",
+      "back": "Shipwreck",
+      "front_note": "a ship broken at the bottom of the sea",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈʃɪpɹɛk"
+    },
+    {
+      "name": "shiver",
+      "back": "Shiver",
+      "front_note": "to shake because you are cold",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈʃɪvə"
+    },
+    {
+      "name": "shrug",
+      "back": "Shrug",
+      "front_note": "to move your shoulders up to say I don't know",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ʃɹʌɡ"
+    },
+    {
+      "name": "shuttle",
+      "back": "Shuttle",
+      "front_note": "a spaceship that goes to space and back",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈʃʌtəl"
+    },
+    {
+      "name": "sieve",
+      "back": "Sieve",
+      "front_note": "a kitchen tool with small holes to separate food from water",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "sɪv"
+    },
+    {
+      "name": "silk",
+      "back": "Silk",
+      "front_note": "a soft, shiny cloth made by silkworms",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "sɪlk"
+    },
+    {
+      "name": "silly",
+      "back": "Silly",
+      "front_note": "funny in a foolish way: a ________ face",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈsɪli"
+    },
+    {
+      "name": "sip",
+      "back": "Sip",
+      "front_note": "to drink a very small amount at a time",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "sɪp"
+    },
+    {
+      "name": "siren",
+      "back": "Siren",
+      "front_note": "a loud alarm on an ambulance",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsaɪəɹən"
+    },
+    {
+      "name": "sketch",
+      "back": "Sketch",
+      "front_note": "a quick drawing with a pencil",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "skɛtʃ"
+    },
+    {
+      "name": "ski",
+      "back": "Ski",
+      "front_note": "long, thin boards for moving on snow",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "skiː"
+    },
+    {
+      "name": "sling",
+      "back": "Sling",
+      "front_note": "a cloth that holds a hurt arm",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈslɪŋ"
+    },
+    {
+      "name": "slingshot",
+      "back": "Slingshot",
+      "front_note": "a Y-shaped toy to throw stones",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈslɪŋʃɒt"
+    },
+    {
+      "name": "smash",
+      "back": "Smash",
+      "front_note": "to break into many pieces",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "smæʃ"
+    },
+    {
+      "name": "sniff",
+      "back": "Sniff",
+      "front_note": "to smell with short breaths, like a dog",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "snɪf"
+    },
+    {
+      "name": "snow_globe",
+      "back": "Snow globe",
+      "front_note": "a glass ball with snow that falls when you shake it",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "snəʊ · ɡləʊb"
+    },
+    {
+      "name": "snowball",
+      "back": "Snowball",
+      "front_note": "a ball made of snow",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈsnəʊbɔːl"
+    },
+    {
+      "name": "solar_panel",
+      "back": "Solar panel",
+      "front_note": "a panel that makes electricity from the sun",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈsəʊlə · ˈpænəl"
+    },
+    {
+      "name": "sore",
+      "back": "Sore",
+      "front_note": "it hurts: a ________ throat",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "sɔː"
+    },
+    {
+      "name": "souvenir",
+      "back": "Souvenir",
+      "front_note": "a gift you buy on holiday",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˌsuːvəˈnɪə(ɹ)"
+    },
+    {
+      "name": "spark",
+      "back": "Spark",
+      "front_note": "a tiny piece of fire",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "spɑːk"
+    },
+    {
+      "name": "spear",
+      "back": "Spear",
+      "front_note": "a long stick with a sharp point",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "spɪɹ"
+    },
+    {
+      "name": "speed_bump",
+      "back": "Speed bump",
+      "front_note": "a small hump on the road to slow cars down",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "spiːd · bʌmp"
+    },
+    {
+      "name": "sphere",
+      "back": "Sphere",
+      "front_note": "a 3D round shape like a ball",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "sfɪə"
+    },
+    {
+      "name": "sphinx",
+      "back": "Sphinx",
+      "front_note": "an Egyptian statue with a lion's body",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "sfɪŋks"
+    },
+    {
+      "name": "spices",
+      "back": "Spices",
+      "front_note": "powders to give taste to food",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈspaɪsɪz"
+    },
+    {
+      "name": "spinning_wheel",
+      "back": "Spinning wheel",
+      "front_note": "an old machine for making thread from wool",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈspɪnɪŋ · wiːl"
+    },
+    {
+      "name": "spotlight",
+      "back": "Spotlight",
+      "front_note": "a strong light on a stage",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈspɒtlaɪt"
+    },
+    {
+      "name": "spray",
+      "back": "Spray",
+      "front_note": "to cover with small drops of liquid",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "spɹeɪ"
+    },
+    {
+      "name": "spread",
+      "back": "Spread",
+      "front_note": "to cover a surface, like butter on bread",
+      "categories": [
+        "Irregular Verbs"
+      ],
+      "ipa": "spɹɛd",
+      "simple_past": "Spread",
+      "past_participle": "Spread"
+    },
+    {
+      "name": "spy",
+      "back": "Spy",
+      "front_note": "a person who secretly gets information",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "spaɪ"
+    },
+    {
+      "name": "stack",
+      "back": "Stack",
+      "front_note": "to put things one on top of another, in a pile",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "stæk"
+    },
+    {
+      "name": "steep",
+      "back": "Steep",
+      "front_note": "going up very sharply",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "stiːp"
+    },
+    {
+      "name": "steering_wheel",
+      "back": "Steering wheel",
+      "front_note": "the wheel you turn to drive",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈstɪəɹɪŋ · wiːl"
+    },
+    {
+      "name": "stem",
+      "back": "Stem",
+      "front_note": "the long part of a flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "stɛm"
+    },
+    {
+      "name": "stew",
+      "back": "Stew",
+      "front_note": "meat and vegetables cooked slowly",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "stʃʉː"
+    },
+    {
+      "name": "stick",
+      "back": "Stick",
+      "front_note": "a thin piece of wood from a tree",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "stɪk"
+    },
+    {
+      "name": "sticker",
+      "back": "Sticker",
+      "front_note": "a picture that sticks",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈstɪkə(r)"
+    },
+    {
+      "name": "sting",
+      "back": "Sting",
+      "front_note": "when a bee hurts you with its tail",
+      "categories": [
+        "Irregular Verbs"
+      ],
+      "ipa": "stɪŋ",
+      "simple_past": "Stung",
+      "past_participle": "Stung"
+    },
+    {
+      "name": "stinky",
+      "back": "Stinky",
+      "front_note": "it smells very bad",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈstɪŋki"
+    },
+    {
+      "name": "stockholm",
+      "back": "Stockholm",
+      "front_note": "________ is the capital of Sweden",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈstɒk.həʊm"
+    },
+    {
+      "name": "stream",
+      "back": "Stream",
+      "front_note": "a small, narrow river",
+      "synonyms": [
+        "Creek"
+      ],
+      "categories": [
+        "Location"
+      ],
+      "ipa": "stɹiːm"
+    },
+    {
+      "name": "stretcher",
+      "back": "Stretcher",
+      "front_note": "a bed to carry a hurt person",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈstɹɛtʃə"
+    },
+    {
+      "name": "string",
+      "back": "String",
+      "front_note": "a thin rope",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "stɹɪŋ"
+    },
+    {
+      "name": "stumble",
+      "back": "Stumble",
+      "front_note": "to almost fall while walking",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈstʌmbəl"
+    },
+    {
+      "name": "stump",
+      "back": "Stump",
+      "front_note": "what is left of a tree after it is cut",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "stʌmp"
+    },
+    {
+      "name": "subject",
+      "back": "Subject",
+      "front_note": "maths, history or art at school",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈsʌb.dʒekt"
+    },
+    {
+      "name": "sunscreen",
+      "back": "Sunscreen",
+      "front_note": "a cream that protects from the sun",
+      "synonyms": [
+        "Sun cream"
+      ],
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsʌnskɹiːn"
+    },
+    {
+      "name": "superhero",
+      "back": "Superhero",
+      "front_note": "a hero with special powers",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsuːpəhɪəɹəʊ"
+    },
+    {
+      "name": "surname",
+      "back": "Surname",
+      "front_note": "your family name",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈsɜː.neɪm"
+    },
+    {
+      "name": "swear",
+      "back": "Swear",
+      "front_note": "to make a serious promise",
+      "categories": [
+        "Irregular Verbs"
+      ],
+      "ipa": "sweə",
+      "simple_past": "Swore",
+      "past_participle": "Sworn"
+    },
+    {
+      "name": "sword",
+      "back": "Sword",
+      "front_note": "a long sharp metal weapon of a knight",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "sɔːd"
+    },
+    {
+      "name": "syringe",
+      "back": "Syringe",
+      "front_note": "a tube with a needle for injections",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "səˈɹɪndʒ"
+    },
+    {
+      "name": "syrup",
+      "back": "Syrup",
+      "front_note": "a thick sweet liquid",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈsɪ.ɹəp"
+    },
+    {
+      "name": "tackle",
+      "back": "Tackle",
+      "front_note": "to take the ball from another player",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈtækəl"
+    },
+    {
+      "name": "tangled",
+      "back": "Tangled",
+      "front_note": "twisted together in knots",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈtæŋ.ɡəld"
+    },
+    {
+      "name": "tape_dispenser",
+      "back": "Tape dispenser",
+      "front_note": "it holds a roll of sticky tape",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "teɪp · dɪˈspɛnsə"
+    },
+    {
+      "name": "teenager",
+      "back": "Teenager",
+      "front_note": "a young person between 13 and 19 years old",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈtiːnˌeɪ.dʒə(ɹ)"
+    },
+    {
+      "name": "tennis",
+      "back": "Tennis",
+      "front_note": "a sport with rackets and a ball over a net",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˈtɛn.ɪs"
+    },
+    {
+      "name": "test_tube",
+      "back": "Test tube",
+      "front_note": "a thin glass tube used in a lab",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "tɛst · tjuːb"
+    },
+    {
+      "name": "tetrahedron",
+      "back": "Tetrahedron",
+      "front_note": "a 3D shape with four triangles (a pyramid has a square base)",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "tɛtɹəˈhiːdɹən"
+    },
+    {
+      "name": "textbook",
+      "back": "Textbook",
+      "front_note": "a book used at school",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtɛkst.bʊk"
+    },
+    {
+      "name": "thermometer",
+      "back": "Thermometer",
+      "front_note": "it measures how hot or cold something is",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "θəˈmɒmɪtə"
+    },
+    {
+      "name": "thistle",
+      "back": "Thistle",
+      "front_note": "a plant with prickly leaves and a purple flower",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈθɪsəl"
+    },
+    {
+      "name": "thread",
+      "back": "Thread",
+      "front_note": "a thin string for sewing",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "θɾ̪̊ɛd"
+    },
+    {
+      "name": "throne",
+      "back": "Throne",
+      "front_note": "the chair of a king or queen",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "θɹəʊn"
+    },
+    {
+      "name": "tide",
+      "back": "Tide",
+      "front_note": "the rise and fall of the sea",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "taɪd"
+    },
+    {
+      "name": "tight",
+      "back": "Tight",
+      "front_note": "too small, not loose",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "taɪt"
+    },
+    {
+      "name": "timer",
+      "back": "Timer",
+      "front_note": "a clock that rings after some time",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtaɪmə"
+    },
+    {
+      "name": "tissue",
+      "back": "Tissue",
+      "front_note": "a soft paper to blow your nose",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtɪsjuː"
+    },
+    {
+      "name": "tofu",
+      "back": "Tofu",
+      "front_note": "white food made from soy beans, popular in Asia",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "ˈtəʊfuː"
+    },
+    {
+      "name": "together",
+      "back": "Together",
+      "front_note": "with each other, not alone: friends ________",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "təˈɡɛð.ə(ɹ)"
+    },
+    {
+      "name": "tokyo",
+      "back": "Tokyo",
+      "front_note": "________ is the capital of Japan",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈtəʊ.ki.əʊ"
+    },
+    {
+      "name": "top_hat",
+      "back": "Top hat",
+      "front_note": "a tall black hat for special occasions",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "tɒp · hæt"
+    },
+    {
+      "name": "torn",
+      "back": "Torn",
+      "front_note": "with a rip in it",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "tɔːn"
+    },
+    {
+      "name": "tortilla",
+      "back": "Tortilla",
+      "front_note": "a thin, round, flat bread from Mexico",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "tɔːˈtiːə"
+    },
+    {
+      "name": "traffic_cone",
+      "back": "Traffic cone",
+      "front_note": "an orange cone on the road",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈtɹæfɪk · kəʊn"
+    },
+    {
+      "name": "trapezoid",
+      "back": "Trapezoid",
+      "front_note": "a shape with two parallel sides",
+      "categories": [
+        "Math/Measurements"
+      ],
+      "ipa": "ˈtɹæpəzɔɪd",
+      "region": "US"
+    },
+    {
+      "name": "treadmill",
+      "back": "Treadmill",
+      "front_note": "a machine to run in the gym",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtɹɛd.mɪl"
+    },
+    {
+      "name": "tripod",
+      "back": "Tripod",
+      "front_note": "a stand with three legs",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈtɹaɪpɒd"
+    },
+    {
+      "name": "troll",
+      "back": "Troll",
+      "front_note": "an ugly giant in fairy tales",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "tɹɒl"
+    },
+    {
+      "name": "trombone",
+      "back": "Trombone",
+      "front_note": "a brass instrument with a slide",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "tɹəmˈbəʊn"
+    },
+    {
+      "name": "true",
+      "back": "True",
+      "front_note": "the opposite of false",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "truː"
+    },
+    {
+      "name": "turban",
+      "back": "Turban",
+      "front_note": "a long cloth wrapped around the head",
+      "categories": [
+        "Clothing"
+      ],
+      "ipa": "ˈtɜː(ɹ)bən"
+    },
+    {
+      "name": "turbine",
+      "back": "Turbine",
+      "front_note": "a tall machine that makes electricity from the wind",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈtɜːbaɪn"
+    },
+    {
+      "name": "tuxedo",
+      "back": "Tuxedo",
+      "front_note": "an elegant black suit",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "tʌkˈsiːdəʊ"
+    },
+    {
+      "name": "twins",
+      "back": "Twins",
+      "front_note": "two children born at the same time",
+      "categories": [
+        "People"
+      ],
+      "ipa": "twɪnz"
+    },
+    {
+      "name": "typewriter",
+      "back": "Typewriter",
+      "front_note": "an old machine for writing with keys",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈtaɪpɹaɪtə"
+    },
+    {
+      "name": "ukulele",
+      "back": "Ukulele",
+      "front_note": "a small guitar with four strings, from Hawaii",
+      "categories": [
+        "Art"
+      ],
+      "ipa": "ˌjuːkəˈleɪli"
+    },
+    {
+      "name": "unlock",
+      "back": "Unlock",
+      "front_note": "to open a lock with a key (the opposite of lock)",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ʌnˈlɒk"
+    },
+    {
+      "name": "unpack",
+      "back": "Unpack",
+      "front_note": "to take things out of a suitcase after a trip",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ʌnˈpæk"
+    },
+    {
+      "name": "uranus",
+      "back": "Uranus",
+      "front_note": "the seventh planet from the Sun",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈjʊə.rən.əs"
+    },
+    {
+      "name": "vampire",
+      "back": "Vampire",
+      "front_note": "a monster that drinks blood",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈvæm.paɪ.ə(ɹ)"
+    },
+    {
+      "name": "vanilla",
+      "back": "Vanilla",
+      "front_note": "a sweet flavour for ice cream",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "vəˈnɛlə"
+    },
+    {
+      "name": "veil",
+      "back": "Veil",
+      "front_note": "a thin cloth over the face of a bride",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "veɪl"
+    },
+    {
+      "name": "vending_machine",
+      "back": "Vending machine",
+      "front_note": "a machine that sells drinks and snacks",
+      "categories": [
+        "Electronics"
+      ],
+      "ipa": "ˈvɛndɪŋ · məˈʃiːn"
+    },
+    {
+      "name": "venus",
+      "back": "Venus",
+      "front_note": "the second planet from the Sun, the hottest one",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈviː.nəs"
+    },
+    {
+      "name": "vienna",
+      "back": "Vienna",
+      "front_note": "________ is the capital of Austria",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "viˈen.ə"
+    },
+    {
+      "name": "viking",
+      "back": "Viking",
+      "front_note": "a sea warrior from old Scandinavia",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈvaɪkɪŋ"
+    },
+    {
+      "name": "vine",
+      "back": "Vine",
+      "front_note": "a climbing plant, like the one that gives grapes",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "vaɪn"
+    },
+    {
+      "name": "virgo",
+      "back": "Virgo",
+      "front_note": "a star sign: 23 August – 22 September",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈvɜː.ɡəʊ"
+    },
+    {
+      "name": "vitamins",
+      "back": "Vitamins",
+      "front_note": "pills that keep you healthy",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈvɪtəmɪnz"
+    },
+    {
+      "name": "wait",
+      "back": "Wait",
+      "front_note": "to stay until something happens: ________ for the bus",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "weɪt"
+    },
+    {
+      "name": "walk",
+      "back": "Walk",
+      "front_note": "to move on your feet, not fast: ________ to school",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "wɔːk"
+    },
+    {
+      "name": "wallpaper",
+      "back": "Wallpaper",
+      "front_note": "paper to decorate walls",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "ˈwɔːlpeɪpə"
+    },
+    {
+      "name": "warrior",
+      "back": "Warrior",
+      "front_note": "a brave fighter",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈwɒɹɪə"
+    },
+    {
+      "name": "washington",
+      "back": "Washington",
+      "front_note": "________ is the capital of the USA",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈwɒʃ.ɪŋ.tən"
+    },
+    {
+      "name": "water_gun",
+      "back": "Water gun",
+      "front_note": "a toy that shoots water",
+      "synonyms": [
+        "Squirt gun"
+      ],
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈwɔːtə · ɡʌn"
+    },
+    {
+      "name": "wavy",
+      "back": "Wavy",
+      "front_note": "with gentle curves, said of hair",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈweɪvi"
+    },
+    {
+      "name": "weave",
+      "back": "Weave",
+      "front_note": "to make cloth by crossing threads",
+      "categories": [
+        "Irregular Verbs"
+      ],
+      "ipa": "wiːv",
+      "simple_past": "Wove",
+      "past_participle": "Woven"
+    },
+    {
+      "name": "weed",
+      "back": "Weed",
+      "front_note": "a wild plant in a garden",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "wiːd"
+    },
+    {
+      "name": "werewolf",
+      "back": "Werewolf",
+      "front_note": "a man who becomes a wolf when the moon is full",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈwɛːwʊlf"
+    },
+    {
+      "name": "wheat",
+      "back": "Wheat",
+      "front_note": "a plant used to make flour",
+      "categories": [
+        "Food"
+      ],
+      "ipa": "wiːt"
+    },
+    {
+      "name": "whiskers",
+      "back": "Whiskers",
+      "front_note": "the long hairs on a cat's face",
+      "categories": [
+        "Animals"
+      ],
+      "ipa": "ˈwɪskəz"
+    },
+    {
+      "name": "whole",
+      "back": "Whole",
+      "front_note": "all of it, not a slice: a ________ pizza",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "həʊl"
+    },
+    {
+      "name": "wild",
+      "back": "Wild",
+      "front_note": "living free in nature, not with people: a ________ animal",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "waɪld"
+    },
+    {
+      "name": "willow",
+      "back": "Willow",
+      "front_note": "a tree with long hanging branches",
+      "categories": [
+        "Nature"
+      ],
+      "ipa": "ˈwɪl.əʊ"
+    },
+    {
+      "name": "wind_chime",
+      "back": "Wind chime",
+      "front_note": "tubes that ring in the wind",
+      "categories": [
+        "Home"
+      ],
+      "ipa": "wɪnd · tʃaɪm"
+    },
+    {
+      "name": "windshield",
+      "back": "Windshield",
+      "front_note": "the front window of a car",
+      "categories": [
+        "Transportation"
+      ],
+      "ipa": "ˈwɪndʃiːld",
+      "region": "US"
+    },
+    {
+      "name": "wink",
+      "back": "Wink",
+      "front_note": "to close one eye quickly",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈwɪŋk"
+    },
+    {
+      "name": "wipe",
+      "back": "Wipe",
+      "front_note": "to clean with a cloth",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "waɪp"
+    },
+    {
+      "name": "wire",
+      "back": "Wire",
+      "front_note": "a long thin piece of metal",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "waɪə(ɹ)"
+    },
+    {
+      "name": "witness",
+      "back": "Witness",
+      "front_note": "a person who tells a court what they saw",
+      "categories": [
+        "People"
+      ],
+      "ipa": "ˈwɪt.nəs"
+    },
+    {
+      "name": "wooden",
+      "back": "Wooden",
+      "front_note": "made of wood: a ________ chair",
+      "categories": [
+        "Adjectives"
+      ],
+      "ipa": "ˈwʊdən"
+    },
+    {
+      "name": "workshop",
+      "back": "Workshop",
+      "front_note": "a room where people build and fix things",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈwɜːk.ʃɒp"
+    },
+    {
+      "name": "x_ray",
+      "back": "X-ray",
+      "front_note": "a picture of the inside of your body",
+      "categories": [
+        "Body"
+      ],
+      "ipa": "ˈɛksɹeɪ"
+    },
+    {
+      "name": "zip_code",
+      "back": "Zip code",
+      "front_note": "letters and numbers in an address for the post",
+      "categories": [
+        "Location"
+      ],
+      "ipa": "ˈzɪp kəʊd",
+      "region": "US"
+    },
+    {
+      "name": "zombie",
+      "back": "Zombie",
+      "front_note": "a dead person who walks",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈzɒmbi"
+    }
+  ]
+}

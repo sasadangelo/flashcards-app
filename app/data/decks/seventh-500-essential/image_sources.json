@@ -107,10 +107,6 @@
     "model": "flux",
     "source": "pollinations"
   },
-  "birdhouse": {
-    "id": 48532,
-    "source": "pixabay"
-  },
   "bison": {
     "id": 23160,
     "source": "pixabay"
@@ -145,6 +141,10 @@
   },
   "bored": {
     "model": "flux",
+    "source": "pollinations"
+  },
+  "borrow": {
+    "model": "flux.2-pro",
     "source": "pollinations"
   },
   "bounce": {
@@ -187,24 +187,8 @@
     "model": "flux",
     "source": "pollinations"
   },
-  "bunk_bed": {
-    "id": 310272,
-    "source": "pixabay"
-  },
-  "busy": {
-    "model": "flux",
-    "source": "pollinations"
-  },
-  "cable_car": {
-    "model": "flux",
-    "source": "pollinations"
-  },
   "cactus": {
     "id": 10358388,
-    "source": "pixabay"
-  },
-  "can_opener": {
-    "id": 1300207,
     "source": "pixabay"
   },
   "canary": {
@@ -226,10 +210,6 @@
   "carousel": {
     "model": "flux",
     "source": "pollinations"
-  },
-  "carriage": {
-    "id": 2727121,
-    "source": "pixabay"
   },
   "cashier": {
     "model": "flux",
@@ -275,6 +255,10 @@
     "model": "flux",
     "source": "pollinations"
   },
+  "christmas": {
+    "model": "flux.2-pro",
+    "source": "pollinations"
+  },
   "clap": {
     "model": "flux.2-pro",
     "source": "pollinations"
@@ -300,10 +284,6 @@
     "source": "pixabay"
   },
   "cobra": {
-    "model": "flux",
-    "source": "pollinations"
-  },
-  "cocoa": {
     "model": "flux",
     "source": "pollinations"
   },
@@ -359,10 +339,6 @@
     "model": "flux",
     "source": "pollinations"
   },
-  "crooked": {
-    "id": 575986,
-    "source": "pixabay"
-  },
   "crossroads": {
     "model": "flux",
     "source": "pollinations"
@@ -392,14 +368,10 @@
     "source": "pollinations"
   },
   "daisy": {
-    "model": "flux",
+    "model": "flux.2-pro",
     "source": "pollinations"
   },
   "dam": {
-    "model": "flux",
-    "source": "pollinations"
-  },
-  "dandelion": {
     "model": "flux",
     "source": "pollinations"
   },
@@ -498,10 +470,6 @@
   "fairy": {
     "model": "flux",
     "source": "pollinations"
-  },
-  "fern": {
-    "id": 297080,
-    "source": "pixabay"
   },
   "ferris_wheel": {
     "model": "flux",
@@ -680,7 +648,7 @@
     "source": "pollinations"
   },
   "hairdresser": {
-    "model": "flux",
+    "model": "flux.2-pro",
     "source": "pollinations"
   },
   "hairdryer": {
@@ -709,6 +677,10 @@
   },
   "harp": {
     "model": "flux",
+    "source": "pollinations"
+  },
+  "hate": {
+    "model": "flux.2-pro",
     "source": "pollinations"
   },
   "hazelnut": {
@@ -931,6 +903,9 @@
     "model": "flux.2-pro",
     "source": "pollinations"
   },
+  "list": {
+    "source": "drawn"
+  },
   "llama": {
     "model": "flux",
     "source": "pollinations"
@@ -967,6 +942,10 @@
     "id": 295094,
     "source": "pixabay"
   },
+  "meet": {
+    "model": "flux.2-pro",
+    "source": "pollinations"
+  },
   "melt": {
     "model": "flux",
     "source": "pollinations"
@@ -983,6 +962,9 @@
     "id": 162167,
     "source": "pixabay"
   },
+  "midnight": {
+    "source": "drawn"
+  },
   "milkshake": {
     "id": 8184605,
     "source": "pixabay"
@@ -990,10 +972,6 @@
   "miner": {
     "model": "flux",
     "source": "pollinations"
-  },
-  "mittens": {
-    "id": 10493860,
-    "source": "pixabay"
   },
   "moss": {
     "model": "flux",
@@ -1018,6 +996,9 @@
   "noodles": {
     "id": 8138069,
     "source": "pixabay"
+  },
+  "noon": {
+    "source": "drawn"
   },
   "nostril": {
     "model": "flux.2-pro",
@@ -1044,7 +1025,11 @@
     "source": "pixabay"
   },
   "pack": {
-    "model": "flux",
+    "model": "flux.2-pro",
+    "source": "pollinations"
+  },
+  "pair": {
+    "model": "flux.2-pro",
     "source": "pollinations"
   },
   "palace": {
@@ -1199,10 +1184,6 @@
     "model": "flux",
     "source": "pollinations"
   },
-  "porridge": {
-    "id": 9851520,
-    "source": "pixabay"
-  },
   "postcard": {
     "model": "flux",
     "source": "pollinations"
@@ -1214,10 +1195,6 @@
   "pregnant": {
     "model": "flux",
     "source": "pollinations"
-  },
-  "pretzel": {
-    "id": 42555,
-    "source": "pixabay"
   },
   "print": {
     "model": "flux",
@@ -1295,6 +1272,10 @@
     "model": "flux",
     "source": "pollinations"
   },
+  "relax": {
+    "model": "flux.2-pro",
+    "source": "pollinations"
+  },
   "rescue": {
     "model": "flux",
     "source": "pollinations"
@@ -1367,10 +1348,6 @@
     "id": 1299070,
     "source": "pixabay"
   },
-  "salty": {
-    "model": "flux",
-    "source": "pollinations"
-  },
   "salute": {
     "model": "flux",
     "source": "pollinations"
@@ -1395,17 +1372,13 @@
     "id": 10414657,
     "source": "pixabay"
   },
+  "scare": {
+    "model": "flux.2-pro",
+    "source": "pollinations"
+  },
   "scarecrow": {
     "id": 2027047,
     "source": "pixabay"
-  },
-  "scared": {
-    "model": "flux",
-    "source": "pollinations"
-  },
-  "scary": {
-    "model": "flux",
-    "source": "pollinations"
   },
   "scorpion": {
     "id": 23158,
@@ -1426,6 +1399,10 @@
   "seal": {
     "id": 1081483,
     "source": "pixabay"
+  },
+  "secret": {
+    "model": "flux.2-pro",
+    "source": "pollinations"
   },
   "sew": {
     "model": "flux",
@@ -1455,7 +1432,7 @@
     "model": "flux",
     "source": "pollinations"
   },
-  "shiny": {
+  "shine": {
     "model": "flux",
     "source": "pollinations"
   },
@@ -1477,6 +1454,10 @@
   },
   "sidewalk": {
     "model": "flux",
+    "source": "pollinations"
+  },
+  "singer": {
+    "model": "flux.2-pro",
     "source": "pollinations"
   },
   "skeleton": {
@@ -1755,6 +1736,10 @@
     "model": "flux",
     "source": "pollinations"
   },
+  "thief": {
+    "model": "flux.2-pro",
+    "source": "pollinations"
+  },
   "thirsty": {
     "model": "flux",
     "source": "pollinations"
@@ -1790,6 +1775,12 @@
   "tired": {
     "model": "flux",
     "source": "pollinations"
+  },
+  "today": {
+    "source": "drawn"
+  },
+  "tomorrow": {
+    "source": "drawn"
   },
   "toolbox": {
     "id": 310409,
@@ -1892,8 +1883,8 @@
     "source": "pollinations"
   },
   "wagon": {
-    "id": 25799,
-    "source": "pixabay"
+    "model": "flux.2-pro",
+    "source": "pollinations"
   },
   "walnut": {
     "id": 1299783,
@@ -1986,6 +1977,9 @@
   "yawn": {
     "model": "flux.2-pro",
     "source": "pollinations"
+  },
+  "yesterday": {
+    "source": "drawn"
   },
   "yo_yo": {
     "id": 28978,

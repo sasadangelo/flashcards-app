@@ -280,7 +280,7 @@
     {
       "name": "garden",
       "back": "Garden",
-      "region": "US",
+      "region": "UK",
       "categories": [
         "Home"
       ],
@@ -311,7 +311,10 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "ɡlʌv"
+      "ipa": "ɡlʌv",
+      "synonyms": [
+        "Mittens"
+      ]
     },
     {
       "name": "good",

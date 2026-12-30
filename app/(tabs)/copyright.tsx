@@ -13,7 +13,7 @@ export default function CopyrightScreen() {
                     © 2025 Code4Project. Tutti i diritti riservati. Proprietà di Salvatore D'Angelo.
                 </Text>
                 <Text style={styles.text}>
-                    Alcune immagini delle flashcards sono generate tramite AI o provengono da Freepik.com.
+                    Alcune immagini delle flashcards sono generate tramite AI o provengono da Freepik.com e Pixabay.com.
                 </Text>
             </View>
         </ScrollView>

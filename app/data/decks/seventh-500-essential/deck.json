@@ -235,15 +235,6 @@
       "ipa": "bɪˈnɒkjʊləz"
     },
     {
-      "name": "birdhouse",
-      "back": "Birdhouse",
-      "front_note": "a little house for birds",
-      "categories": [
-        "Miscellaneous"
-      ],
-      "ipa": "ˈbɜːdhaʊs"
-    },
-    {
       "name": "bison",
       "back": "Bison",
       "front_note": "an American buffalo",
@@ -323,6 +314,15 @@
         "Adjectives"
       ],
       "ipa": "bɔːd"
+    },
+    {
+      "name": "borrow",
+      "back": "Borrow",
+      "front_note": "to take something that you will give back (the opposite of lend)",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "ˈbɒrəʊ"
     },
     {
       "name": "bounce",
@@ -410,47 +410,12 @@
       "ipa": "ˈbʊldəʊzə"
     },
     {
-      "name": "bunk_bed",
-      "back": "Bunk bed",
-      "categories": [
-        "Home"
-      ],
-      "ipa": "bʌŋk · bɛd"
-    },
-    {
-      "name": "busy",
-      "back": "Busy",
-      "front_note": "having a lot of things to do",
-      "categories": [
-        "Adjectives"
-      ],
-      "ipa": "ˈbɪzi"
-    },
-    {
-      "name": "cable_car",
-      "back": "Cable car",
-      "front_note": "it carries people up a mountain",
-      "categories": [
-        "Transportation"
-      ],
-      "ipa": "ˈkeɪbəl · kɑː"
-    },
-    {
       "name": "cactus",
       "back": "Cactus",
       "categories": [
         "Nature"
       ],
       "ipa": "ˈkæktəs"
-    },
-    {
-      "name": "can_opener",
-      "back": "Can opener",
-      "front_note": "a tool to open tins of food",
-      "categories": [
-        "Home"
-      ],
-      "ipa": "kæn · ˈəʊpənə"
     },
     {
       "name": "canary",
@@ -497,15 +462,6 @@
         "Miscellaneous"
       ],
       "ipa": "ˌkærəˈsɛl"
-    },
-    {
-      "name": "carriage",
-      "back": "Carriage",
-      "front_note": "a royal coach pulled by horses",
-      "categories": [
-        "Transportation"
-      ],
-      "ipa": "ˈkæɹɪdʒ"
     },
     {
       "name": "cashier",
@@ -605,6 +561,15 @@
       "ipa": "ˈtʃɒpstɪks"
     },
     {
+      "name": "christmas",
+      "back": "Christmas",
+      "front_note": "the holiday on the 25th of December",
+      "categories": [
+        "Society"
+      ],
+      "ipa": "ˈkrɪsməs"
+    },
+    {
       "name": "clap",
       "back": "Clap",
       "front_note": "to hit your hands together",
@@ -663,15 +628,6 @@
         "Animals"
       ],
       "ipa": "ˈkɒbɹə"
-    },
-    {
-      "name": "cocoa",
-      "back": "Cocoa",
-      "front_note": "a hot chocolate drink",
-      "categories": [
-        "Beverages"
-      ],
-      "ipa": "ˈkəʊ.kəʊ"
     },
     {
       "name": "colander",
@@ -791,15 +747,6 @@
       "ipa": "ˈkwæsɒ̃"
     },
     {
-      "name": "crooked",
-      "back": "Crooked",
-      "front_note": "not straight, bent",
-      "categories": [
-        "Adjectives"
-      ],
-      "ipa": "ˈkɹʊkɪd"
-    },
-    {
       "name": "crossroads",
       "back": "Crossroads",
       "front_note": "where two roads cross",
@@ -882,14 +829,6 @@
         "Location"
       ],
       "ipa": "dæm"
-    },
-    {
-      "name": "dandelion",
-      "back": "Dandelion",
-      "categories": [
-        "Nature"
-      ],
-      "ipa": "ˈdæn.dəˌlaɪ.ən"
     },
     {
       "name": "dangerous",
@@ -1097,14 +1036,6 @@
         "People"
       ],
       "ipa": "ˈfɛə̯ɹi"
-    },
-    {
-      "name": "fern",
-      "back": "Fern",
-      "categories": [
-        "Nature"
-      ],
-      "ipa": "fɜːn"
     },
     {
       "name": "ferris_wheel",
@@ -1564,6 +1495,15 @@
         "Art"
       ],
       "ipa": "hɑːp"
+    },
+    {
+      "name": "hate",
+      "back": "Hate",
+      "front_note": "the opposite of love",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "heɪt"
     },
     {
       "name": "hazelnut",
@@ -2051,6 +1991,15 @@
       "ipa": "ˈlɪpˌstɪk"
     },
     {
+      "name": "list",
+      "back": "List",
+      "front_note": "things written one under the other: a shopping ________",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "lɪst"
+    },
+    {
       "name": "llama",
       "back": "Llama",
       "categories": [
@@ -2127,6 +2076,17 @@
       "ipa": "ˈmɛdəl"
     },
     {
+      "name": "meet",
+      "back": "Meet",
+      "front_note": "to see someone and say hello, often for the first time",
+      "categories": [
+        "Irregular Verbs"
+      ],
+      "ipa": "miːt",
+      "simple_past": "Met",
+      "past_participle": "Met"
+    },
+    {
       "name": "melt",
       "back": "Melt",
       "front_note": "ice becomes water",
@@ -2161,6 +2121,15 @@
       "ipa": "ˈmaɪ.kɹəˌfəʊn"
     },
     {
+      "name": "midnight",
+      "back": "Midnight",
+      "front_note": "12 o'clock at night",
+      "categories": [
+        "Time"
+      ],
+      "ipa": "ˈmɪdnaɪt"
+    },
+    {
       "name": "milkshake",
       "back": "Milkshake",
       "front_note": "a cold drink of milk and ice cream",
@@ -2177,15 +2146,6 @@
         "Job"
       ],
       "ipa": "ˈmaɪnə"
-    },
-    {
-      "name": "mittens",
-      "back": "Mittens",
-      "front_note": "gloves without fingers",
-      "categories": [
-        "Clothing"
-      ],
-      "ipa": "ˈmɪtənz"
     },
     {
       "name": "moss",
@@ -2242,6 +2202,15 @@
         "Food"
       ],
       "ipa": "ˈnuːd(ə)lz"
+    },
+    {
+      "name": "noon",
+      "back": "Noon",
+      "front_note": "12 o'clock in the day",
+      "categories": [
+        "Time"
+      ],
+      "ipa": "nuːn"
     },
     {
       "name": "nostril",
@@ -2302,6 +2271,15 @@
         "Verbs"
       ],
       "ipa": "pæk"
+    },
+    {
+      "name": "pair",
+      "back": "Pair",
+      "front_note": "two things of the same kind: a ________ of shoes",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "peə"
     },
     {
       "name": "palace",
@@ -2636,15 +2614,6 @@
       "ipa": "ˈpɔː(ɹ)kjʊˌpaɪn"
     },
     {
-      "name": "porridge",
-      "back": "Porridge",
-      "front_note": "oats cooked in milk",
-      "categories": [
-        "Food"
-      ],
-      "ipa": "ˈpɒɹɪdʒ"
-    },
-    {
       "name": "postcard",
       "back": "Postcard",
       "categories": [
@@ -2671,14 +2640,6 @@
         "Adjectives"
       ],
       "ipa": "ˈpɹɛɡnənt"
-    },
-    {
-      "name": "pretzel",
-      "back": "Pretzel",
-      "categories": [
-        "Food"
-      ],
-      "ipa": "ˈpɹɛt.səl"
     },
     {
       "name": "print",
@@ -2754,6 +2715,7 @@
     {
       "name": "pyramid",
       "back": "Pyramid",
+      "front_note": "an old tomb in Egypt, also a 3D shape",
       "categories": [
         "Location"
       ],
@@ -2844,6 +2806,15 @@
         "Job"
       ],
       "ipa": "ɹɪˈsɛpʃənɪst"
+    },
+    {
+      "name": "relax",
+      "back": "Relax",
+      "front_note": "to rest and feel calm",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "rɪˈlæks"
     },
     {
       "name": "rescue",
@@ -3004,15 +2975,6 @@
       "ipa": "ˈsæmən"
     },
     {
-      "name": "salty",
-      "back": "Salty",
-      "front_note": "tasting of salt",
-      "categories": [
-        "Adjectives"
-      ],
-      "ipa": "ˈsɒl.ti"
-    },
-    {
       "name": "salute",
       "back": "Salute",
       "front_note": "a soldier's greeting",
@@ -3064,30 +3026,21 @@
       "ipa": "ˈsæksəfəʊn"
     },
     {
+      "name": "scare",
+      "back": "Scare",
+      "front_note": "to make someone afraid",
+      "categories": [
+        "Verbs"
+      ],
+      "ipa": "skeə"
+    },
+    {
       "name": "scarecrow",
       "back": "Scarecrow",
       "categories": [
         "Miscellaneous"
       ],
       "ipa": "ˈskɛə.kɹəʊ"
-    },
-    {
-      "name": "scared",
-      "back": "Scared",
-      "front_note": "feeling fear",
-      "categories": [
-        "Adjectives"
-      ],
-      "ipa": "skɛəd"
-    },
-    {
-      "name": "scary",
-      "back": "Scary",
-      "front_note": "making you afraid",
-      "categories": [
-        "Adjectives"
-      ],
-      "ipa": "ˈskɛəɹi"
     },
     {
       "name": "scorpion",
@@ -3131,6 +3084,15 @@
       "ipa": "siːl"
     },
     {
+      "name": "secret",
+      "back": "Secret",
+      "front_note": "something you do not tell other people",
+      "categories": [
+        "Miscellaneous"
+      ],
+      "ipa": "ˈsiːkrət"
+    },
+    {
       "name": "sew",
       "back": "Sew",
       "front_note": "to join cloth with a needle and thread",
@@ -3147,7 +3109,8 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ʃamˈpuː"
+      "ipa": "ʃamˈpuː",
+      "front_note": "soap for washing your hair"
     },
     {
       "name": "share",
@@ -3194,13 +3157,15 @@
       "ipa": "ˈʃɛpəd"
     },
     {
-      "name": "shiny",
-      "back": "Shiny",
-      "front_note": "bright and reflecting light",
+      "name": "shine",
+      "back": "Shine",
+      "front_note": "to give out bright light",
       "categories": [
-        "Adjectives"
+        "Irregular Verbs"
       ],
-      "ipa": "ˈʃaɪni"
+      "ipa": "ʃaɪn",
+      "simple_past": "Shone",
+      "past_participle": "Shone"
     },
     {
       "name": "shoelace",
@@ -3246,6 +3211,15 @@
         "Location"
       ],
       "ipa": "ˈsaɪdwɔːk"
+    },
+    {
+      "name": "singer",
+      "back": "Singer",
+      "front_note": "a person who sings",
+      "categories": [
+        "Job"
+      ],
+      "ipa": "ˈsɪŋə"
     },
     {
       "name": "skeleton",
@@ -3473,9 +3447,11 @@
       "back": "Spill",
       "front_note": "to drop a drink by mistake",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "spɪl"
+      "ipa": "spɪl",
+      "simple_past": "Spilt",
+      "past_participle": "Spilt"
     },
     {
       "name": "spin",
@@ -3862,6 +3838,15 @@
       "ipa": "ˈθɝ.məs"
     },
     {
+      "name": "thief",
+      "back": "Thief",
+      "front_note": "a person who steals",
+      "categories": [
+        "People"
+      ],
+      "ipa": "θiːf"
+    },
+    {
       "name": "thirsty",
       "back": "Thirsty",
       "front_note": "wanting a drink",
@@ -3941,6 +3926,24 @@
         "Adjectives"
       ],
       "ipa": "taɪəd"
+    },
+    {
+      "name": "today",
+      "back": "Today",
+      "front_note": "this day",
+      "categories": [
+        "Time"
+      ],
+      "ipa": "təˈdeɪ"
+    },
+    {
+      "name": "tomorrow",
+      "back": "Tomorrow",
+      "front_note": "the day after today",
+      "categories": [
+        "Time"
+      ],
+      "ipa": "təˈmɒrəʊ"
     },
     {
       "name": "toolbox",
@@ -4157,7 +4160,7 @@
     {
       "name": "wagon",
       "back": "Wagon",
-      "front_note": "a small cart that children pull",
+      "front_note": "one part of a train that carries goods",
       "categories": [
         "Transportation"
       ],
@@ -4359,6 +4362,15 @@
         "Verbs"
       ],
       "ipa": "jɔːn"
+    },
+    {
+      "name": "yesterday",
+      "back": "Yesterday",
+      "front_note": "the day before today",
+      "categories": [
+        "Time"
+      ],
+      "ipa": "ˈjɛstədeɪ"
     },
     {
       "name": "yo_yo",

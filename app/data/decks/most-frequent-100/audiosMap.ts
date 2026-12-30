@@ -47,6 +47,7 @@ export const audiosMap: { [key: string]: any } = {
     four: require('./audio/four.mp3'),
     fork: require('./audio/fork.mp3'),
     friends: require('./audio/friends.mp3'),
+    friends_mates: require('./audio/friends_mates.mp3'),
     frog: require('./audio/frog.mp3'),
     girl: require('./audio/girl.mp3'),
     goat: require('./audio/goat.mp3'),

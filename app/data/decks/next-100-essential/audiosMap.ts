@@ -42,6 +42,7 @@ export const audiosMap: { [key: string]: any } = {
     glasses: require('./audio/glasses.mp3'),
     glasses_goggles: require('./audio/glasses_goggles.mp3'),
     glove: require('./audio/glove.mp3'),
+    glove_mittens: require('./audio/glove_mittens.mp3'),
     good: require('./audio/good.mp3'),
     good_afternoon: require('./audio/good_afternoon.mp3'),
     good_evening: require('./audio/good_evening.mp3'),

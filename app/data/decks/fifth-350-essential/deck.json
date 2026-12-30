@@ -231,9 +231,11 @@
       "name": "bend",
       "back": "Bend",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "bɛnd"
+      "ipa": "bɛnd",
+      "simple_past": "Bent",
+      "past_participle": "Bent"
     },
     {
       "name": "between",
@@ -248,9 +250,11 @@
       "back": "Bite",
       "front_note": "To use your teeth to cut a small piece of food",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "bʌɪt"
+      "ipa": "bʌɪt",
+      "simple_past": "Bit",
+      "past_participle": "Bitten"
     },
     {
       "name": "boss",
@@ -747,9 +751,11 @@
       "name": "drink_verb",
       "back": "Drink",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "dɹɪŋk"
+      "ipa": "dɹɪŋk",
+      "simple_past": "Drank",
+      "past_participle": "Drunk"
     },
     {
       "name": "pill",
@@ -884,9 +890,11 @@
       "name": "fall_verb",
       "back": "Fall",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "fɔːl"
+      "ipa": "fɔːl",
+      "simple_past": "Fell",
+      "past_participle": "Fallen"
     },
     {
       "name": "famous",
@@ -1176,9 +1184,11 @@
       "back": "Hang",
       "front_note": "To put something on a hook or hanger so it stays up",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "heɪŋ"
+      "ipa": "heɪŋ",
+      "simple_past": "Hung",
+      "past_participle": "Hung"
     },
     {
       "name": "he",
@@ -1396,9 +1406,11 @@
       "back": "Learn",
       "front_note": "The student is getting knowledge from the book",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "lɜːn"
+      "ipa": "lɜːn",
+      "simple_past": "Learnt",
+      "past_participle": "Learnt"
     },
     {
       "name": "lemonade",
@@ -2300,9 +2312,11 @@
       "name": "shake",
       "back": "Shake",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "ˈʃeɪk"
+      "ipa": "ˈʃeɪk",
+      "simple_past": "Shook",
+      "past_participle": "Shaken"
     },
     {
       "name": "she",
@@ -2324,9 +2338,11 @@
       "name": "shoot",
       "back": "Shoot",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "ʃuːt"
+      "ipa": "ʃuːt",
+      "simple_past": "Shot",
+      "past_participle": "Shot"
     },
     {
       "name": "side",
@@ -2356,9 +2372,11 @@
       "name": "sing",
       "back": "Sing",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "sɪŋ"
+      "ipa": "sɪŋ",
+      "simple_past": "Sang",
+      "past_participle": "Sung"
     },
     {
       "name": "singlet",
@@ -2406,9 +2424,11 @@
       "name": "smell",
       "back": "Smell",
       "categories": [
-        "Verbs"
+        "Irregular Verbs"
       ],
-      "ipa": "smɛl"
+      "ipa": "smɛl",
+      "simple_past": "Smelt",
+      "past_participle": "Smelt"
     },
     {
       "name": "snickers",
@@ -2965,7 +2985,7 @@
     {
       "name": "yard",
       "back": "Yard",
-      "region": "UK",
+      "region": "US",
       "categories": [
         "Home"
       ],

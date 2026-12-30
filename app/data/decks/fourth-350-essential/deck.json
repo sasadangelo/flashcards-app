@@ -664,7 +664,8 @@
       "categories": [
         "Verbs"
       ],
-      "ipa": "daɪ"
+      "ipa": "daɪ",
+      "front_note": "to stop living"
     },
     {
       "name": "dig",
@@ -1158,8 +1159,8 @@
         "Irregular Verbs"
       ],
       "ipa": "ɡəʉ",
-      "simple_past": "went",
-      "past_participle": "gone"
+      "simple_past": "Went",
+      "past_participle": "Gone"
     },
     {
       "name": "god",
