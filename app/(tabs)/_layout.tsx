@@ -53,10 +53,8 @@ export default function TabLayout() {
       <Tabs.Screen
         name="study"
         options={{
-          // Non compare nella barra (href: null non lascia lo spazio vuoto che lasciava tabBarButton: () => null),
-          // e durante lo studio la barra è nascosta: si torna alla Home con il tasto indietro
+          // Non compare nella barra: href: null non lascia lo spazio vuoto che lasciava tabBarButton: () => null
           href: null,
-          tabBarStyle: { display: 'none' },
         }}
       />
       <Tabs.Screen
