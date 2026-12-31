@@ -1,6 +1,6 @@
 # WordBuddy roadmap
 
-WordBuddy today: 9 vocabulary decks, 3000 words with pictures, audio and IPA (release 0.0.8), and a Minimal Pair section with 3 decks, 144 pairs (next release).
+WordBuddy today: 9 vocabulary decks, 3000 words with pictures, audio and IPA (release 0.0.8), and a Minimal Pair section with 3 decks, 144 pairs (release 0.0.9).
 
 The goal is a complete English course for Italian speakers. The steps below are in the planned order.
 
