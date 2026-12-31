@@ -24,7 +24,8 @@ export default function StatsScreen() {
                 return;
             }
 
-            const allCards = decks.flatMap(deck => deck.cards);
+            // Il livello CEFR conta le parole conosciute: i Minimal Pair riusano le stesse parole
+            const allCards = decks.filter(deck => deck.section === 'vocabulary').flatMap(deck => deck.cards);
             const stats = await Stats.fromCards(allCards);
 
             setCardsStudied(stats.studied);

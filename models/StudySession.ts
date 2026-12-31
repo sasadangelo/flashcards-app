@@ -27,15 +27,17 @@ export class StudySession {
     async load() {
         logger.debug(`Loading cards for mode "${this.mode}"`);
         const config = await ConfigManager.getConfig();
+        const { section } = this.deck;
+        const limits = ConfigManager.getLimits(config, section);
 
         if (this.mode === 'review') {
-            const alreadyStudied = await ProgressTracker.getReviewCardsStudiedToday();
-            const remaining = Math.max(0, config.reviewLimit - alreadyStudied);
+            const alreadyStudied = await ProgressTracker.getReviewCardsStudiedToday(section);
+            const remaining = Math.max(0, limits.reviewLimit - alreadyStudied);
             logger.debug(`Already studied ${alreadyStudied} review cards. Remaining: ${remaining}`);
             this.cardsToStudy = remaining > 0 ? await this.deck.getReviewCards(remaining) : [];
         } else {
-            const alreadyStudied = await ProgressTracker.getNewCardsStudiedToday();
-            const remaining = Math.max(0, config.dailyLimit - alreadyStudied);
+            const alreadyStudied = await ProgressTracker.getNewCardsStudiedToday(section);
+            const remaining = Math.max(0, limits.dailyLimit - alreadyStudied);
             logger.debug(`Already studied ${alreadyStudied} new cards. Remaining: ${remaining}`);
             this.cardsToStudy = remaining > 0 ? await this.deck.getNewCards(remaining) : [];
         }
@@ -81,10 +83,10 @@ export class StudySession {
 
         // Incrementa solo se la risposta non è "again"
         if (this.mode === 'new') {
-            await ProgressTracker.incrementNewCardsStudied();
+            await ProgressTracker.incrementNewCardsStudied(this.deck.section);
             logger.debug('Incremented new cards studied');
         } else {
-            await ProgressTracker.incrementReviewCardsStudied();
+            await ProgressTracker.incrementReviewCardsStudied(this.deck.section);
             logger.debug('Incremented review cards studied');
         }
 

@@ -1,11 +1,14 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Constants from 'expo-constants';
+import type { SectionId } from '../constants/DeckData';
 
 export type CardOrder = 'sequential' | 'random';
 
 export type AppConfig = {
     dailyLimit: number;
     reviewLimit: number;
+    minimalPairsDailyLimit: number;
+    minimalPairsReviewLimit: number;
     autoAudio: boolean;
     cardOrder: CardOrder;
     mockDate?: string | null; // ISO string
@@ -14,6 +17,8 @@ export type AppConfig = {
 const DEFAULT_CONFIG: AppConfig = {
     dailyLimit: 20,
     reviewLimit: 50,
+    minimalPairsDailyLimit: 10,
+    minimalPairsReviewLimit: 10,
     autoAudio: true,
     cardOrder: 'random',
 };
@@ -26,6 +31,13 @@ export class ConfigManager {
             return { ...DEFAULT_CONFIG, ...JSON.parse(configString) };
         }
         return DEFAULT_CONFIG;
+    }
+
+    // Limiti giornalieri di una sezione: ogni sezione ha i suoi
+    static getLimits(config: AppConfig, section: SectionId): { dailyLimit: number; reviewLimit: number } {
+        return section === 'minimal-pairs'
+            ? { dailyLimit: config.minimalPairsDailyLimit, reviewLimit: config.minimalPairsReviewLimit }
+            : { dailyLimit: config.dailyLimit, reviewLimit: config.reviewLimit };
     }
 
     // Aggiorna solo i valori specificati nella configurazione
@@ -50,6 +62,10 @@ export class ConfigManager {
             'newCardsStudiedDate',
             'reviewCardsStudiedCount',
             'reviewCardsStudiedDate',
+            'minimal-pairs_newCardsStudiedCount',
+            'minimal-pairs_newCardsStudiedDate',
+            'minimal-pairs_reviewCardsStudiedCount',
+            'minimal-pairs_reviewCardsStudiedDate',
         ];
         const keysToRemove = [...cardKeys, ...progressKeys];
         console.log('Chiavi da rimuovere:', keysToRemove);

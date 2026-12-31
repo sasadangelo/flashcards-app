@@ -5,10 +5,18 @@ import { Alert, Button, ScrollView, StyleSheet, Switch, Text, TextInput, View } 
 import { SRS } from '../../models/SRS';
 import { AppConfig, CardOrder, ConfigManager } from '../../utils/ConfigManager';
 
+// "minimal_pair:eat/it:eat" -> "eat / it (eat)"
+const cardLabel = (name: string) => {
+    const pair = name.match(/^minimal_pair:(.+)\/(.+):(.+)$/);
+    return pair ? `${pair[1]} / ${pair[2]} (${pair[3]})` : name.replace(/_/g, ' ');
+};
+
 export default function SettingsScreen() {
     const [config, setConfig] = useState<AppConfig>({
         dailyLimit: 20,
         reviewLimit: 50,
+        minimalPairsDailyLimit: 10,
+        minimalPairsReviewLimit: 10,
         autoAudio: true,
         cardOrder: 'sequential',
     });
@@ -75,7 +83,7 @@ export default function SettingsScreen() {
 
     return (
         <ScrollView style={styles.scroll} contentContainerStyle={styles.container}>
-            <Text style={styles.label}>Limite carte nuove al giorno</Text>
+            <Text style={styles.label}>Vocabulary: limite carte nuove al giorno</Text>
             <TextInput
                 style={styles.input}
                 keyboardType="number-pad"
@@ -86,7 +94,7 @@ export default function SettingsScreen() {
                 }}
             />
 
-            <Text style={styles.label}>Limite carte da ripassare al giorno</Text>
+            <Text style={styles.label}>Vocabulary: limite carte da ripassare al giorno</Text>
             <TextInput
                 style={styles.input}
                 keyboardType="number-pad"
@@ -94,6 +102,28 @@ export default function SettingsScreen() {
                 onChangeText={text => {
                     const val = parseInt(text) || 0;
                     saveConfig({ reviewLimit: val });
+                }}
+            />
+
+            <Text style={styles.label}>Minimal Pair: limite carte nuove al giorno</Text>
+            <TextInput
+                style={styles.input}
+                keyboardType="number-pad"
+                value={config.minimalPairsDailyLimit.toString()}
+                onChangeText={text => {
+                    const val = parseInt(text) || 0;
+                    saveConfig({ minimalPairsDailyLimit: val });
+                }}
+            />
+
+            <Text style={styles.label}>Minimal Pair: limite carte da ripassare al giorno</Text>
+            <TextInput
+                style={styles.input}
+                keyboardType="number-pad"
+                value={config.minimalPairsReviewLimit.toString()}
+                onChangeText={text => {
+                    const val = parseInt(text) || 0;
+                    saveConfig({ minimalPairsReviewLimit: val });
                 }}
             />
 
@@ -132,7 +162,7 @@ export default function SettingsScreen() {
             )}
             {showSkipped && skippedCards.map(name => (
                 <View key={name} style={styles.skippedRow}>
-                    <Text style={styles.skippedName}>{name.replace(/_/g, ' ')}</Text>
+                    <Text style={styles.skippedName}>{cardLabel(name)}</Text>
                     <Button title="Ripristina" onPress={() => restoreCard(name)} color="#27ae60" />
                 </View>
             ))}

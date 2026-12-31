@@ -22,12 +22,12 @@ def audio_keys(card: dict) -> dict[str, str]:
 
 
 def tts(text: str, path: str, retries: int = 5) -> None:
-    """Save English gTTS audio to path, unless the file exists; retry on network errors."""
+    """Save British English gTTS audio to path, unless the file exists; retry on network errors."""
     if os.path.exists(path):
         return
     for attempt in range(retries):
         try:
-            gTTS(text=text, lang="en", slow=False).save(path)
+            gTTS(text=text, lang="en", tld="co.uk", slow=False).save(path)
             return
         except Exception as e:  # gTTS raises several error types on network failures
             print(f"retry {attempt} {path}: {e}")

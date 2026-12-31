@@ -13,6 +13,7 @@ You can install the app on your Android phone by downloading the APK of the [lat
 ## Key Features
 
 - Learn and practice 3000 common English words, grouped in 9 decks from easiest to hardest
+- Train your ear with 144 minimal pairs (eat/it, sheep/ship): listen and tell which word you heard
 - Enhance your listening and pronunciation skills
 - Visual and auditory association to improve retention
 - Smart repetition scheduling via SRS to maximize memory consolidation

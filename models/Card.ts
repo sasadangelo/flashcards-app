@@ -1,6 +1,13 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import log from '../utils/logger';
 
+// Una delle due parole di un Minimal Pair: immagine e audio sono quelli della carta di vocabolario
+export interface PairWord {
+    word: string;
+    deck: string; // slug del deck di vocabolario
+    name: string; // nome della carta in quel deck
+}
+
 // Dati base letti da JSON, senza deckSlug
 export interface CardData {
     name: string;
@@ -18,6 +25,9 @@ export interface CardData {
     // Irregular verb fields
     simple_past?: string;
     past_participle?: string;
+    // Minimal Pair: le due parole mostrate e l'indice di quella da riconoscere
+    pair?: PairWord[];
+    answer?: number;
 }
 
 const logger = log.extend('Card');
@@ -38,8 +48,10 @@ export class Card {
     // Irregular verb fields
     simple_past?: string;
     past_participle?: string;
+    pair?: PairWord[];
+    answer?: number;
 
-    constructor({ name, back, front_note, abbreviation, synonyms, back_note, region, nationality, languages, plural, ipa, categories, simple_past, past_participle }: CardData) {
+    constructor({ name, back, front_note, abbreviation, synonyms, back_note, region, nationality, languages, plural, ipa, categories, simple_past, past_participle, pair, answer }: CardData) {
         this.name = name;
         this.back = back;
         this.front_note = front_note;
@@ -54,6 +66,8 @@ export class Card {
         this.categories = categories;
         this.simple_past = simple_past;
         this.past_participle = past_participle;
+        this.pair = pair;
+        this.answer = answer;
     }
 
     async getNextReviewDate(): Promise<Date | null> {

@@ -2,6 +2,7 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { StudySession } from '../../models/StudySession';
 import { StudySessionManager } from '../../models/StudySessionManager';
+import { ConfigManager } from '../../utils/ConfigManager';
 import { useDecks } from './DeckContext';
 
 interface StudySessionContextType {
@@ -23,16 +24,18 @@ export const StudySessionProvider: React.FC<{ children: React.ReactNode }> = ({ 
         if (!manager && decks.length > 0) {
             console.log('StudySessionProvider: initializing manager with decks:', decks.map(d => d.name));
 
-            const newManager = new StudySessionManager(decks, {
-                dailyLimit: 20,   // esempio: limite carte nuove giornaliere
-                reviewLimit: 30,  // esempio: limite carte da ripasso giornaliere
-            });
-
             // Carichiamo subito tutte le sessioni
-            newManager.loadAllSessions().then(() => {
+            const load = async () => {
+                const config = await ConfigManager.getConfig();
+                const newManager = new StudySessionManager(decks, {
+                    vocabulary: ConfigManager.getLimits(config, 'vocabulary'),
+                    'minimal-pairs': ConfigManager.getLimits(config, 'minimal-pairs'),
+                });
+                await newManager.loadAllSessions();
                 console.log('StudySessionProvider: sessions loaded', newManager.getSessions().length);
                 setManager(newManager);
-            });
+            };
+            load();
         }
     }, [decks, manager]);
 

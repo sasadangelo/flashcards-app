@@ -10,7 +10,7 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈɛəpleɪn",
+      "ipa": "ˈeəpleɪn",
       "region": "US"
     },
     {
@@ -37,7 +37,7 @@
       "categories": [
         "Adjectives"
       ],
-      "ipa": "bæːd"
+      "ipa": "bæd"
     },
     {
       "name": "back_body",
@@ -69,7 +69,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈbiː"
+      "ipa": "biː"
     },
     {
       "name": "bell",
@@ -77,7 +77,7 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "bɛl"
+      "ipa": "bel"
     },
     {
       "name": "boat",
@@ -101,7 +101,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈbɑ.təl"
+      "ipa": "ˈbɒtəl"
     },
     {
       "name": "brother",
@@ -109,7 +109,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈbɹɐðɘ(ɹ)"
+      "ipa": "ˈbrʌðə"
     },
     {
       "name": "bus",
@@ -117,7 +117,7 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "bɐs"
+      "ipa": "bʌs"
     },
     {
       "name": "chick",
@@ -125,7 +125,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "t͡ʃɪk"
+      "ipa": "tʃɪk"
     },
     {
       "name": "city",
@@ -133,7 +133,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "sɪtɪ"
+      "ipa": "ˈsɪti"
     },
     {
       "name": "color",
@@ -141,7 +141,7 @@
       "categories": [
         "Colors"
       ],
-      "ipa": "ˈkʌl.ə(ɹ)",
+      "ipa": "ˈkʌlə",
       "region": "US"
     },
     {
@@ -150,7 +150,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈkrɪk.ɪt"
+      "ipa": "ˈkrɪkɪt"
     },
     {
       "name": "cupboard",
@@ -158,7 +158,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈkʌb.əd",
+      "ipa": "ˈkʌbəd",
       "synonyms": [
         "Closet",
         "Wardrobe"
@@ -170,7 +170,7 @@
       "categories": [
         "Verbs"
       ],
-      "ipa": "dæːns"
+      "ipa": "dɑːns"
     },
     {
       "name": "dress",
@@ -178,7 +178,7 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "dɹɛs"
+      "ipa": "dres"
     },
     {
       "name": "drum",
@@ -186,7 +186,7 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ˈdɹʌm"
+      "ipa": "drʌm"
     },
     {
       "name": "ear",
@@ -194,7 +194,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "ɪər"
+      "ipa": "ɪə"
     },
     {
       "name": "eighteen",
@@ -202,7 +202,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈeɪ.tiːn"
+      "ipa": "ˌeɪˈtiːn"
     },
     {
       "name": "eleven",
@@ -210,7 +210,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ɪˈlev.ən"
+      "ipa": "ɪˈlevən"
     },
     {
       "name": "eye",
@@ -235,7 +235,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "fɪfˈtiːn"
+      "ipa": "ˌfɪfˈtiːn"
     },
     {
       "name": "finger",
@@ -243,7 +243,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "ˈfɪŋəɹ"
+      "ipa": "ˈfɪŋɡə"
     },
     {
       "name": "foot_noun",
@@ -253,7 +253,7 @@
         "Body",
         "Irregular Nouns"
       ],
-      "ipa": "fʊt̚"
+      "ipa": "fʊt"
     },
     {
       "name": "fourteen",
@@ -261,7 +261,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈfɔː.tiːn"
+      "ipa": "ˌfɔːˈtiːn"
     },
     {
       "name": "fox",
@@ -286,7 +286,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈɡɑː.dən"
+      "ipa": "ˈɡɑːdən"
     },
     {
       "name": "giraffe",
@@ -294,7 +294,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "dʒɪˈɹɑːf"
+      "ipa": "dʒɪˈrɑːf"
     },
     {
       "name": "glasses",
@@ -302,7 +302,7 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈɡlasɪz",
+      "ipa": "ˈɡlɑːsɪz",
       "synonyms": [
         "Goggles"
       ]
@@ -334,7 +334,7 @@
       "categories": [
         "Society"
       ],
-      "ipa": "ˌɡʊd ˌɑːf.təˈnuːn"
+      "ipa": "ɡʊd ˌɑːftəˈnuːn"
     },
     {
       "name": "good_evening",
@@ -343,7 +343,7 @@
       "categories": [
         "Society"
       ],
-      "ipa": "ˌɡʊd ˈiːv.nɪŋ"
+      "ipa": "ɡʊd ˈiːvnɪŋ"
     },
     {
       "name": "good_morning",
@@ -352,7 +352,7 @@
       "categories": [
         "Society"
       ],
-      "ipa": "ˌɡʊd ˈmɔː.nɪŋ"
+      "ipa": "ɡʊd ˈmɔːnɪŋ"
     },
     {
       "name": "good_night",
@@ -361,7 +361,7 @@
       "categories": [
         "Society"
       ],
-      "ipa": "ˌɡʊd ˈnaɪt"
+      "ipa": "ɡʊd naɪt"
     },
     {
       "name": "goodbye",
@@ -371,7 +371,7 @@
       "categories": [
         "Society"
       ],
-      "ipa": "ɡʊdˈbaɪ"
+      "ipa": "ˌɡʊdˈbaɪ"
     },
     {
       "name": "grey",
@@ -380,7 +380,7 @@
       "categories": [
         "Colors"
       ],
-      "ipa": "ɡɹeɪ"
+      "ipa": "ɡreɪ"
     },
     {
       "name": "hair",
@@ -388,7 +388,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "heː"
+      "ipa": "heə"
     },
     {
       "name": "hand",
@@ -405,7 +405,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "hɛd"
+      "ipa": "hed"
     },
     {
       "name": "heart",
@@ -421,7 +421,7 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈheliˌkɔptə(ɹ)"
+      "ipa": "ˈhelɪkɒptə"
     },
     {
       "name": "hello",
@@ -430,7 +430,7 @@
       "categories": [
         "Society"
       ],
-      "ipa": "heˈləʊ"
+      "ipa": "həˈləʊ"
     },
     {
       "name": "house",
@@ -441,7 +441,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "hʌʊs"
+      "ipa": "haʊs"
     },
     {
       "name": "ice",
@@ -449,7 +449,7 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "ʌɪs"
+      "ipa": "aɪs"
     },
     {
       "name": "knee",
@@ -465,7 +465,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "leɪɡ"
+      "ipa": "leɡ"
     },
     {
       "name": "lemon",
@@ -473,7 +473,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈlɛmən"
+      "ipa": "ˈlemən"
     },
     {
       "name": "marker",
@@ -481,7 +481,7 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ˈmɑː.kər"
+      "ipa": "ˈmɑːkə"
     },
     {
       "name": "mountain",
@@ -497,7 +497,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "mʌʊθ"
+      "ipa": "maʊθ"
     },
     {
       "name": "music",
@@ -513,7 +513,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "nɛk"
+      "ipa": "nek"
     },
     {
       "name": "nineteen",
@@ -521,7 +521,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "naɪnˈtiːn"
+      "ipa": "ˌnaɪnˈtiːn"
     },
     {
       "name": "no",
@@ -546,7 +546,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈnəʊtˌbʊk"
+      "ipa": "ˈnəʊtbʊk"
     },
     {
       "name": "pants",
@@ -563,7 +563,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "paːk"
+      "ipa": "pɑːk"
     },
     {
       "name": "parrot",
@@ -571,7 +571,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈpæɹət"
+      "ipa": "ˈpærət"
     },
     {
       "name": "pear",
@@ -579,7 +579,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "peər"
+      "ipa": "peə"
     },
     {
       "name": "pencil",
@@ -587,7 +587,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈpɛnsɪl"
+      "ipa": "ˈpensəl"
     },
     {
       "name": "pencil_case",
@@ -595,7 +595,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈpɛnsɪl"
+      "ipa": "ˈpensəl keɪs"
     },
     {
       "name": "pizza",
@@ -603,7 +603,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈpiːt.sə"
+      "ipa": "ˈpiːtsə"
     },
     {
       "name": "rainbow",
@@ -611,7 +611,7 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "ˈɹeɪnbəʊ"
+      "ipa": "ˈreɪnbəʊ"
     },
     {
       "name": "river",
@@ -619,7 +619,7 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "ˈɹɪvə"
+      "ipa": "ˈrɪvə"
     },
     {
       "name": "rubber",
@@ -628,7 +628,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈrʌb.ər"
+      "ipa": "ˈrʌbə"
     },
     {
       "name": "ruler",
@@ -636,7 +636,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈɹuːlə(ɹ)"
+      "ipa": "ˈruːlə"
     },
     {
       "name": "seventeen",
@@ -644,7 +644,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɛv.ən.tiːn"
+      "ipa": "ˌsevənˈtiːn"
     },
     {
       "name": "sharpener",
@@ -652,7 +652,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈʃɑː(ɹ)pənə(ɹ)"
+      "ipa": "ˈʃɑːpənə"
     },
     {
       "name": "ship",
@@ -684,7 +684,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈsɪs.tə"
+      "ipa": "ˈsɪstə"
     },
     {
       "name": "sixteen",
@@ -692,7 +692,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɪks.tiːn"
+      "ipa": "ˌsɪksˈtiːn"
     },
     {
       "name": "skirt",
@@ -741,7 +741,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈspaɪ.dər"
+      "ipa": "ˈspaɪdə"
     },
     {
       "name": "street",
@@ -752,7 +752,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "stɹiːt"
+      "ipa": "striːt"
     },
     {
       "name": "thirteen",
@@ -794,7 +794,7 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "tɹeɪn"
+      "ipa": "treɪn"
     },
     {
       "name": "turtle",
@@ -802,7 +802,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈtɜː.təl"
+      "ipa": "ˈtɜːtəl"
     },
     {
       "name": "twelve",
@@ -810,7 +810,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "twɛlv"
+      "ipa": "twelv"
     },
     {
       "name": "twenty",
@@ -818,7 +818,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈtwɛnti"
+      "ipa": "ˈtwenti"
     },
     {
       "name": "wind",
@@ -827,7 +827,7 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "ˈwaɪnd"
+      "ipa": "wɪnd"
     },
     {
       "name": "yes",
@@ -836,7 +836,7 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "jɛs"
+      "ipa": "jes"
     },
     {
       "name": "zero",
@@ -844,7 +844,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈzɪəɹəʊ"
+      "ipa": "ˈzɪərəʊ"
     }
   ]
 }

@@ -1,0 +1,2443 @@
+{
+  "group": "Flashcard Inglese",
+  "name": "Consonanti",
+  "slug": "minimal-pairs-consonants",
+  "cards": [
+    {
+      "name": "minimal_pair:hair/air:hair",
+      "back": "Hair",
+      "ipa": "heə",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hair",
+          "deck": "next-100-essential",
+          "name": "hair"
+        },
+        {
+          "word": "Air",
+          "deck": "fourth-350-essential",
+          "name": "air"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:heart/art:heart",
+      "back": "Heart",
+      "ipa": "hɑːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heart",
+          "deck": "next-100-essential",
+          "name": "heart"
+        },
+        {
+          "word": "Art",
+          "deck": "fourth-350-essential",
+          "name": "art"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:heat/eat:eat",
+      "back": "Eat",
+      "ipa": "iːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heat",
+          "deck": "fourth-350-essential",
+          "name": "heat"
+        },
+        {
+          "word": "Eat",
+          "deck": "fourth-350-essential",
+          "name": "eat"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:hate/eight:eight",
+      "back": "Eight",
+      "ipa": "eɪt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hate",
+          "deck": "seventh-500-essential",
+          "name": "hate"
+        },
+        {
+          "word": "Eight",
+          "deck": "most-frequent-100",
+          "name": "eight"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:heel/eel:eel",
+      "back": "Eel",
+      "ipa": "iːl",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heel",
+          "deck": "seventh-500-essential",
+          "name": "heel"
+        },
+        {
+          "word": "Eel",
+          "deck": "sixth-500-essential",
+          "name": "eel"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:hedge/edge:edge",
+      "back": "Edge",
+      "ipa": "edʒ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hedge",
+          "deck": "seventh-500-essential",
+          "name": "hedge"
+        },
+        {
+          "word": "Edge",
+          "deck": "fourth-350-essential",
+          "name": "edge"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:high/eye:eye",
+      "back": "Eye",
+      "ipa": "aɪ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "High",
+          "deck": "fifth-350-essential",
+          "name": "high"
+        },
+        {
+          "word": "Eye",
+          "deck": "next-100-essential",
+          "name": "eye"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:hit/it:it",
+      "back": "It",
+      "ipa": "ɪt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hit",
+          "deck": "seventh-500-essential",
+          "name": "hit"
+        },
+        {
+          "word": "It",
+          "deck": "fifth-350-essential",
+          "name": "it"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:hold/old:old",
+      "back": "Old",
+      "ipa": "əʊld",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hold",
+          "deck": "seventh-500-essential",
+          "name": "hold"
+        },
+        {
+          "word": "Old",
+          "deck": "fourth-350-essential",
+          "name": "old_person"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:howl/owl:howl",
+      "back": "Howl",
+      "ipa": "haʊl",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Howl",
+          "deck": "sixth-500-essential",
+          "name": "howl"
+        },
+        {
+          "word": "Owl",
+          "deck": "sixth-500-essential",
+          "name": "owl"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:three/tree:tree",
+      "back": "Tree",
+      "ipa": "triː",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Three",
+          "deck": "most-frequent-100",
+          "name": "three"
+        },
+        {
+          "word": "Tree",
+          "deck": "most-frequent-100",
+          "name": "tree"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:booth/boot:booth",
+      "back": "Booth",
+      "ipa": "buːð",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Booth",
+          "deck": "eighth-500-essential",
+          "name": "booth"
+        },
+        {
+          "word": "Boot",
+          "deck": "fourth-350-essential",
+          "name": "boot"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:thorn/torn:torn",
+      "back": "Torn",
+      "ipa": "tɔːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thorn",
+          "deck": "seventh-500-essential",
+          "name": "thorn"
+        },
+        {
+          "word": "Torn",
+          "deck": "eighth-500-essential",
+          "name": "torn"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:mouth/mouse:mouth",
+      "back": "Mouth",
+      "ipa": "maʊθ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Mouth",
+          "deck": "next-100-essential",
+          "name": "mouth"
+        },
+        {
+          "word": "Mouse",
+          "deck": "most-frequent-100",
+          "name": "mouse"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:think/sink:sink",
+      "back": "Sink",
+      "ipa": "sɪŋk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Think",
+          "deck": "fifth-350-essential",
+          "name": "think"
+        },
+        {
+          "word": "Sink",
+          "deck": "fifth-350-essential",
+          "name": "sink"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:thick/sick:thick",
+      "back": "Thick",
+      "ipa": "θɪk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thick",
+          "deck": "fifth-350-essential",
+          "name": "thick"
+        },
+        {
+          "word": "Sick",
+          "deck": "fourth-350-essential",
+          "name": "sick"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:path/pass:path",
+      "back": "Path",
+      "ipa": "pɑːθ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Path",
+          "deck": "eighth-500-essential",
+          "name": "path"
+        },
+        {
+          "word": "Pass",
+          "deck": "fifth-350-essential",
+          "name": "pass"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:moth/moss:moth",
+      "back": "Moth",
+      "ipa": "mɒθ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Moth",
+          "deck": "seventh-500-essential",
+          "name": "moth"
+        },
+        {
+          "word": "Moss",
+          "deck": "seventh-500-essential",
+          "name": "moss"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:thin/fin:thin",
+      "back": "Thin",
+      "ipa": "θɪn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thin",
+          "deck": "fourth-350-essential",
+          "name": "thin"
+        },
+        {
+          "word": "Fin",
+          "deck": "seventh-500-essential",
+          "name": "fin"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:death/deaf:deaf",
+      "back": "Deaf",
+      "ipa": "def",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Death",
+          "deck": "fourth-350-essential",
+          "name": "death"
+        },
+        {
+          "word": "Deaf",
+          "deck": "sixth-500-essential",
+          "name": "deaf"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:they/day:day",
+      "back": "Day",
+      "ipa": "deɪ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "They",
+          "deck": "fifth-350-essential",
+          "name": "they"
+        },
+        {
+          "word": "Day",
+          "deck": "fourth-350-essential",
+          "name": "day_time"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:sheep/cheap:sheep",
+      "back": "Sheep",
+      "ipa": "ʃiːp",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Sheep",
+          "deck": "most-frequent-100",
+          "name": "sheep"
+        },
+        {
+          "word": "Cheap",
+          "deck": "fifth-350-essential",
+          "name": "cheap"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:wash/watch:watch",
+      "back": "Watch",
+      "ipa": "wɒtʃ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wash",
+          "deck": "fifth-350-essential",
+          "name": "wash"
+        },
+        {
+          "word": "Watch",
+          "deck": "fifth-350-essential",
+          "name": "watch"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:cash/catch:catch",
+      "back": "Catch",
+      "ipa": "kætʃ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Cash",
+          "deck": "fifth-350-essential",
+          "name": "cash"
+        },
+        {
+          "word": "Catch",
+          "deck": "fourth-350-essential",
+          "name": "catch"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:share/chair:chair",
+      "back": "Chair",
+      "ipa": "tʃeə",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Share",
+          "deck": "seventh-500-essential",
+          "name": "share"
+        },
+        {
+          "word": "Chair",
+          "deck": "most-frequent-100",
+          "name": "chair"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:shop/chop:chop",
+      "back": "Chop",
+      "ipa": "tʃɒp",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Shop",
+          "deck": "fourth-350-essential",
+          "name": "shop"
+        },
+        {
+          "word": "Chop",
+          "deck": "seventh-500-essential",
+          "name": "chop"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:shoe/chew:chew",
+      "back": "Chew",
+      "ipa": "tʃuː",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Shoe",
+          "deck": "most-frequent-100",
+          "name": "shoe"
+        },
+        {
+          "word": "Chew",
+          "deck": "seventh-500-essential",
+          "name": "chew"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:vest/west:vest",
+      "back": "Vest",
+      "ipa": "vest",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Vest",
+          "deck": "sixth-500-essential",
+          "name": "vest"
+        },
+        {
+          "word": "West",
+          "deck": "fourth-350-essential",
+          "name": "west"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:vine/wine:wine",
+      "back": "Wine",
+      "ipa": "waɪn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Vine",
+          "deck": "eighth-500-essential",
+          "name": "vine"
+        },
+        {
+          "word": "Wine",
+          "deck": "fourth-350-essential",
+          "name": "wine"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:vet/wet:wet",
+      "back": "Wet",
+      "ipa": "wet",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Vet",
+          "deck": "seventh-500-essential",
+          "name": "vet"
+        },
+        {
+          "word": "Wet",
+          "deck": "fourth-350-essential",
+          "name": "wet"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:veil/whale:veil",
+      "back": "Veil",
+      "ipa": "veɪl",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Veil",
+          "deck": "eighth-500-essential",
+          "name": "veil"
+        },
+        {
+          "word": "Whale",
+          "deck": "fourth-350-essential",
+          "name": "whale"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:wing/win:wing",
+      "back": "Wing",
+      "ipa": "wɪŋ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wing",
+          "deck": "fourth-350-essential",
+          "name": "wing"
+        },
+        {
+          "word": "Win",
+          "deck": "fifth-350-essential",
+          "name": "win"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:sing/sink:sink",
+      "back": "Sink",
+      "ipa": "sɪŋk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Sing",
+          "deck": "fifth-350-essential",
+          "name": "sing"
+        },
+        {
+          "word": "Sink",
+          "deck": "fifth-350-essential",
+          "name": "sink"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:wing/wink:wink",
+      "back": "Wink",
+      "ipa": "wɪŋk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wing",
+          "deck": "fourth-350-essential",
+          "name": "wing"
+        },
+        {
+          "word": "Wink",
+          "deck": "eighth-500-essential",
+          "name": "wink"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:loose/lose:loose",
+      "back": "Loose",
+      "ipa": "luːs",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Loose",
+          "deck": "fifth-350-essential",
+          "name": "loose"
+        },
+        {
+          "word": "Lose",
+          "deck": "fifth-350-essential",
+          "name": "lose"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:race/raise:raise",
+      "back": "Raise",
+      "ipa": "reɪz",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Race",
+          "deck": "fifth-350-essential",
+          "name": "race"
+        },
+        {
+          "word": "Raise",
+          "deck": "eighth-500-essential",
+          "name": "raise"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:face/phase:face",
+      "back": "Face",
+      "ipa": "feɪs",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Face",
+          "deck": "next-100-essential",
+          "name": "face"
+        },
+        {
+          "word": "Phase",
+          "deck": "sixth-500-essential",
+          "name": "phase"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:seat/seed:seat",
+      "back": "Seat",
+      "ipa": "siːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Seat",
+          "deck": "fifth-350-essential",
+          "name": "seat"
+        },
+        {
+          "word": "Seed",
+          "deck": "fourth-350-essential",
+          "name": "seed"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:bat/bad:bad",
+      "back": "Bad",
+      "ipa": "bæd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Bat",
+          "deck": "next-100-essential",
+          "name": "bat"
+        },
+        {
+          "word": "Bad",
+          "deck": "next-100-essential",
+          "name": "bad"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:cart/card:card",
+      "back": "Card",
+      "ipa": "kɑːd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Cart",
+          "deck": "ninth-500-essential",
+          "name": "cart"
+        },
+        {
+          "word": "Card",
+          "deck": "fourth-350-essential",
+          "name": "card"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:pick/pig:pig",
+      "back": "Pig",
+      "ipa": "pɪɡ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Pick",
+          "deck": "seventh-500-essential",
+          "name": "pick"
+        },
+        {
+          "word": "Pig",
+          "deck": "most-frequent-100",
+          "name": "pig"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:lock/log:lock",
+      "back": "Lock",
+      "ipa": "lɒk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Lock",
+          "deck": "fourth-350-essential",
+          "name": "lock"
+        },
+        {
+          "word": "Log",
+          "deck": "fourth-350-essential",
+          "name": "log"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:heart/hard:heart",
+      "back": "Heart",
+      "ipa": "hɑːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heart",
+          "deck": "next-100-essential",
+          "name": "heart"
+        },
+        {
+          "word": "Hard",
+          "deck": "fourth-350-essential",
+          "name": "hard"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:bright/bride:bride",
+      "back": "Bride",
+      "ipa": "braɪd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Bright",
+          "deck": "seventh-500-essential",
+          "name": "bright"
+        },
+        {
+          "word": "Bride",
+          "deck": "sixth-500-essential",
+          "name": "bride"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:white/wide:wide",
+      "back": "Wide",
+      "ipa": "waɪd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "White",
+          "deck": "most-frequent-100",
+          "name": "white"
+        },
+        {
+          "word": "Wide",
+          "deck": "fifth-350-essential",
+          "name": "wide"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:right/ride:ride",
+      "back": "Ride",
+      "ipa": "raɪd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Right",
+          "deck": "fourth-350-essential",
+          "name": "right"
+        },
+        {
+          "word": "Ride",
+          "deck": "fourth-350-essential",
+          "name": "ride"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:cup/cub:cub",
+      "back": "Cub",
+      "ipa": "kʌb",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Cup",
+          "deck": "most-frequent-100",
+          "name": "cup"
+        },
+        {
+          "word": "Cub",
+          "deck": "eighth-500-essential",
+          "name": "cub"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:beat/bead:beat",
+      "back": "Beat",
+      "ipa": "biːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Beat",
+          "deck": "fourth-350-essential",
+          "name": "beat"
+        },
+        {
+          "word": "Bead",
+          "deck": "sixth-500-essential",
+          "name": "bead"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:wheat/weed:weed",
+      "back": "Weed",
+      "ipa": "wiːd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wheat",
+          "deck": "eighth-500-essential",
+          "name": "wheat"
+        },
+        {
+          "word": "Weed",
+          "deck": "eighth-500-essential",
+          "name": "weed"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:surf/serve:serve",
+      "back": "Serve",
+      "ipa": "sɜːv",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Surf",
+          "deck": "fifth-350-essential",
+          "name": "surf"
+        },
+        {
+          "word": "Serve",
+          "deck": "eighth-500-essential",
+          "name": "serve"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:year/ear:year",
+      "back": "Year",
+      "ipa": "jɪə",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Year",
+          "deck": "fourth-350-essential",
+          "name": "year"
+        },
+        {
+          "word": "Ear",
+          "deck": "next-100-essential",
+          "name": "ear"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:thirteen/thirty:thirteen",
+      "back": "Thirteen",
+      "ipa": "ˌθɜːˈtiːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thirteen",
+          "deck": "next-100-essential",
+          "name": "thirteen"
+        },
+        {
+          "word": "Thirty",
+          "deck": "third-100-essential",
+          "name": "thirty"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:fourteen/forty:fourteen",
+      "back": "Fourteen",
+      "ipa": "ˌfɔːˈtiːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Fourteen",
+          "deck": "next-100-essential",
+          "name": "fourteen"
+        },
+        {
+          "word": "Forty",
+          "deck": "third-100-essential",
+          "name": "forty"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:fifteen/fifty:fifty",
+      "back": "Fifty",
+      "ipa": "ˈfɪfti",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Fifteen",
+          "deck": "next-100-essential",
+          "name": "fifteen"
+        },
+        {
+          "word": "Fifty",
+          "deck": "third-100-essential",
+          "name": "fifty"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:sixteen/sixty:sixteen",
+      "back": "Sixteen",
+      "ipa": "ˌsɪksˈtiːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Sixteen",
+          "deck": "next-100-essential",
+          "name": "sixteen"
+        },
+        {
+          "word": "Sixty",
+          "deck": "third-100-essential",
+          "name": "sixty"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:seventeen/seventy:seventy",
+      "back": "Seventy",
+      "ipa": "ˈsevənti",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Seventeen",
+          "deck": "next-100-essential",
+          "name": "seventeen"
+        },
+        {
+          "word": "Seventy",
+          "deck": "third-100-essential",
+          "name": "seventy"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:eighteen/eighty:eighteen",
+      "back": "Eighteen",
+      "ipa": "ˌeɪˈtiːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Eighteen",
+          "deck": "next-100-essential",
+          "name": "eighteen"
+        },
+        {
+          "word": "Eighty",
+          "deck": "third-100-essential",
+          "name": "eighty"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:nineteen/ninety:ninety",
+      "back": "Ninety",
+      "ipa": "ˈnaɪnti",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Nineteen",
+          "deck": "next-100-essential",
+          "name": "nineteen"
+        },
+        {
+          "word": "Ninety",
+          "deck": "third-100-essential",
+          "name": "ninety"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:hair/air:air",
+      "back": "Air",
+      "ipa": "eə",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hair",
+          "deck": "next-100-essential",
+          "name": "hair"
+        },
+        {
+          "word": "Air",
+          "deck": "fourth-350-essential",
+          "name": "air"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:heart/art:art",
+      "back": "Art",
+      "ipa": "ɑːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heart",
+          "deck": "next-100-essential",
+          "name": "heart"
+        },
+        {
+          "word": "Art",
+          "deck": "fourth-350-essential",
+          "name": "art"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:heat/eat:heat",
+      "back": "Heat",
+      "ipa": "hiːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heat",
+          "deck": "fourth-350-essential",
+          "name": "heat"
+        },
+        {
+          "word": "Eat",
+          "deck": "fourth-350-essential",
+          "name": "eat"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:hate/eight:hate",
+      "back": "Hate",
+      "ipa": "heɪt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hate",
+          "deck": "seventh-500-essential",
+          "name": "hate"
+        },
+        {
+          "word": "Eight",
+          "deck": "most-frequent-100",
+          "name": "eight"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:heel/eel:heel",
+      "back": "Heel",
+      "ipa": "hiːl",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heel",
+          "deck": "seventh-500-essential",
+          "name": "heel"
+        },
+        {
+          "word": "Eel",
+          "deck": "sixth-500-essential",
+          "name": "eel"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:hedge/edge:hedge",
+      "back": "Hedge",
+      "ipa": "hedʒ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hedge",
+          "deck": "seventh-500-essential",
+          "name": "hedge"
+        },
+        {
+          "word": "Edge",
+          "deck": "fourth-350-essential",
+          "name": "edge"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:high/eye:high",
+      "back": "High",
+      "ipa": "haɪ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "High",
+          "deck": "fifth-350-essential",
+          "name": "high"
+        },
+        {
+          "word": "Eye",
+          "deck": "next-100-essential",
+          "name": "eye"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:hit/it:hit",
+      "back": "Hit",
+      "ipa": "hɪt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hit",
+          "deck": "seventh-500-essential",
+          "name": "hit"
+        },
+        {
+          "word": "It",
+          "deck": "fifth-350-essential",
+          "name": "it"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:hold/old:hold",
+      "back": "Hold",
+      "ipa": "həʊld",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Hold",
+          "deck": "seventh-500-essential",
+          "name": "hold"
+        },
+        {
+          "word": "Old",
+          "deck": "fourth-350-essential",
+          "name": "old_person"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:howl/owl:owl",
+      "back": "Owl",
+      "ipa": "aʊl",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Howl",
+          "deck": "sixth-500-essential",
+          "name": "howl"
+        },
+        {
+          "word": "Owl",
+          "deck": "sixth-500-essential",
+          "name": "owl"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:three/tree:three",
+      "back": "Three",
+      "ipa": "θriː",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Three",
+          "deck": "most-frequent-100",
+          "name": "three"
+        },
+        {
+          "word": "Tree",
+          "deck": "most-frequent-100",
+          "name": "tree"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:booth/boot:boot",
+      "back": "Boot",
+      "ipa": "buːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Booth",
+          "deck": "eighth-500-essential",
+          "name": "booth"
+        },
+        {
+          "word": "Boot",
+          "deck": "fourth-350-essential",
+          "name": "boot"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:thorn/torn:thorn",
+      "back": "Thorn",
+      "ipa": "θɔːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thorn",
+          "deck": "seventh-500-essential",
+          "name": "thorn"
+        },
+        {
+          "word": "Torn",
+          "deck": "eighth-500-essential",
+          "name": "torn"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:mouth/mouse:mouse",
+      "back": "Mouse",
+      "ipa": "maʊs",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Mouth",
+          "deck": "next-100-essential",
+          "name": "mouth"
+        },
+        {
+          "word": "Mouse",
+          "deck": "most-frequent-100",
+          "name": "mouse"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:think/sink:think",
+      "back": "Think",
+      "ipa": "θɪŋk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Think",
+          "deck": "fifth-350-essential",
+          "name": "think"
+        },
+        {
+          "word": "Sink",
+          "deck": "fifth-350-essential",
+          "name": "sink"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:thick/sick:sick",
+      "back": "Sick",
+      "ipa": "sɪk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thick",
+          "deck": "fifth-350-essential",
+          "name": "thick"
+        },
+        {
+          "word": "Sick",
+          "deck": "fourth-350-essential",
+          "name": "sick"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:path/pass:pass",
+      "back": "Pass",
+      "ipa": "pɑːs",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Path",
+          "deck": "eighth-500-essential",
+          "name": "path"
+        },
+        {
+          "word": "Pass",
+          "deck": "fifth-350-essential",
+          "name": "pass"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:moth/moss:moss",
+      "back": "Moss",
+      "ipa": "mɒs",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Moth",
+          "deck": "seventh-500-essential",
+          "name": "moth"
+        },
+        {
+          "word": "Moss",
+          "deck": "seventh-500-essential",
+          "name": "moss"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:thin/fin:fin",
+      "back": "Fin",
+      "ipa": "fɪn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thin",
+          "deck": "fourth-350-essential",
+          "name": "thin"
+        },
+        {
+          "word": "Fin",
+          "deck": "seventh-500-essential",
+          "name": "fin"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:death/deaf:death",
+      "back": "Death",
+      "ipa": "deθ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Death",
+          "deck": "fourth-350-essential",
+          "name": "death"
+        },
+        {
+          "word": "Deaf",
+          "deck": "sixth-500-essential",
+          "name": "deaf"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:they/day:they",
+      "back": "They",
+      "ipa": "ðeɪ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "They",
+          "deck": "fifth-350-essential",
+          "name": "they"
+        },
+        {
+          "word": "Day",
+          "deck": "fourth-350-essential",
+          "name": "day_time"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:sheep/cheap:cheap",
+      "back": "Cheap",
+      "ipa": "tʃiːp",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Sheep",
+          "deck": "most-frequent-100",
+          "name": "sheep"
+        },
+        {
+          "word": "Cheap",
+          "deck": "fifth-350-essential",
+          "name": "cheap"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:wash/watch:wash",
+      "back": "Wash",
+      "ipa": "wɒʃ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wash",
+          "deck": "fifth-350-essential",
+          "name": "wash"
+        },
+        {
+          "word": "Watch",
+          "deck": "fifth-350-essential",
+          "name": "watch"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:cash/catch:cash",
+      "back": "Cash",
+      "ipa": "kæʃ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Cash",
+          "deck": "fifth-350-essential",
+          "name": "cash"
+        },
+        {
+          "word": "Catch",
+          "deck": "fourth-350-essential",
+          "name": "catch"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:share/chair:share",
+      "back": "Share",
+      "ipa": "ʃeə",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Share",
+          "deck": "seventh-500-essential",
+          "name": "share"
+        },
+        {
+          "word": "Chair",
+          "deck": "most-frequent-100",
+          "name": "chair"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:shop/chop:shop",
+      "back": "Shop",
+      "ipa": "ʃɒp",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Shop",
+          "deck": "fourth-350-essential",
+          "name": "shop"
+        },
+        {
+          "word": "Chop",
+          "deck": "seventh-500-essential",
+          "name": "chop"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:shoe/chew:shoe",
+      "back": "Shoe",
+      "ipa": "ʃuː",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Shoe",
+          "deck": "most-frequent-100",
+          "name": "shoe"
+        },
+        {
+          "word": "Chew",
+          "deck": "seventh-500-essential",
+          "name": "chew"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:vest/west:west",
+      "back": "West",
+      "ipa": "west",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Vest",
+          "deck": "sixth-500-essential",
+          "name": "vest"
+        },
+        {
+          "word": "West",
+          "deck": "fourth-350-essential",
+          "name": "west"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:vine/wine:vine",
+      "back": "Vine",
+      "ipa": "vaɪn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Vine",
+          "deck": "eighth-500-essential",
+          "name": "vine"
+        },
+        {
+          "word": "Wine",
+          "deck": "fourth-350-essential",
+          "name": "wine"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:vet/wet:vet",
+      "back": "Vet",
+      "ipa": "vet",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Vet",
+          "deck": "seventh-500-essential",
+          "name": "vet"
+        },
+        {
+          "word": "Wet",
+          "deck": "fourth-350-essential",
+          "name": "wet"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:veil/whale:whale",
+      "back": "Whale",
+      "ipa": "weɪl",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Veil",
+          "deck": "eighth-500-essential",
+          "name": "veil"
+        },
+        {
+          "word": "Whale",
+          "deck": "fourth-350-essential",
+          "name": "whale"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:wing/win:win",
+      "back": "Win",
+      "ipa": "wɪn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wing",
+          "deck": "fourth-350-essential",
+          "name": "wing"
+        },
+        {
+          "word": "Win",
+          "deck": "fifth-350-essential",
+          "name": "win"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:sing/sink:sing",
+      "back": "Sing",
+      "ipa": "sɪŋ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Sing",
+          "deck": "fifth-350-essential",
+          "name": "sing"
+        },
+        {
+          "word": "Sink",
+          "deck": "fifth-350-essential",
+          "name": "sink"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:wing/wink:wing",
+      "back": "Wing",
+      "ipa": "wɪŋ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wing",
+          "deck": "fourth-350-essential",
+          "name": "wing"
+        },
+        {
+          "word": "Wink",
+          "deck": "eighth-500-essential",
+          "name": "wink"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:loose/lose:lose",
+      "back": "Lose",
+      "ipa": "luːz",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Loose",
+          "deck": "fifth-350-essential",
+          "name": "loose"
+        },
+        {
+          "word": "Lose",
+          "deck": "fifth-350-essential",
+          "name": "lose"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:race/raise:race",
+      "back": "Race",
+      "ipa": "reɪs",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Race",
+          "deck": "fifth-350-essential",
+          "name": "race"
+        },
+        {
+          "word": "Raise",
+          "deck": "eighth-500-essential",
+          "name": "raise"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:face/phase:phase",
+      "back": "Phase",
+      "ipa": "feɪz",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Face",
+          "deck": "next-100-essential",
+          "name": "face"
+        },
+        {
+          "word": "Phase",
+          "deck": "sixth-500-essential",
+          "name": "phase"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:seat/seed:seed",
+      "back": "Seed",
+      "ipa": "siːd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Seat",
+          "deck": "fifth-350-essential",
+          "name": "seat"
+        },
+        {
+          "word": "Seed",
+          "deck": "fourth-350-essential",
+          "name": "seed"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:bat/bad:bat",
+      "back": "Bat",
+      "ipa": "bæt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Bat",
+          "deck": "next-100-essential",
+          "name": "bat"
+        },
+        {
+          "word": "Bad",
+          "deck": "next-100-essential",
+          "name": "bad"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:cart/card:cart",
+      "back": "Cart",
+      "ipa": "kɑːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Cart",
+          "deck": "ninth-500-essential",
+          "name": "cart"
+        },
+        {
+          "word": "Card",
+          "deck": "fourth-350-essential",
+          "name": "card"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:pick/pig:pick",
+      "back": "Pick",
+      "ipa": "pɪk",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Pick",
+          "deck": "seventh-500-essential",
+          "name": "pick"
+        },
+        {
+          "word": "Pig",
+          "deck": "most-frequent-100",
+          "name": "pig"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:lock/log:log",
+      "back": "Log",
+      "ipa": "lɒɡ",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Lock",
+          "deck": "fourth-350-essential",
+          "name": "lock"
+        },
+        {
+          "word": "Log",
+          "deck": "fourth-350-essential",
+          "name": "log"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:heart/hard:hard",
+      "back": "Hard",
+      "ipa": "hɑːd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Heart",
+          "deck": "next-100-essential",
+          "name": "heart"
+        },
+        {
+          "word": "Hard",
+          "deck": "fourth-350-essential",
+          "name": "hard"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:bright/bride:bright",
+      "back": "Bright",
+      "ipa": "braɪt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Bright",
+          "deck": "seventh-500-essential",
+          "name": "bright"
+        },
+        {
+          "word": "Bride",
+          "deck": "sixth-500-essential",
+          "name": "bride"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:white/wide:white",
+      "back": "White",
+      "ipa": "waɪt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "White",
+          "deck": "most-frequent-100",
+          "name": "white"
+        },
+        {
+          "word": "Wide",
+          "deck": "fifth-350-essential",
+          "name": "wide"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:right/ride:right",
+      "back": "Right",
+      "ipa": "raɪt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Right",
+          "deck": "fourth-350-essential",
+          "name": "right"
+        },
+        {
+          "word": "Ride",
+          "deck": "fourth-350-essential",
+          "name": "ride"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:cup/cub:cup",
+      "back": "Cup",
+      "ipa": "kʌp",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Cup",
+          "deck": "most-frequent-100",
+          "name": "cup"
+        },
+        {
+          "word": "Cub",
+          "deck": "eighth-500-essential",
+          "name": "cub"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:beat/bead:bead",
+      "back": "Bead",
+      "ipa": "biːd",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Beat",
+          "deck": "fourth-350-essential",
+          "name": "beat"
+        },
+        {
+          "word": "Bead",
+          "deck": "sixth-500-essential",
+          "name": "bead"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:wheat/weed:wheat",
+      "back": "Wheat",
+      "ipa": "wiːt",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Wheat",
+          "deck": "eighth-500-essential",
+          "name": "wheat"
+        },
+        {
+          "word": "Weed",
+          "deck": "eighth-500-essential",
+          "name": "weed"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:surf/serve:surf",
+      "back": "Surf",
+      "ipa": "sɜːf",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Surf",
+          "deck": "fifth-350-essential",
+          "name": "surf"
+        },
+        {
+          "word": "Serve",
+          "deck": "eighth-500-essential",
+          "name": "serve"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:year/ear:ear",
+      "back": "Ear",
+      "ipa": "ɪə",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Year",
+          "deck": "fourth-350-essential",
+          "name": "year"
+        },
+        {
+          "word": "Ear",
+          "deck": "next-100-essential",
+          "name": "ear"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:thirteen/thirty:thirty",
+      "back": "Thirty",
+      "ipa": "ˈθɜːti",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Thirteen",
+          "deck": "next-100-essential",
+          "name": "thirteen"
+        },
+        {
+          "word": "Thirty",
+          "deck": "third-100-essential",
+          "name": "thirty"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:fourteen/forty:forty",
+      "back": "Forty",
+      "ipa": "ˈfɔːti",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Fourteen",
+          "deck": "next-100-essential",
+          "name": "fourteen"
+        },
+        {
+          "word": "Forty",
+          "deck": "third-100-essential",
+          "name": "forty"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:fifteen/fifty:fifteen",
+      "back": "Fifteen",
+      "ipa": "ˌfɪfˈtiːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Fifteen",
+          "deck": "next-100-essential",
+          "name": "fifteen"
+        },
+        {
+          "word": "Fifty",
+          "deck": "third-100-essential",
+          "name": "fifty"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:sixteen/sixty:sixty",
+      "back": "Sixty",
+      "ipa": "ˈsɪksti",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Sixteen",
+          "deck": "next-100-essential",
+          "name": "sixteen"
+        },
+        {
+          "word": "Sixty",
+          "deck": "third-100-essential",
+          "name": "sixty"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:seventeen/seventy:seventeen",
+      "back": "Seventeen",
+      "ipa": "ˌsevənˈtiːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Seventeen",
+          "deck": "next-100-essential",
+          "name": "seventeen"
+        },
+        {
+          "word": "Seventy",
+          "deck": "third-100-essential",
+          "name": "seventy"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "name": "minimal_pair:eighteen/eighty:eighty",
+      "back": "Eighty",
+      "ipa": "ˈeɪti",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Eighteen",
+          "deck": "next-100-essential",
+          "name": "eighteen"
+        },
+        {
+          "word": "Eighty",
+          "deck": "third-100-essential",
+          "name": "eighty"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "name": "minimal_pair:nineteen/ninety:nineteen",
+      "back": "Nineteen",
+      "ipa": "ˌnaɪnˈtiːn",
+      "categories": [
+        "Minimal Pair"
+      ],
+      "pair": [
+        {
+          "word": "Nineteen",
+          "deck": "next-100-essential",
+          "name": "nineteen"
+        },
+        {
+          "word": "Ninety",
+          "deck": "third-100-essential",
+          "name": "ninety"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

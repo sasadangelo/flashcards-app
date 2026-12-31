@@ -9,7 +9,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈæp.əl"
+      "ipa": "ˈæpəl"
     },
     {
       "name": "baby",
@@ -17,7 +17,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈbeɪ.bi"
+      "ipa": "ˈbeɪbi"
     },
     {
       "name": "schoolbag",
@@ -26,7 +26,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈskuːl.bæɡ",
+      "ipa": "ˈskuːlbæɡ",
       "synonyms": [
         "Backpack"
       ]
@@ -37,7 +37,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "bəˈnɑː.nə"
+      "ipa": "bəˈnɑːnə"
     },
     {
       "name": "bear",
@@ -62,7 +62,7 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "ˈbaɪ.sɪ.kəl"
+      "ipa": "ˈbaɪsɪkəl"
     },
     {
       "name": "bird",
@@ -126,7 +126,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈbʌt.ə"
+      "ipa": "ˈbʌtə"
     },
     {
       "name": "cake",
@@ -150,7 +150,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈkær.ət"
+      "ipa": "ˈkærət"
     },
     {
       "name": "cat",
@@ -183,7 +183,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈtʃɪk.ɪn"
+      "ipa": "ˈtʃɪkən"
     },
     {
       "name": "child",
@@ -220,7 +220,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈkʊk.i",
+      "ipa": "ˈkʊki",
       "region": "US"
     },
     {
@@ -288,7 +288,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈel.ɪ.fənt"
+      "ipa": "ˈelɪfənt"
     },
     {
       "name": "father",
@@ -299,7 +299,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈfɑː.ðə"
+      "ipa": "ˈfɑːðə"
     },
     {
       "name": "fire",
@@ -307,7 +307,7 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "ˈfaɪə"
+      "ipa": "faɪə"
     },
     {
       "name": "fish",
@@ -330,7 +330,7 @@
     {
       "name": "flower",
       "back": "Flower",
-      "ipa": "ˈflaʊ.ə",
+      "ipa": "flaʊə",
       "categories": [
         "Nature"
       ]
@@ -432,7 +432,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˌaɪs ˈkriːm"
+      "ipa": "aɪs kriːm"
     },
     {
       "name": "key",
@@ -456,7 +456,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈlaɪ.ən"
+      "ipa": "laɪən"
     },
     {
       "name": "man",
@@ -490,7 +490,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈmʌŋ.ki"
+      "ipa": "ˈmʌŋki"
     },
     {
       "name": "moon",
@@ -503,7 +503,7 @@
     {
       "name": "mother",
       "back": "Mother",
-      "ipa": "ˈmʌð.ə",
+      "ipa": "ˈmʌðə",
       "synonyms": [
         "Mom"
       ],
@@ -543,7 +543,7 @@
       "categories": [
         "Colors"
       ],
-      "ipa": "ˈɒr.ɪndʒ"
+      "ipa": "ˈɒrɪndʒ"
     },
     {
       "name": "orange_fruit",
@@ -551,7 +551,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈɒr.ɪndʒ"
+      "ipa": "ˈɒrɪndʒ"
     },
     {
       "name": "pasta",
@@ -559,7 +559,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈpæs.tə"
+      "ipa": "ˈpæstə"
     },
     {
       "name": "pen",
@@ -576,7 +576,7 @@
       "categories": [
         "Electronics"
       ],
-      "ipa": "ˈtel.ɪ.fəʊn"
+      "ipa": "ˈtelɪfəʊn"
     },
     {
       "name": "pig",
@@ -608,7 +608,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "pəˈteɪ.təʊ"
+      "ipa": "pəˈteɪtəʊ"
     },
     {
       "name": "purple",
@@ -616,7 +616,7 @@
       "categories": [
         "Colors"
       ],
-      "ipa": "ˈpɜː.pəl"
+      "ipa": "ˈpɜːpəl"
     },
     {
       "name": "rabbit",
@@ -624,7 +624,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈræb.ɪt"
+      "ipa": "ˈræbɪt"
     },
     {
       "name": "rain",
@@ -656,7 +656,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsev.ən"
+      "ipa": "ˈsevən"
     },
     {
       "name": "sheep",
@@ -736,7 +736,7 @@
     {
       "name": "table",
       "back": "Table",
-      "ipa": "ˈteɪ.bəl",
+      "ipa": "ˈteɪbəl",
       "categories": [
         "Home"
       ]
@@ -750,7 +750,7 @@
       "categories": [
         "Job"
       ],
-      "ipa": "ˈtiː.tʃə"
+      "ipa": "ˈtiːtʃə"
     },
     {
       "name": "ten",
@@ -774,7 +774,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈtaɪ.ɡə"
+      "ipa": "ˈtaɪɡə"
     },
     {
       "name": "tomato",
@@ -782,7 +782,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "təˈmɑː.təʊ"
+      "ipa": "təˈmɑːtəʊ"
     },
     {
       "name": "tree",
@@ -806,7 +806,7 @@
       "categories": [
         "Beverages"
       ],
-      "ipa": "ˈwɔː.tə"
+      "ipa": "ˈwɔːtə"
     },
     {
       "name": "white",
@@ -822,7 +822,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈwɪn.dəʊ"
+      "ipa": "ˈwɪndəʊ"
     },
     {
       "name": "woman",
@@ -832,7 +832,7 @@
         "People",
         "Irregular Nouns"
       ],
-      "ipa": "ˈwʊm.ən"
+      "ipa": "ˈwʊmən"
     },
     {
       "name": "yellow",
@@ -840,7 +840,7 @@
       "categories": [
         "Colors"
       ],
-      "ipa": "ˈjel.əʊ"
+      "ipa": "ˈjeləʊ"
     }
   ]
 }

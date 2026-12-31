@@ -39,13 +39,20 @@ Work in a staging folder outside the app (e.g. `deck10-staging/`) with `cards.js
    `annotate.py` adds red arrows; keep a backup, because `erase_arrow.py` can only remove an arrow approximately.
 7. **Convert** the PNGs with `image_utils.save_webp` into `staging/images/<name>.webp`.
 8. **Audio and IPA.** `make_audio.py staging/cards.json staging/audio` creates the word, synonym and verb
-   form audio. `fetch_ipa.py words.txt ipa.json` fetches the IPA, which goes into each card.
+   form audio. The voice is British (gTTS from Italy), so the IPA is British too: after step 9 run
+   `gb_ipa.py ../app/data/decks <cache folder> --write`, which writes it on every card.
 9. **Build.** `build_deck.py staging ../app/data/decks/<slug> <slug> "<deck name>"`, then
    `check_deck.py ../app/data/decks/<slug>`.
-10. **Link the deck** in `app/contexts/DeckContext.tsx`, `app/(tabs)/index.tsx` and `app/(tabs)/study.tsx`,
+10. **Link the deck** in `constants/DeckData.ts` and `app/(tabs)/study.tsx`,
     and run `npx tsc --noEmit`.
 
 To add cards to a deck that is already built, or to replace some of its images, use `add_cards.py`.
+
+## Minimal pairs
+
+`build_minimal_pairs.py ../app/data/decks ../app/data/minimal-pairs` builds the three minimal pair decks from the pairs
+listed in the script. They have no images or audio of their own: each card points to the vocabulary cards. Run it
+again after changing a pair, a card name or the IPA.
 
 ## Scripts
 
@@ -59,6 +66,8 @@ To add cards to a deck that is already built, or to replace some of its images, 
 | `draw_simple.py` | Simple PIL drawings |
 | `annotate.py`, `erase_arrow.py` | Add or remove red arrows |
 | `review_sheets.py`, `grid_sheet.py` | Contact sheets for review |
-| `make_audio.py`, `fetch_ipa.py` | Audio and IPA |
+| `make_audio.py`, `gb_ipa.py` | Audio and British IPA |
+| `fetch_ipa.py`, `add_ipa.py` | Old IPA source, mixed accents and some errors: use `gb_ipa.py` |
+| `build_minimal_pairs.py` | Build the minimal pair decks |
 | `build_deck.py`, `add_cards.py` | Build a deck folder, or add cards to one |
 | `check_new_words.py`, `audit_uk_us.py`, `audit_irregular_verbs.py`, `check_deck.py`, `check_duplicates.py` | Checks |

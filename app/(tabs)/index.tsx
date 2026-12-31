@@ -3,19 +3,10 @@ import { useRouter } from 'expo-router';
 import { useCallback, useState } from 'react';
 import { Button, ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { SECTIONS, SectionId } from '../../constants/DeckData';
 import { Deck } from '../../models/Deck';
 import { ConfigManager } from '../../utils/ConfigManager';
 import { ProgressTracker } from '../../utils/ProgressTracker';
-
-import deckData5 from '../data/decks/fifth-350-essential/deck.json';
-import deckData6 from '../data/decks/sixth-500-essential/deck.json';
-import deckData7 from '../data/decks/seventh-500-essential/deck.json';
-import deckData8 from '../data/decks/eighth-500-essential/deck.json';
-import deckData9 from '../data/decks/ninth-500-essential/deck.json';
-import deckData4 from '../data/decks/fourth-350-essential/deck.json';
-import deckData1 from '../data/decks/most-frequent-100/deck.json';
-import deckData2 from '../data/decks/next-100-essential/deck.json';
-import deckData3 from '../data/decks/third-100-essential/deck.json';
 
 import { StudySessionManager } from '../../models/StudySessionManager';
 import { useStudySession } from '../contexts/StudySessionContext';
@@ -25,13 +16,13 @@ type DeckCounts = {
   reviewCount: number;
 };
 
+const sections = SECTIONS.map(({ id, title, decks }) => ({ id, title, decks: decks.map(data => new Deck(data, id)) }));
+const decks = sections.flatMap(section => section.decks);
+const groupName = decks[0].group;
+
 export default function HomeScreen() {
   const router = useRouter();
   const { manager, setManager, setCurrentSession } = useStudySession();
-
-  // Initialize decks
-  const decks = [new Deck(deckData1), new Deck(deckData2), new Deck(deckData3), new Deck(deckData4), new Deck(deckData5), new Deck(deckData6), new Deck(deckData7), new Deck(deckData8), new Deck(deckData9)];
-  const groupName = decks[0].group;
 
   const [counts, setCounts] = useState<Record<string, DeckCounts>>({});
 
@@ -40,20 +31,21 @@ export default function HomeScreen() {
     const config = await ConfigManager.getConfig();
     console.log('Config:', config);
 
-    const newDone = await ProgressTracker.getNewCardsStudiedToday();
-    const reviewDone = await ProgressTracker.getReviewCardsStudiedToday();
-
-    console.log('New cards studied today:', newDone);
-    console.log('Review cards studied today:', reviewDone);
-
-    let remainingNew = Math.max(0, config.dailyLimit - newDone);
-    let remainingReview = Math.max(0, config.reviewLimit - reviewDone);
-
-    console.log('Remaining new:', remainingNew, 'Remaining review:', remainingReview);
+    // Carte che si possono ancora studiare oggi in una sezione
+    const remainingFor = async (section: SectionId) => {
+      const { dailyLimit, reviewLimit } = ConfigManager.getLimits(config, section);
+      const newDone = await ProgressTracker.getNewCardsStudiedToday(section);
+      const reviewDone = await ProgressTracker.getReviewCardsStudiedToday(section);
+      console.log(`${section} studied today - New: ${newDone}, Review: ${reviewDone}`);
+      return {
+        dailyLimit: Math.max(0, dailyLimit - newDone),
+        reviewLimit: Math.max(0, reviewLimit - reviewDone),
+      };
+    };
 
     const newManager = new StudySessionManager(decks, {
-      dailyLimit: remainingNew,
-      reviewLimit: remainingReview,
+      vocabulary: await remainingFor('vocabulary'),
+      'minimal-pairs': await remainingFor('minimal-pairs'),
     });
 
     await newManager.loadAllSessions();
@@ -109,24 +101,30 @@ export default function HomeScreen() {
     <ScrollView contentContainerStyle={styles.container}>
       <Text style={styles.groupTitle}>{groupName}</Text>
 
-      {decks.map((deck) => (
-        <View key={deck.name} style={styles.deckRow}>
-          <Text style={styles.deckName}>{deck.name}</Text>
+      {sections.map((section) => (
+        <View key={section.id} style={styles.section}>
+          <Text style={styles.sectionTitle}>{section.title}</Text>
 
-          <View style={styles.buttonsRow}>
-            <Button
-              title={`🆕 ${counts[deck.name]?.newCount ?? 0}`}
-              onPress={() => handleStartSession(deck.name, 'new')}
-              disabled={!counts[deck.name] || counts[deck.name].newCount === 0}
-              color="#3498db"
-            />
-            <Button
-              title={`🔁 ${counts[deck.name]?.reviewCount ?? 0}`}
-              onPress={() => handleStartSession(deck.name, 'review')}
-              disabled={!counts[deck.name] || counts[deck.name].reviewCount === 0}
-              color="#2ecc71"
-            />
-          </View>
+          {section.decks.map((deck) => (
+            <View key={deck.name} style={styles.deckRow}>
+              <Text style={styles.deckName}>{deck.name}</Text>
+
+              <View style={styles.buttonsRow}>
+                <Button
+                  title={`🆕 ${counts[deck.name]?.newCount ?? 0}`}
+                  onPress={() => handleStartSession(deck.name, 'new')}
+                  disabled={!counts[deck.name] || counts[deck.name].newCount === 0}
+                  color="#3498db"
+                />
+                <Button
+                  title={`🔁 ${counts[deck.name]?.reviewCount ?? 0}`}
+                  onPress={() => handleStartSession(deck.name, 'review')}
+                  disabled={!counts[deck.name] || counts[deck.name].reviewCount === 0}
+                  color="#2ecc71"
+                />
+              </View>
+            </View>
+          ))}
         </View>
       ))}
     </ScrollView>
@@ -139,6 +137,13 @@ const styles = StyleSheet.create({
     fontSize: 24,
     marginBottom: 20,
     fontWeight: 'bold',
+  },
+  section: { width: '100%', marginBottom: 16 },
+  sectionTitle: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    marginBottom: 12,
+    paddingLeft: 20,
   },
   deckRow: {
     flexDirection: 'row',

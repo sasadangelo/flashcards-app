@@ -1,8 +1,9 @@
+import type { SectionId } from '../constants/DeckData';
 import { Clock } from '../utils/Clock';
 import log from '../utils/logger';
 import { Card, CardData } from './Card';
 
-interface DeckData {
+export interface DeckData {
     group: string;
     name: string;
     slug: string;
@@ -15,9 +16,11 @@ export class Deck {
     group: string;
     name: string;
     slug: string;
+    section: SectionId;
     cards: Card[];
 
-    constructor(data: DeckData) {
+    constructor(data: DeckData, section: SectionId = 'vocabulary') {
+        this.section = section;
         this.group = data.group;
         this.name = data.name;
         this.slug = data.slug;

@@ -61,9 +61,11 @@ export default function StudyScreen() {
     const [totalCards, setTotalCards] = useState(0);
     const [newStudiedCount, setNewStudiedCount] = useState(0);
     const [reviewStudiedCount, setReviewStudiedCount] = useState(0);
-    const [autoAudio, setAutoAudio] = useState(true);
+    // null finché la configurazione non è letta: l'audio dei Minimal Pair parte già sul fronte
+    const [autoAudio, setAutoAudio] = useState<boolean | null>(null);
+    const playRequest = useRef(0);
     // Forza il ridisegno quando cambia la carta corrente senza girarla (Salta / Conosco)
-    const [, setQueueVersion] = useState(0);
+    const [queueVersion, setQueueVersion] = useState(0);
 
     useFocusEffect(
         React.useCallback(() => {
@@ -80,6 +82,7 @@ export default function StudyScreen() {
             setTotalCards(session.cardsToStudy.length);
             setNewStudiedCount(0);       // reset nuovo
             setReviewStudiedCount(0);    // reset ripassi
+            setShowBack(false);
             setHasStarted(true);
         }
 
@@ -92,31 +95,40 @@ export default function StudyScreen() {
     }, [session]);
 
     useEffect(() => {
-        if (showBack && autoAudio) {
+        // Nei Minimal Pair si ascolta la parola sul fronte e poi di nuovo sul retro
+        if (autoAudio && (showBack || session?.currentCard?.pair)) {
             playSound();
         } else {
+            playRequest.current++;
             if (soundRef.current) {
                 soundRef.current.stopAsync().catch((error) => {
                     console.log('Error stopping sound:', error);
                 });
             }
         }
-    }, [showBack, autoAudio]);
+    }, [showBack, autoAudio, session, queueVersion]);
 
     const playSound = async () => {
         const card = session?.currentCard;
-        if (!card || !session) return;
+        const request = ++playRequest.current;
 
         if (soundRef.current) {
             await soundRef.current.unloadAsync();
             soundRef.current = null;
         }
+        if (!card || !session) return;
 
-        // Usa slug per la mappa corretta
-        const audioSource = audiosMaps[session.deck.slug]?.[card.name];
+        // L'audio di un Minimal Pair è quello della parola nel deck di vocabolario
+        const target = card.pair?.[card.answer ?? 0] ?? { deck: session.deck.slug, name: card.name };
+        const audioSource = audiosMaps[target.deck]?.[target.name];
         if (!audioSource) return;
 
         const { sound } = await Audio.Sound.createAsync(audioSource);
+        // Nel frattempo la carta è stata girata o cambiata: questo audio non serve più
+        if (request !== playRequest.current) {
+            await sound.unloadAsync();
+            return;
+        }
         soundRef.current = sound;
         await sound.playAsync();
     };
@@ -145,7 +157,7 @@ export default function StudyScreen() {
 
     // Prendi immagine corretta per la carta con slug
     const imageSource = imagesMaps[session.deck.slug]?.[card.name];
-    if (!imageSource) {
+    if (!imageSource && !card.pair) {
         return (
             <View style={styles.container}>
                 <Text style={styles.word}>⏳ Caricamento risorse...</Text>
@@ -173,12 +185,32 @@ export default function StudyScreen() {
                                 {card.region === 'UK' ? '🇬🇧' : card.region === 'US' ? '🇺🇸' : card.region === 'AU' ? '🇦🇺' : ''}
                             </Text>
                         )}
-                        <Image source={imageSource} style={styles.image} />
+                        {card.pair ? (
+                            <>
+                                <Text style={styles.pairLabel}>Minimal Pair</Text>
+                                <View style={styles.pairRow}>
+                                    {card.pair.map((side, index) => (
+                                        <React.Fragment key={side.word}>
+                                            {index > 0 && <Text style={styles.pairVersus}>VS</Text>}
+                                            <View style={styles.pairSide}>
+                                                <Image source={imagesMaps[side.deck]?.[side.name]} style={styles.pairImage} />
+                                                <Text style={styles.pairWord}>{side.word}</Text>
+                                            </View>
+                                        </React.Fragment>
+                                    ))}
+                                </View>
+                                <TouchableOpacity onPress={playSound} style={styles.playButton} accessibilityLabel="Riascolta la parola">
+                                    <Ionicons name="volume-high" size={36} color="grey" />
+                                </TouchableOpacity>
+                            </>
+                        ) : (
+                            <Image source={imageSource} style={styles.image} />
+                        )}
                         {card.front_note && (
                             <Text style={styles.frontDescription}>{card.front_note}</Text>
                         )}
 
-                        {card.categories && card.categories.length > 0 && (
+                        {!card.pair && card.categories && card.categories.length > 0 && (
                             <View style={styles.categoriesContainer}>
                                 {card.categories.map((cat: string, index: number) => (
                                     <View key={index} style={styles.categoryBadge}>
@@ -406,7 +438,7 @@ export default function StudyScreen() {
                         )}
 
                         {card.ipa && (
-                            <Text style={styles.ipa}>IPA: {card.ipa}</Text>
+                            <Text style={styles.ipa}>IPA: /{card.ipa}/</Text>
                         )}
                         {card.back_note && (
                             <Text style={styles.ipa}>{card.back_note}</Text>
@@ -496,6 +528,12 @@ const styles = StyleSheet.create({
         padding: 10,
     },
     image: { width: 250, height: 250, resizeMode: 'contain' },
+    pairLabel: { fontSize: 18, fontWeight: 'bold', color: '#3498db', marginBottom: 12 },
+    pairRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center' },
+    pairSide: { alignItems: 'center', width: 140 },
+    pairImage: { width: 135, height: 135, resizeMode: 'contain' },
+    pairWord: { fontSize: 20, fontWeight: 'bold', marginTop: 8 },
+    pairVersus: { fontSize: 18, fontWeight: 'bold', color: '#e74c3c', marginHorizontal: 6 },
     word: { fontSize: 32, fontWeight: 'bold', textAlign: 'center', marginBottom: 10 },
     frontDescription: {
         fontSize: 14,

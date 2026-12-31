@@ -1,6 +1,6 @@
 # WordBuddy roadmap
 
-WordBuddy today: 9 vocabulary decks, 3000 words with pictures, audio and IPA (release 0.0.8).
+WordBuddy today: 9 vocabulary decks, 3000 words with pictures, audio and IPA (release 0.0.8), and a Minimal Pair section with 3 decks, 144 pairs (next release).
 
 The goal is a complete English course for Italian speakers. The steps below are in the planned order.
 
@@ -15,8 +15,12 @@ Beyond 3000 the words get too rare to be useful.
 ## 2. Minimal pairs
 
 Words that sound alike, to train the ear: the app says a word, you pick the right one.
-First the pairs that are hard for Italian speakers: ship/sheep, full/fool, cat/cut/cart, three/tree, think/sink, hair/air.
-The audio needs to be very clear, so a better voice than gTTS may be needed.
+Done: three decks (short and long vowels, diphthongs, consonants) with 144 pairs that are hard for Italian speakers.
+Each pair gives two cards, one for each word to recognise, and the section has its own daily limits.
+
+Still to do:
+- 8 more pairs that need a new picture: full/fool, bean/bin, thin/tin, ship/chip, man/men, sand/send, ice/eyes, sip/zip;
+- more voices, so that you learn the sound and not one voice.
 
 ## 3. Progress tests
 

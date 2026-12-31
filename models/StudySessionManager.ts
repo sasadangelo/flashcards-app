@@ -1,3 +1,4 @@
+import type { SectionId } from '../constants/DeckData';
 import log from '../utils/logger';
 import { Deck } from './Deck';
 import { StudySession } from './StudySession';
@@ -7,18 +8,21 @@ interface Config {
     reviewLimit: number; // max ripasso carte totali
 }
 
+// Ogni sezione ha i suoi limiti, così una sezione non consuma le carte dell'altra
+export type SectionLimits = Record<SectionId, Config>;
+
 const logger = log.extend('StudySessionManager');
 
 export class StudySessionManager {
     private decks: Deck[];
-    private config: Config;
+    private limits: SectionLimits;
     private sessions: StudySession[] = [];
     private currentSession: StudySession | null = null;
 
-    constructor(decks: Deck[], config: Config) {
+    constructor(decks: Deck[], limits: SectionLimits) {
         this.decks = decks;
-        this.config = config;
-        logger.debug(`Initialized with ${decks.length} decks, config: dailyLimit=${config.dailyLimit}, reviewLimit=${config.reviewLimit}`);
+        this.limits = limits;
+        logger.debug(`Initialized with ${decks.length} decks, limits: ${JSON.stringify(limits)}`);
     }
 
     // Carica le StudySession in base a limiti daily e review e ai deck in ordine
@@ -26,10 +30,16 @@ export class StudySessionManager {
         logger.debug('Starting loadAllSessions');
         this.sessions = [];
 
-        let remainingNew = this.config.dailyLimit;
-        let remainingReview = this.config.reviewLimit;
+        for (const section of Object.keys(this.limits) as SectionId[]) {
+            await this.loadSection(section);
+        }
+    }
 
-        for (const deck of this.decks) {
+    private async loadSection(section: SectionId) {
+        let remainingNew = this.limits[section].dailyLimit;
+        let remainingReview = this.limits[section].reviewLimit;
+
+        for (const deck of this.decks.filter(d => d.section === section)) {
             logger.debug(`Processing deck "${deck.name}"`);
             // New cards
             if (remainingNew > 0) {

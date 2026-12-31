@@ -35,7 +35,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈbæθ.ɹuːm"
+      "ipa": "ˈbɑːθruːm"
     },
     {
       "name": "beach",
@@ -44,7 +44,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "biːt͡ʃ"
+      "ipa": "biːtʃ"
     },
     {
       "name": "beard",
@@ -60,7 +60,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈbɛdɹʊm"
+      "ipa": "ˈbedruːm"
     },
     {
       "name": "big",
@@ -80,7 +80,7 @@
       "categories": [
         "Body"
       ],
-      "ipa": "bəʉn"
+      "ipa": "bəʊn"
     },
     {
       "name": "box",
@@ -96,7 +96,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "bɹɪd͡ʒ"
+      "ipa": "brɪdʒ"
     },
     {
       "name": "butterfly",
@@ -104,7 +104,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈbʌtə(ɹ)flaɪ"
+      "ipa": "ˈbʌtəflaɪ"
     },
     {
       "name": "coat",
@@ -129,7 +129,7 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "ˈkrɪs.məs ˌtriː"
+      "ipa": "ˈkrɪsməs triː"
     },
     {
       "name": "coffee",
@@ -137,7 +137,7 @@
       "categories": [
         "Beverages"
       ],
-      "ipa": "ˈkɑ.fi"
+      "ipa": "ˈkɒfi"
     },
     {
       "name": "computer",
@@ -162,7 +162,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈdɑ.tɚ"
+      "ipa": "ˈdɔːtə"
     },
     {
       "name": "dinosaur",
@@ -170,7 +170,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈdaɪnəsɔː(ɹ)"
+      "ipa": "ˈdaɪnəsɔː"
     },
     {
       "name": "doctor",
@@ -186,7 +186,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈ(ʔ)eɪ̯ɾi"
+      "ipa": "ˈeɪti"
     },
     {
       "name": "eighty_one",
@@ -194,7 +194,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈ(ʔ)eɪ̯ɾi wʌn"
+      "ipa": "ˈeɪti wʌn"
     },
     {
       "name": "eighty_two",
@@ -202,7 +202,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈ(ʔ)eɪ̯ɾi tuː"
+      "ipa": "ˈeɪti tuː"
     },
     {
       "name": "family",
@@ -210,7 +210,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈfɛm(ɘ)li"
+      "ipa": "ˈfæməli"
     },
     {
       "name": "fifty",
@@ -258,7 +258,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈfɔː.ti"
+      "ipa": "ˈfɔːti"
     },
     {
       "name": "forty_one",
@@ -266,7 +266,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈfɔː.ti wʌn"
+      "ipa": "ˈfɔːti wʌn"
     },
     {
       "name": "forty_two",
@@ -274,7 +274,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈfɔː.ti tuː"
+      "ipa": "ˈfɔːti tuː"
     },
     {
       "name": "glass",
@@ -292,7 +292,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈɡræn.fɑː.ðər"
+      "ipa": "ˈɡrænfɑːðə"
     },
     {
       "name": "grandmother",
@@ -302,7 +302,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈɡɹæn(d)ˌmʌðə(r)"
+      "ipa": "ˈɡrænmʌðə"
     },
     {
       "name": "hospital",
@@ -310,7 +310,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "ˈhɒs.pɪ.tl̩"
+      "ipa": "ˈhɒspɪtəl"
     },
     {
       "name": "hotel",
@@ -318,7 +318,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "(h)əʊˈtɛl"
+      "ipa": "həʊˈtel"
     },
     {
       "name": "husband",
@@ -327,7 +327,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈhʌz.bənd"
+      "ipa": "ˈhʌzbənd"
     },
     {
       "name": "insects",
@@ -335,7 +335,7 @@
       "categories": [
         "Animals"
       ],
-      "ipa": "ˈɪnsɛkts"
+      "ipa": "ˈɪnsekts"
     },
     {
       "name": "jacket",
@@ -343,7 +343,7 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈd͡ʒæk.ɪt"
+      "ipa": "ˈdʒækɪt"
     },
     {
       "name": "juice",
@@ -351,7 +351,7 @@
       "categories": [
         "Beverages"
       ],
-      "ipa": "d͡ʒuːs"
+      "ipa": "dʒuːs"
     },
     {
       "name": "kitchen",
@@ -359,7 +359,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈkɪt͡ʃən"
+      "ipa": "ˈkɪtʃən"
     },
     {
       "name": "knife",
@@ -377,7 +377,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈlɪv.ɪŋ ˌruːm"
+      "ipa": "ˈlɪvɪŋruːm"
     },
     {
       "name": "long",
@@ -385,7 +385,7 @@
       "categories": [
         "Adjectives"
       ],
-      "ipa": "ˈlɔːŋ"
+      "ipa": "lɒŋ"
     },
     {
       "name": "map",
@@ -428,7 +428,7 @@
       "categories": [
         "Adjectives"
       ],
-      "ipa": "njʉː"
+      "ipa": "njuː"
     },
     {
       "name": "night",
@@ -445,7 +445,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈnaɪn.ti"
+      "ipa": "ˈnaɪnti"
     },
     {
       "name": "ninety_one",
@@ -453,7 +453,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈnaɪn.ti wʌn"
+      "ipa": "ˈnaɪnti wʌn"
     },
     {
       "name": "ninety_two",
@@ -461,7 +461,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈnaɪn.ti tuː"
+      "ipa": "ˈnaɪnti tuː"
     },
     {
       "name": "oil",
@@ -477,7 +477,7 @@
       "categories": [
         "Adjectives"
       ],
-      "ipa": "ˈɒʊld"
+      "ipa": "əʊld"
     },
     {
       "name": "one_hundred",
@@ -485,7 +485,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "wʌn ˈhʌn.drəd"
+      "ipa": "wʌn ˈhʌndrəd"
     },
     {
       "name": "paper",
@@ -505,7 +505,7 @@
       "categories": [
         "Nature"
       ],
-      "ipa": "plænt"
+      "ipa": "plɑːnt"
     },
     {
       "name": "policeman",
@@ -524,7 +524,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "pɹɪns"
+      "ipa": "prɪns"
     },
     {
       "name": "princess",
@@ -532,7 +532,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "pɹɪnˈsɛs"
+      "ipa": "ˈprɪnses"
     },
     {
       "name": "pyjamas",
@@ -540,7 +540,7 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "paɪˈd͡ʒɑːməz",
+      "ipa": "pəˈdʒɑːməz",
       "region": "UK"
     },
     {
@@ -558,7 +558,7 @@
       "categories": [
         "Location"
       ],
-      "ipa": "ˈɹɛs.t(ə).ɹ(ə)nt"
+      "ipa": "ˈrestrɒnt"
     },
     {
       "name": "roof",
@@ -566,7 +566,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ɹuːf"
+      "ipa": "ruːf"
     },
     {
       "name": "room",
@@ -574,7 +574,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ɹuːm"
+      "ipa": "ruːm"
     },
     {
       "name": "salt",
@@ -582,7 +582,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "sɔlt"
+      "ipa": "sɒlt"
     },
     {
       "name": "sandwich",
@@ -590,7 +590,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈsæmwɪd͡ʒ"
+      "ipa": "ˈsænwɪtʃ"
     },
     {
       "name": "santa_claus",
@@ -598,7 +598,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "ˈsæn.tə ˌklɔːz"
+      "ipa": "ˈsæntə klɔːz"
     },
     {
       "name": "school",
@@ -616,7 +616,7 @@
       "categories": [
         "Seasons"
       ],
-      "ipa": "ˈsiː.zən"
+      "ipa": "ˈsiːzən"
     },
     {
       "name": "seventy",
@@ -624,7 +624,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɛv.ən.di"
+      "ipa": "ˈsevənti"
     },
     {
       "name": "seventy_one",
@@ -632,7 +632,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɛv.ən.di wʌn"
+      "ipa": "ˈsevənti wʌn"
     },
     {
       "name": "seventy_two",
@@ -640,7 +640,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɛv.ən.di tuː"
+      "ipa": "ˈsevənti tuː"
     },
     {
       "name": "short_length",
@@ -648,7 +648,7 @@
       "categories": [
         "Adjectives"
       ],
-      "ipa": "ʃoːt"
+      "ipa": "ʃɔːt"
     },
     {
       "name": "sixty",
@@ -656,7 +656,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɪkstɪ"
+      "ipa": "ˈsɪksti"
     },
     {
       "name": "sixty_one",
@@ -664,7 +664,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɪkstɪ wʌn"
+      "ipa": "ˈsɪksti wʌn"
     },
     {
       "name": "sixty_two",
@@ -672,7 +672,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈsɪkstɪ tuː"
+      "ipa": "ˈsɪksti tuː"
     },
     {
       "name": "small",
@@ -683,7 +683,7 @@
       "categories": [
         "Adjectives"
       ],
-      "ipa": "smoːl"
+      "ipa": "smɔːl"
     },
     {
       "name": "son",
@@ -692,7 +692,7 @@
       "categories": [
         "People"
       ],
-      "ipa": "sɒn"
+      "ipa": "sʌn"
     },
     {
       "name": "space",
@@ -709,7 +709,7 @@
       "categories": [
         "Seasons"
       ],
-      "ipa": "spɹɪŋ"
+      "ipa": "sprɪŋ"
     },
     {
       "name": "student",
@@ -717,7 +717,7 @@
       "categories": [
         "Job"
       ],
-      "ipa": "ˈstjuː.dənt"
+      "ipa": "ˈstjuːdənt"
     },
     {
       "name": "sugar",
@@ -725,7 +725,7 @@
       "categories": [
         "Food"
       ],
-      "ipa": "ˈʃʊɡə(ɹ)"
+      "ipa": "ˈʃʊɡə"
     },
     {
       "name": "summer",
@@ -734,7 +734,7 @@
       "categories": [
         "Seasons"
       ],
-      "ipa": "ˈsʌmə(ɹ)"
+      "ipa": "ˈsʌmə"
     },
     {
       "name": "teaspoon",
@@ -743,7 +743,7 @@
       "categories": [
         "Home"
       ],
-      "ipa": "ˈtiː.spuːn"
+      "ipa": "ˈtiːspuːn"
     },
     {
       "name": "tea",
@@ -767,7 +767,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈθɜː.ti.wʌn"
+      "ipa": "ˈθɜːti wʌn"
     },
     {
       "name": "thirty_two",
@@ -775,7 +775,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈθɜː.ti.tuː"
+      "ipa": "ˈθɜːti tuː"
     },
     {
       "name": "transportation",
@@ -783,7 +783,7 @@
       "categories": [
         "Transportation"
       ],
-      "ipa": "tɹænspɔːˈteɪʃən"
+      "ipa": "ˌtrænspəˈteɪʃən"
     },
     {
       "name": "toast",
@@ -799,7 +799,7 @@
       "categories": [
         "Clothing"
       ],
-      "ipa": "ˈtiː.ʃɜːt"
+      "ipa": "ˈtiːʃɜːt"
     },
     {
       "name": "twenty_one",
@@ -807,7 +807,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈtwen.ti wʌn"
+      "ipa": "ˈtwenti wʌn"
     },
     {
       "name": "twenty_two",
@@ -815,7 +815,7 @@
       "categories": [
         "Numbers"
       ],
-      "ipa": "ˈtwen.ti tuː"
+      "ipa": "ˈtwenti tuː"
     },
     {
       "name": "umbrella",
@@ -823,7 +823,7 @@
       "categories": [
         "Miscellaneous"
       ],
-      "ipa": "ʌmˈbɹɛlə"
+      "ipa": "ʌmˈbrelə"
     },
     {
       "name": "wall",
@@ -840,7 +840,7 @@
       "categories": [
         "Seasons"
       ],
-      "ipa": "ˈwɪntɚ"
+      "ipa": "ˈwɪntə"
     }
   ]
 }
