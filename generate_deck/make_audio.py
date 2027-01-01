@@ -1,4 +1,4 @@
-"""Create the gTTS audio for every card of a cards.json: the word, each synonym and the irregular verb forms.
+"""Create the gTTS audio for every card of a cards.json: the word, each synonym, the irregular plural and verb forms.
 
 Usage: make_audio.py <cards.json> <audio_dir>
 

@@ -365,9 +365,11 @@
     {
       "name": "binman",
       "back": "Binman",
+      "plural": "Binmen",
       "front_note": "a person who takes away the rubbish",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈbɪnmæn",
       "region": "UK"
@@ -795,9 +797,11 @@
     {
       "name": "caveman",
       "back": "Caveman",
+      "plural": "Cavemen",
       "front_note": "a man who lived in caves long ago",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈkeɪvmæn"
     },
@@ -876,10 +880,12 @@
     {
       "name": "chest_of_drawers",
       "back": "Chest of drawers",
+      "plural": "Chests of drawers",
       "front_note": "a piece of furniture with drawers",
       "region": "UK",
       "categories": [
-        "Home"
+        "Home",
+        "Irregular Nouns"
       ],
       "ipa": "tʃest ɒv drɔːz"
     },
@@ -1026,9 +1032,11 @@
     {
       "name": "computer_mouse",
       "back": "Mouse",
+      "plural": "Mice",
       "front_note": "you move it to use a computer",
       "categories": [
-        "Electronics"
+        "Electronics",
+        "Irregular Nouns"
       ],
       "ipa": "maʊs"
     },
@@ -1315,9 +1323,11 @@
     {
       "name": "doorman",
       "back": "Doorman",
+      "plural": "Doormen",
       "front_note": "a man who opens the door of a building",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈdɔːmən"
     },
@@ -2469,9 +2479,11 @@
     {
       "name": "mailman",
       "back": "Mailman",
+      "plural": "Mailmen",
       "region": "US",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈmeɪlmæn"
     },
@@ -2496,9 +2508,11 @@
     {
       "name": "meatloaf",
       "back": "Meatloaf",
+      "plural": "Meatloaves",
       "front_note": "minced meat baked like bread",
       "categories": [
-        "Food"
+        "Food",
+        "Irregular Nouns"
       ],
       "ipa": "ˈmiːtləʊf"
     },
@@ -2523,9 +2537,11 @@
     {
       "name": "midwife",
       "back": "Midwife",
+      "plural": "Midwives",
       "front_note": "a person who helps women have babies",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈmɪdwaɪf"
     },
@@ -3940,9 +3956,11 @@
     {
       "name": "swordfish",
       "back": "Swordfish",
+      "plural": "Swordfish",
       "front_note": "a fish with a long nose like a sword",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈsɔːdfɪʃ"
     },
@@ -4361,9 +4379,11 @@
     {
       "name": "utility_knife",
       "back": "Utility knife",
+      "plural": "Utility knives",
       "front_note": "a knife with a sharp blade that slides out",
       "categories": [
-        "Home"
+        "Home",
+        "Irregular Nouns"
       ],
       "ipa": "juːˈtɪlɪti naɪf"
     },

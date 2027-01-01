@@ -157,6 +157,16 @@ export class SRS {
             .sort();
     }
 
+    // Nomi delle carte già viste almeno una volta, comprese quelle saltate
+    static async getSeenCardNames(): Promise<Set<string>> {
+        const keys = await AsyncStorage.getAllKeys();
+        return new Set(
+            keys
+                .filter(key => key.startsWith('card_') && key.endsWith('_nextReview'))
+                .map(key => key.slice('card_'.length, -'_nextReview'.length))
+        );
+    }
+
     // Rimette in studio una carta saltata: torna a essere una carta nuova
     static async restoreCard(name: string) {
         await AsyncStorage.multiRemove(CARD_FIELDS.map(field => `card_${name}_${field}`));

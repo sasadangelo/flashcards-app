@@ -510,11 +510,13 @@
     {
       "name": "policeman",
       "back": "Policeman",
+      "plural": "Policemen",
       "synonyms": [
         "Cop"
       ],
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "pəˈliːsmən"
     },

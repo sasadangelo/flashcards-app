@@ -19,7 +19,7 @@ export interface CardData {
     region?: string;
     nationality?: string;
     languages?: string[];
-    plural?: string;
+    plural?: string | string[]; // più forme se sono tutte corrette: dwarves, dwarfs
     ipa: string;
     categories: string[];
     // Irregular verb fields
@@ -42,7 +42,7 @@ export class Card {
     region?: string;
     nationality?: string;
     languages?: string[];
-    plural?: string;
+    plural?: string | string[]; // più forme se sono tutte corrette: dwarves, dwarfs
     ipa: string;
     categories: string[];
     // Irregular verb fields

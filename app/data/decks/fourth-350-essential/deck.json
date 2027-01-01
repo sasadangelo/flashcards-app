@@ -1559,8 +1559,10 @@
     {
       "name": "leaf",
       "back": "Leaf",
+      "plural": "Leaves",
       "categories": [
-        "Nature"
+        "Nature",
+        "Irregular Nouns"
       ],
       "ipa": "liːf"
     },

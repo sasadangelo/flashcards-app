@@ -1,13 +1,16 @@
 // app/contexts/StudySessionContext.tsx
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import { useFocusEffect } from '@react-navigation/native';
+import React, { createContext, useCallback, useContext, useRef, useState } from 'react';
+import type { SectionId } from '../../constants/DeckData';
 import { StudySession } from '../../models/StudySession';
 import { StudySessionManager } from '../../models/StudySessionManager';
 import { ConfigManager } from '../../utils/ConfigManager';
+import { ProgressTracker } from '../../utils/ProgressTracker';
 import { useDecks } from './DeckContext';
 
 interface StudySessionContextType {
     manager: StudySessionManager | null;
-    setManager: (manager: StudySessionManager) => void;
+    refreshSessions: () => Promise<void>;
     currentSession: StudySession | null;
     setCurrentSession: (session: StudySession | null) => void;
 }
@@ -18,37 +21,36 @@ export const StudySessionProvider: React.FC<{ children: React.ReactNode }> = ({ 
     const decks = useDecks(); // Prendiamo i deck già caricati dal DeckContext
     const [manager, setManager] = useState<StudySessionManager | null>(null);
     const [currentSession, setCurrentSession] = useState<StudySession | null>(null);
+    const lastRefresh = useRef(0);
 
-    // Creazione automatica del manager quando i deck sono disponibili
-    useEffect(() => {
-        if (!manager && decks.length > 0) {
-            console.log('StudySessionProvider: initializing manager with decks:', decks.map(d => d.name));
+    // Ricalcola le carte che si possono ancora studiare oggi
+    const refreshSessions = useCallback(async () => {
+        if (decks.length === 0) return;
+        const refresh = ++lastRefresh.current;
+        const config = await ConfigManager.getConfig();
 
-            // Carichiamo subito tutte le sessioni
-            const load = async () => {
-                const config = await ConfigManager.getConfig();
-                const newManager = new StudySessionManager(decks, {
-                    vocabulary: ConfigManager.getLimits(config, 'vocabulary'),
-                    'minimal-pairs': ConfigManager.getLimits(config, 'minimal-pairs'),
-                });
-                await newManager.loadAllSessions();
-                console.log('StudySessionProvider: sessions loaded', newManager.getSessions().length);
-                setManager(newManager);
+        const remainingFor = async (section: SectionId) => {
+            const { dailyLimit, reviewLimit } = ConfigManager.getLimits(config, section);
+            const newDone = await ProgressTracker.getNewCardsStudiedToday(section);
+            const reviewDone = await ProgressTracker.getReviewCardsStudiedToday(section);
+            return {
+                dailyLimit: Math.max(0, dailyLimit - newDone),
+                reviewLimit: Math.max(0, reviewLimit - reviewDone),
             };
-            load();
-        }
-    }, [decks, manager]);
+        };
 
-    useEffect(() => {
-        console.log('StudySessionProvider: manager changed:', manager);
-    }, [manager]);
+        const newManager = new StudySessionManager(decks, {
+            vocabulary: await remainingFor('vocabulary'),
+            'minimal-pairs': await remainingFor('minimal-pairs'),
+        });
+        await newManager.loadAllSessions();
 
-    useEffect(() => {
-        console.log('StudySessionProvider: currentSession changed:', currentSession);
-    }, [currentSession]);
+        // Se nel frattempo è partito un altro aggiornamento, vale quello più recente
+        if (refresh === lastRefresh.current) setManager(newManager);
+    }, [decks]);
 
     return (
-        <StudySessionContext.Provider value={{ manager, setManager, currentSession, setCurrentSession }}>
+        <StudySessionContext.Provider value={{ manager, refreshSessions, currentSession, setCurrentSession }}>
             {children}
         </StudySessionContext.Provider>
     );
@@ -60,4 +62,14 @@ export function useStudySession() {
         throw new Error('useStudySession must be used within a StudySessionProvider');
     }
     return context;
+}
+
+// Aggiorna i conteggi ogni volta che la schermata torna visibile
+export function useRefreshSessionsOnFocus() {
+    const { refreshSessions } = useStudySession();
+    useFocusEffect(
+        useCallback(() => {
+            refreshSessions();
+        }, [refreshSessions])
+    );
 }

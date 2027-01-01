@@ -11,6 +11,11 @@ interface Config {
 // Ogni sezione ha i suoi limiti, così una sezione non consuma le carte dell'altra
 export type SectionLimits = Record<SectionId, Config>;
 
+export interface CardCounts {
+    newCount: number;
+    reviewCount: number;
+}
+
 const logger = log.extend('StudySessionManager');
 
 export class StudySessionManager {
@@ -83,6 +88,15 @@ export class StudySessionManager {
     getSessions(): StudySession[] {
         logger.debug(`Returning ${this.sessions.length} loaded sessions`);
         return this.sessions;
+    }
+
+    // Conta le carte da studiare oggi nelle sessioni scelte dal filtro
+    countCards(filter: (session: StudySession) => boolean): CardCounts {
+        const counts: CardCounts = { newCount: 0, reviewCount: 0 };
+        for (const session of this.sessions.filter(filter)) {
+            counts[session.mode === 'new' ? 'newCount' : 'reviewCount'] += session.cardsToStudy.length;
+        }
+        return counts;
     }
 
     // Seleziona una sessione (per deck e mode)

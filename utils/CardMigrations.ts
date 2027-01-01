@@ -8,6 +8,9 @@ const logger = log.extend('CardMigrations');
 const RENAMED_CARDS: Record<string, string> = {
     gabbage: 'cabbage',
     shiny: 'shine',
+    bacteria: 'bacterium',
+    lice: 'louse',
+    dice: 'die_noun',
 };
 
 const SRS_FIELDS = ['reps', 'interval', 'ease', 'nextReview', 'difficulty', 'status'];

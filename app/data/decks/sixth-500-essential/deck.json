@@ -688,9 +688,11 @@
     {
       "name": "calf",
       "back": "Calf",
+      "plural": "Calves",
       "front_note": "a baby cow",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "kɑːf"
     },
@@ -1285,8 +1287,10 @@
     {
       "name": "deer",
       "back": "Deer",
+      "plural": "Deer",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "dɪə"
     },
@@ -1308,13 +1312,15 @@
       "ipa": "ˈdezət"
     },
     {
-      "name": "dice",
-      "back": "Dice",
+      "name": "die_noun",
+      "back": "Die",
+      "plural": "Dice",
+      "front_note": "a small cube with dots, used in games",
       "categories": [
-        "Miscellaneous"
+        "Miscellaneous",
+        "Irregular Nouns"
       ],
-      "ipa": "daɪs",
-      "front_note": "one or more cubes with dots, used in games"
+      "ipa": "daɪ"
     },
     {
       "name": "dna",
@@ -1976,8 +1982,10 @@
     {
       "name": "hoof",
       "back": "Hoof",
+      "plural": "Hooves",
       "categories": [
-        "Nature"
+        "Nature",
+        "Irregular Nouns"
       ],
       "ipa": "huːf"
     },
@@ -2459,8 +2467,10 @@
     {
       "name": "moose",
       "back": "Moose",
+      "plural": "Moose",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "muːs"
     },
@@ -2579,9 +2589,11 @@
     {
       "name": "nucleus",
       "back": "Nucleus",
+      "plural": "Nuclei",
       "front_note": "the center of a cell",
       "categories": [
-        "Society"
+        "Society",
+        "Irregular Nouns"
       ],
       "ipa": "ˈnjuːkliəs"
     },
@@ -3076,8 +3088,10 @@
     {
       "name": "scarf",
       "back": "Scarf",
+      "plural": "Scarves",
       "categories": [
-        "Clothing"
+        "Clothing",
+        "Irregular Nouns"
       ],
       "ipa": "skɑːf"
     },
@@ -3288,8 +3302,10 @@
     {
       "name": "spectrum",
       "back": "Spectrum",
+      "plural": "Spectra",
       "categories": [
-        "Colors"
+        "Colors",
+        "Irregular Nouns"
       ],
       "ipa": "ˈspektrəm"
     },
@@ -3701,9 +3717,11 @@
     {
       "name": "tuna",
       "back": "Tuna",
+      "plural": "Tuna",
       "front_note": "which fish?",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈtjuːnə"
     },
@@ -3873,8 +3891,10 @@
     {
       "name": "wolf",
       "back": "Wolf",
+      "plural": "Wolves",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "wʊlf"
     },
@@ -4004,16 +4024,20 @@
     {
       "name": "jellyfish",
       "back": "Jellyfish",
+      "plural": "Jellyfish",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈdʒelɪfɪʃ"
     },
     {
       "name": "starfish",
       "back": "Starfish",
+      "plural": "Starfish",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈstɑːfɪʃ"
     },

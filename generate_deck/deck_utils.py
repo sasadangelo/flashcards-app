@@ -15,6 +15,9 @@ def audio_keys(card: dict) -> dict[str, str]:
     keys = {name: card["back"]}
     for syn in card.get("synonyms") or []:
         keys[f"{name}_{syn}".lower()] = syn
+    plural = card.get("plural") or []
+    for form in [plural] if isinstance(plural, str) else plural:
+        keys[f"{name}_{form}".lower()] = form
     if card.get("simple_past") and card.get("past_participle"):
         keys[f"{name}_{card['simple_past']}_simple".lower()] = card["simple_past"]
         keys[f"{name}_{card['past_participle']}_participle".lower()] = card["past_participle"]

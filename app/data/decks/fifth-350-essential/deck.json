@@ -2199,8 +2199,10 @@
     {
       "name": "reindeer",
       "back": "Reindeer",
+      "plural": "Reindeer",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈreɪndɪə"
     },
@@ -2345,8 +2347,10 @@
     {
       "name": "shelf",
       "back": "Shelf",
+      "plural": "Shelves",
       "categories": [
-        "Home"
+        "Home",
+        "Irregular Nouns"
       ],
       "ipa": "ʃelf"
     },
@@ -2976,9 +2980,11 @@
     {
       "name": "wife",
       "back": "Wife",
+      "plural": "Wives",
       "front_note": "A woman in a marriage",
       "categories": [
-        "People"
+        "People",
+        "Irregular Nouns"
       ],
       "ipa": "waɪf"
     },

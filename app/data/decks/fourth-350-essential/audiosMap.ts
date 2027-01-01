@@ -230,6 +230,7 @@ export const audiosMap: { [key: string]: any } = {
   "laptop": require('./audio/laptop.mp3'),
   "laugh": require('./audio/laugh.mp3'),
   "leaf": require('./audio/leaf.mp3'),
+  "leaf_leaves": require('./audio/leaf_leaves.mp3'),
   "left": require('./audio/left.mp3'),
   "letter": require('./audio/letter.mp3'),
   "library": require('./audio/library.mp3'),

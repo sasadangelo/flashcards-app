@@ -16,16 +16,25 @@ import minimalPairs3 from '../app/data/minimal-pairs/minimal-pairs-consonants/de
 
 export type SectionId = 'vocabulary' | 'minimal-pairs';
 
+export interface Section {
+    id: SectionId;
+    title: string;
+    color: string;
+    decks: DeckData[];
+}
+
 // Sections of the home page, in order, with their decks from easiest to hardest
-export const SECTIONS: { id: SectionId; title: string; decks: DeckData[] }[] = [
+export const SECTIONS: Section[] = [
     {
         id: 'vocabulary',
         title: 'Vocabulary',
+        color: '#2f6fde',
         decks: [deckData1, deckData2, deckData3, deckData4, deckData5, deckData6, deckData7, deckData8, deckData9],
     },
     {
         id: 'minimal-pairs',
         title: 'Minimal Pair',
+        color: '#e8663d',
         decks: [minimalPairs1, minimalPairs2, minimalPairs3],
     },
 ];

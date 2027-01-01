@@ -240,9 +240,11 @@
     {
       "name": "bison",
       "back": "Bison",
+      "plural": "Bison",
       "front_note": "an American buffalo",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈbaɪsən"
     },
@@ -416,8 +418,10 @@
     {
       "name": "cactus",
       "back": "Cactus",
+      "plural": "Cacti",
       "categories": [
-        "Nature"
+        "Nature",
+        "Irregular Nouns"
       ],
       "ipa": "ˈkæktəs"
     },
@@ -753,9 +757,11 @@
     {
       "name": "crossroads",
       "back": "Crossroads",
+      "plural": "Crossroads",
       "front_note": "where two roads cross",
       "categories": [
-        "Location"
+        "Location",
+        "Irregular Nouns"
       ],
       "ipa": "ˈkrɒsrəʊdz",
       "region": "UK"
@@ -1123,8 +1129,10 @@
     {
       "name": "fisherman",
       "back": "Fisherman",
+      "plural": "Fishermen",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈfɪʃəmən"
     },
@@ -2622,11 +2630,13 @@
     {
       "name": "postman",
       "back": "Postman",
+      "plural": "Postmen",
       "synonyms": [
         "Mail carrier"
       ],
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈpəʊstmən",
       "region": "UK"
@@ -2968,8 +2978,10 @@
     {
       "name": "salmon",
       "back": "Salmon",
+      "plural": "Salmon",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈsæmən"
     },
@@ -3188,8 +3200,10 @@
     {
       "name": "shrimp",
       "back": "Shrimp",
+      "plural": "Shrimp",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ʃrɪmp"
     },
@@ -3380,8 +3394,10 @@
     {
       "name": "snowman",
       "back": "Snowman",
+      "plural": "Snowmen",
       "categories": [
-        "Nature"
+        "Nature",
+        "Irregular Nouns"
       ],
       "ipa": "ˈsnəʊmæn"
     },
@@ -3834,9 +3850,11 @@
     {
       "name": "thief",
       "back": "Thief",
+      "plural": "Thieves",
       "front_note": "a person who steals",
       "categories": [
-        "People"
+        "People",
+        "Irregular Nouns"
       ],
       "ipa": "θiːf"
     },

@@ -77,7 +77,7 @@
     "id": 1297537,
     "source": "pixabay"
   },
-  "bacteria": {
+  "bacterium": {
     "id": 2316230,
     "source": "pixabay"
   },
@@ -901,7 +901,7 @@
     "model": "flux.2-pro",
     "source": "pollinations"
   },
-  "lice": {
+  "louse": {
     "id": 158325,
     "source": "pixabay"
   },

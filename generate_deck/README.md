@@ -17,6 +17,7 @@ run without arguments.
 - UK and US words are never synonyms. They are twin cards with the same image and note, a different back, and
   `region` set to `UK` or `US`.
 - Irregular verbs have `simple_past` and `past_participle`.
+- Irregular nouns have `plural` and the category `Irregular Nouns`, also when the plural is the same as the singular (deer, salmon). Use a list when two forms are correct (`["Dwarves", "Dwarfs"]`), and make the card singular (louse, not lice).
 - Images: 640 x 640 WebP on white, simple cartoon style. No text, no flags, no real people.
 - Every image source is credited in `app/(tabs)/copyright.tsx`. CC BY images also need the author.
 - Order cards from easy to hard. The front note explains the word without using it. An arrow marks the part to

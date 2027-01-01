@@ -184,13 +184,15 @@
       "ipa": "ˈbeɪbi ˈbɒtəl"
     },
     {
-      "name": "bacteria",
-      "back": "Bacteria",
-      "front_note": "tiny living things that can make you ill",
+      "name": "bacterium",
+      "back": "Bacterium",
+      "plural": "Bacteria",
+      "front_note": "a tiny living thing that can make you ill",
       "categories": [
-        "Society"
+        "Society",
+        "Irregular Nouns"
       ],
-      "ipa": "bækˈtɪəriə"
+      "ipa": "bækˈtɪəriəm"
     },
     {
       "name": "barefoot",
@@ -413,9 +415,11 @@
     {
       "name": "businessman",
       "back": "Businessman",
+      "plural": "Businessmen",
       "front_note": "a man who works in business",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈbɪznɪsmæn"
     },
@@ -431,9 +435,11 @@
     {
       "name": "cameraman",
       "back": "Cameraman",
+      "plural": "Cameramen",
       "front_note": "a person who films with a camera",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈkæmrəmən"
     },
@@ -559,9 +565,11 @@
     {
       "name": "catfish",
       "back": "Catfish",
+      "plural": "Catfish",
       "front_note": "a fish with whiskers",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈkætfɪʃ"
     },
@@ -1174,18 +1182,25 @@
     {
       "name": "dwarf",
       "back": "Dwarf",
+      "plural": [
+        "Dwarves",
+        "Dwarfs"
+      ],
       "front_note": "a small man in fairy tales",
       "categories": [
-        "Society"
+        "Society",
+        "Irregular Nouns"
       ],
       "ipa": "dwɔːf"
     },
     {
       "name": "elf",
       "back": "Elf",
+      "plural": "Elves",
       "front_note": "a small magic person with pointed ears",
       "categories": [
-        "Society"
+        "Society",
+        "Irregular Nouns"
       ],
       "ipa": "elf"
     },
@@ -1543,9 +1558,11 @@
     {
       "name": "goldfish",
       "back": "Goldfish",
+      "plural": "Goldfish",
       "front_note": "a small orange fish that people keep in a bowl",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
       "ipa": "ˈɡəʊldfɪʃ"
     },
@@ -2110,13 +2127,15 @@
       "ipa": "ˈlaɪbrə"
     },
     {
-      "name": "lice",
-      "back": "Lice",
-      "front_note": "tiny insects that live in hair",
+      "name": "louse",
+      "back": "Louse",
+      "plural": "Lice",
+      "front_note": "a tiny insect that lives in hair",
       "categories": [
-        "Animals"
+        "Animals",
+        "Irregular Nouns"
       ],
-      "ipa": "laɪs"
+      "ipa": "laʊs"
     },
     {
       "name": "life_jacket",
@@ -2578,9 +2597,11 @@
     {
       "name": "oasis",
       "back": "Oasis",
+      "plural": "Oases",
       "front_note": "water and palm trees in the middle of a desert",
       "categories": [
-        "Nature"
+        "Nature",
+        "Irregular Nouns"
       ],
       "ipa": "əʊˈeɪsɪs"
     },
@@ -3213,9 +3234,11 @@
     {
       "name": "samurai",
       "back": "Samurai",
+      "plural": "Samurai",
       "front_note": "a Japanese warrior of the past",
       "categories": [
-        "Job"
+        "Job",
+        "Irregular Nouns"
       ],
       "ipa": "ˈsæmʊraɪ"
     },

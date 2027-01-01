@@ -154,7 +154,7 @@ export const imagesMap: { [key: string]: any } = {
   "deer": require('./images/deer.webp'),
   "delay": require('./images/delay.webp'),
   "desert": require('./images/desert.webp'),
-  "dice": require('./images/dice.webp'),
+  "die_noun": require('./images/die_noun.webp'),
   "dna": require('./images/dna.webp'),
   "document": require('./images/document.webp'),
   "dolphin": require('./images/dolphin.webp'),

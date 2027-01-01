@@ -56,8 +56,9 @@ def check_deck(folder: str):
 
         # plural → name_plural
         if "plural" in card:
-            audio_variants.append(variant_key(name, card["plural"]))
-            plural_count += 1
+            forms = card["plural"] if isinstance(card["plural"], list) else [card["plural"]]
+            audio_variants.extend(variant_key(name, form) for form in forms)
+            plural_count += len(forms)
 
         # simple_past → name_SimplePast_simple
         if "simple_past" in card:

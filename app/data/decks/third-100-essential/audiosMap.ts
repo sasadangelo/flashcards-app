@@ -66,6 +66,7 @@ export const audiosMap: { [key: string]: any } = {
   "paper_sheet": require('./audio/paper_sheet.mp3'),
   "plant": require('./audio/plant.mp3'),
   "policeman": require('./audio/policeman.mp3'),
+  "policeman_policemen": require('./audio/policeman_policemen.mp3'),
   "policeman_cop": require('./audio/policeman_cop.mp3'),
   "prince": require('./audio/prince.mp3'),
   "princess": require('./audio/princess.mp3'),
